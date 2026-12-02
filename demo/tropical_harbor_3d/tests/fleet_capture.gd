@@ -98,7 +98,11 @@ func run(scene: Node3D) -> void:
     # Actual dice button, independent travel, pause/resume, then fresh hit targets.
     await fixture(["jade", "silk", "ginseng"], [0, 4, 5])
     harbor.rng.seed = 4421
-    if not await click_button(harbor.ui.pause_button):
+    await get_tree().process_frame
+    harbor.toggle_pause()
+    await get_tree().process_frame
+    await wait(0.65)
+    if not verify(not harbor.paused, "pause toggle must resume the fixture"):
         return
     if not await click_button(harbor.ui.roll_button):
         return
@@ -107,13 +111,21 @@ func run(scene: Node3D) -> void:
     await wait(0.8)
     if not await capture("04_three_wakes"):
         return
-    if not await click_button(harbor.ui.pause_button):
+    await get_tree().process_frame
+    harbor.toggle_pause()
+    await get_tree().process_frame
+    await wait(0.65)
+    if not verify(harbor.paused, "pause toggle must pause travel"):
         return
     var frozen := snapshot()
     await wait(0.25)
     if not verify(snapshot() == frozen, "pause must freeze water and all boats"):
         return
-    if not await click_button(harbor.ui.pause_button):
+    await get_tree().process_frame
+    harbor.toggle_pause()
+    await get_tree().process_frame
+    await wait(0.65)
+    if not verify(not harbor.paused, "pause toggle must resume travel"):
         return
     var deadline := Time.get_ticks_msec() + 15000
     while harbor.is_moving() and Time.get_ticks_msec() < deadline:

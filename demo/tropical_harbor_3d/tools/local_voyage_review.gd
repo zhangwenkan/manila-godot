@@ -350,13 +350,13 @@ func gameplay_checks() -> bool:
                 var time_before: float = harbor.time
                 var hold_before: float = harbor.shot_hold
                 var elapsed_before: float = harbor.ships[0].route_elapsed
-                harbor.ui.pause_button.pressed.emit()
+                harbor.toggle_pause()
                 simulate(.4)
                 if not verify(harbor.time == time_before and harbor.shot_hold == hold_before
                         and harbor.ships[0].route_elapsed == elapsed_before and harbor.ships[2].route_elapsed == elapsed_before,
                         "pause freezes every ship and the shared sailing interval"):
                     return false
-                harbor.ui.pause_button.pressed.emit()
+                harbor.toggle_pause()
                 pause_checked = true
             if not harbor.is_moving():
                 break

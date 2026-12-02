@@ -2,6 +2,7 @@ shader_type spatial;
 render_mode blend_mix, depth_draw_never, cull_disabled;
 
 #include "res://demo/tropical_harbor_3d/materials/shore_common.gdshaderinc"
+#include "res://demo/tropical_harbor_3d/materials/ship_receipt.gdshaderinc"
 
 uniform sampler2D scene_depth : hint_depth_texture, repeat_disable, filter_nearest;
 uniform vec3 deep_color : source_color = vec3(0.025, 0.40, 0.46);
@@ -76,6 +77,7 @@ void vertex() {
 
 void fragment() {
     vec2 p = world_position.xz;
+    vec3 receipt = receipt_water(p);
     float t = study_time;
     float dist = shore(p.y) - p.x;
     vec2 flow = p * vec2(0.040, 0.052) + vec2(-t * 0.0027, t * 0.0021);
@@ -100,6 +102,7 @@ void fragment() {
     vec3 calm_normal = normalize(vec3(-broad_dx * 0.24 + long_wave.x * 0.030,
         1.0, -broad_dz * 0.26 + long_wave.y * 0.035));
     NORMAL = normalize(mat3(VIEW_MATRIX) * mix(wave_normal, calm_normal, open_water));
+    NORMAL = normalize(NORMAL + mat3(VIEW_MATRIX) * vec3(-receipt.x, 0.0, -receipt.y));
     glint_style = smoothstep(0.25, 1.5, bed_depth);
     // Crossing height fields change the reflecting facets, not a painted white pattern.
     vec2 ripple_a = p * 0.055 + vec2(-t * 0.0066, t * 0.0035);
@@ -175,7 +178,7 @@ void fragment() {
     col *= 1.0 - waterline * 0.08;
     opacity = max(opacity, waterline * 0.10);
 
-    float foam = 0.0;
+    float foam = receipt.z;
     for (int i = 0; i < 3; i++) {
         if (boats[i].w <= 0.0) { continue; }
         vec2 delta = p - boats[i].xz;

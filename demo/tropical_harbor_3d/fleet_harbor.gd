@@ -11,6 +11,7 @@ const REFLECTION = preload("res://demo/tropical_harbor_3d/environment/water_refl
 const COAST = preload("res://demo/tropical_harbor_3d/environment/coastal_town.gd")
 const BLOCKOUT = preload("res://demo/tropical_harbor_3d/environment/harbor_blockout.gd")
 const ROUTE = preload("res://demo/tropical_harbor_3d/fleet/harbor_route.gd")
+const VOYAGE_DICE = preload("res://demo/tropical_harbor_3d/fleet/voyage_dice.gd")
 
 var state := STATE.new()
 var environment: RefCounted
@@ -38,6 +39,7 @@ var sailing_targets: Dictionary = {}
 var shot_hold := 0.0
 var local_settling := false
 var reference_art := true
+var dice_view: VOYAGE_DICE
 
 
 func _ready() -> void:
@@ -133,6 +135,11 @@ func configure_art_shadows() -> void:
 
 
 func rebuild_ships() -> void:
+    if ui != null:
+        ui.ship_steps.clear()
+    if dice_view != null and dice_view.visible:
+        dice_view.stop()
+        ui.set_dice_view(false)
     local_settling = false
     sailing_ships.clear()
     sailing_targets.clear()
@@ -181,11 +188,59 @@ func new_voyage() -> void:
 
 
 func roll_dice() -> void:
-    if is_moving() or paused:
+    if is_moving() or paused or state.rolls >= 3 or state.next_berth == 3:
         return
-    var dice := [rng.randi_range(1, 6), rng.randi_range(1, 6), rng.randi_range(1, 6)]
+    var dice: Array[int] = []
+    var cargos: Array[String] = []
+    var values: Array[int] = []
+    var starts := PackedInt32Array()
+    var destinations := {}
+    for i in state.ships.size():
+        destinations[state.ships[i].cargo_id] = ships[i]
+    for ship in state.ships:
+        starts.append(ship.progress)
+        if ship.arrived:
+            dice.append(ship.last_die if ship.last_die > 0 else 1)
+            continue
+        var result := rng.randi_range(1, 6)
+        dice.append(result)
+        cargos.append(ship.cargo_id)
+        values.append(result)
     if not state.roll(dice).is_empty():
         return
+    ui.ship_steps.prepare(ships, state.ships, starts)
+    for ship in ships:
+        ship.prepare_dice_receipt()
+    if dice_view == null:
+        dice_view = VOYAGE_DICE.new()
+        add_child(dice_view)
+        dice_view.result_delivered.connect(_receive_dice_result)
+    ui.set_dice_view(true)
+    dice_view.start(cargos, values, ui.roll_button, destinations)
+
+
+func _receive_dice_result(cargo_id: String, _value: int) -> void:
+    for ship in ships:
+        if ship.cargo_id == cargo_id:
+            ship.receipt_pending = true
+            _deliver_visible_dice_results()
+            return
+
+
+func _deliver_visible_dice_results() -> void:
+    if paused or capture_lock or arrival_transition:
+        return
+    for ship in ships:
+        if ship.receipt_pending and ship.receipt_visible(camera):
+            ship.receive_dice_result()
+            ui.ship_steps.deliver(ship)
+
+
+func is_casting() -> bool:
+    return dice_view != null and dice_view.active
+
+
+func _sail_after_roll() -> void:
     if state.scenic_routes:
         _start_parallel_sailing()
         ui.refresh()
@@ -222,7 +277,10 @@ func _start_parallel_sailing() -> void:
     camera.shot_indices.assign([subject])
     camera.area_progress = -1
     camera_override = false
-    shot_hold = .6
+    # The tray has already held the results. Sail on the first settled fleet
+    # frame, including when the player cast from another area of the harbor.
+    camera.settled = false
+    shot_hold = .001
 
 
 func _advance_local_sailing(delta: float) -> void:
@@ -388,7 +446,7 @@ func toggle_pause() -> void:
 
 
 func is_moving() -> bool:
-    if local_settling:
+    if is_casting() or local_settling:
         return true
     if not sailing_ships.is_empty():
         return true
@@ -413,6 +471,11 @@ func pick(point: Vector2) -> Dictionary:
 
 func _unhandled_input(event: InputEvent) -> void:
     if capture_lock:
+        return
+    if is_casting():
+        if event is InputEventKey and event.pressed and not event.echo and event.keycode == KEY_SPACE:
+            toggle_pause()
+        get_viewport().set_input_as_handled()
         return
     if event is InputEventKey and event.pressed and not event.echo:
         match event.keycode:
@@ -459,14 +522,21 @@ func sync_water() -> void:
     environment.sync_time(time)
     var positions := PackedVector4Array()
     var directions := PackedVector2Array()
+    var receipts := PackedVector4Array()
+    var receipt_directions := PackedVector2Array()
     for ship in ships:
         var p: Vector3 = ship.global_position
         var wake: float = ship.wake if ship.visible else -1.0
         positions.append(Vector4(p.x, p.y, p.z, wake))
         var stern: Vector3 = ship.global_basis.z
         directions.append(Vector2(stern.x, stern.z).normalized())
+        receipts.append(Vector4(ship.receipt_water_origin.x, ship.receipt_water_origin.y,
+            ship.receipt_age, 1.0 if ship.visible else 0.0))
+        receipt_directions.append(ship.receipt_water_stern)
     environment.water_material.set_shader_parameter("boats", positions)
     environment.water_material.set_shader_parameter("stern_directions", directions)
+    environment.water_material.set_shader_parameter("dice_receipts", receipts)
+    environment.water_material.set_shader_parameter("receipt_directions", receipt_directions)
     if reflection != null:
         reflection.sync()
 
@@ -478,6 +548,9 @@ func _process(delta: float) -> void:
     if not capture_lock:
         if not paused:
             time += delta
+            if dice_view != null and dice_view.visible and dice_view.advance(delta):
+                ui.set_dice_view(false)
+                _sail_after_roll()
             for ship in ships:
                 ship.advance(delta, time)
             if camera.local_harbor:
@@ -487,8 +560,10 @@ func _process(delta: float) -> void:
             camera.update_view(ships, delta)
             if local_settling and camera.settled:
                 local_settling = false
+        _deliver_visible_dice_results()
     sync_water()
     if ui != null:
+        ui.ship_steps.advance(0.0 if paused or capture_lock else delta)
         coast.set_observing(camera.inspecting or camera.local_harbor)
         ui.refresh()
 

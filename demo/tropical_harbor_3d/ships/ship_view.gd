@@ -21,6 +21,7 @@ const SLOT_POINTS := [Vector3(-0.48, DECK_HEIGHT, -0.67), Vector3(0.48, DECK_HEI
     Vector3(-0.48, DECK_HEIGHT, 0.67), Vector3(0.48, DECK_HEIGHT, 0.67)]
 const SUPPORTS := [Vector3(0, 0, -2.05), Vector3(0, 0, 2.05), Vector3(-0.72, 0, 0),
     Vector3(0.72, 0, 0), Vector3(0, 0, 0)]
+const RECEIPT_DURATION := .84
 
 var ship_id := -1
 var cargo_id := ""
@@ -37,9 +38,17 @@ var selected_slot := -1
 var hull_area: Area3D
 var cargo_root: Node3D
 var wave_sample: Callable
+var receipt_age := -1.0
+var receipt_pending := false
+var receipt_water_origin := Vector2.ZERO
+var receipt_water_stern := Vector2.DOWN
+var _receipt_point := Vector3.ZERO
+var _receipt_bob := 0.0
+var _receipt_materials: Array[Dictionary] = []
 
 
 func place_on_route(progress: float) -> void:
+    clear_dice_receipt()
     scenic_route = true
     route_progress = progress
     route_travelling = false
@@ -83,6 +92,7 @@ func build(data: Dictionary) -> void:
     cargo_root = (load("res://demo/tropical_harbor_3d/assets/reference/cargo_" + cargo_id + ".glb") as PackedScene).instantiate() if reference_art else GEOMETRY.make(cargo_id)
     cargo_root.position = Vector3.ZERO if reference_art else Vector3(0, DECK_HEIGHT, 0)
     add_child(cargo_root)
+    _prepare_receipt_materials(hull)
     hull_area = _area(self, Vector3(0, 0.30, 0), Vector3(1.9, 0.65, 4.7), 1, -1)
     var flag_mat := StandardMaterial3D.new()
     flag_mat.albedo_color = STATE.CARGO[cargo_id].color
@@ -192,6 +202,7 @@ func travel_to(target: Vector3, arrived: bool) -> void:
 func advance(delta: float, time_: float) -> void:
     if scenic_route:
         _advance_route(delta, time_)
+        _advance_dice_receipt(delta)
         return
     moving = not waypoints.is_empty()
     var wake_target := 0.0
@@ -219,9 +230,12 @@ func advance(delta: float, time_: float) -> void:
         rotation.y = lerp_angle(rotation.y, 0, minf(1, delta * 4))
     wake = move_toward(wake, wake_target, delta * 0.8)
     _float_on_water(time_)
+    _advance_dice_receipt(delta)
 
 
 func _float_on_water(time_: float) -> void:
+    # This replaces the previous frame's water height and receipt offset.
+    _receipt_bob = 0.0
     if not wave_sample.is_valid():
         position.y = sin(time_ * 1.1 + ship_id * 1.8) * 0.034
         rotation.z = sin(time_ * 0.92 + ship_id) * 0.012
@@ -236,6 +250,93 @@ func _float_on_water(time_: float) -> void:
     position.y = (heights[0] + heights[1] + heights[2] + heights[3] + heights[4]) * 0.17
     rotation.x = clampf(atan2(heights[0] - heights[1], 4.1) * 0.55, -0.04, 0.04)
     rotation.z = clampf(atan2(heights[2] - heights[3], 1.44) * 0.55, -0.05, 0.05)
+
+
+func _prepare_receipt_materials(hull: Node3D) -> void:
+    var copies := {}
+    var bounds := AABB()
+    var has_bounds := false
+    for owner_root: Node3D in [cargo_root, hull]:
+        var parts := owner_root.find_children("*", "MeshInstance3D", true, false)
+        if owner_root is MeshInstance3D:
+            parts.append(owner_root)
+        for part: MeshInstance3D in parts:
+            if owner_root == cargo_root:
+                var local_transform := global_transform.affine_inverse() * part.global_transform
+                var part_bounds: AABB = local_transform * part.get_aabb()
+                bounds = bounds.merge(part_bounds) if has_bounds else part_bounds
+                has_bounds = true
+            for surface in part.mesh.get_surface_count():
+                var source := part.get_active_material(surface) as StandardMaterial3D
+                if source == null or (owner_root == hull and not "deck" in source.resource_name.to_lower()):
+                    continue
+                if not copies.has(source):
+                    var material := source.duplicate() as StandardMaterial3D
+                    copies[source] = material
+                    _receipt_materials.append({"material": material,
+                        "enabled": source.emission_enabled, "color": source.emission,
+                        "energy": source.emission_energy_multiplier})
+                part.set_surface_override_material(surface, copies[source])
+    if has_bounds:
+        _receipt_point = bounds.get_center()
+        _receipt_point.y = bounds.end.y + .04
+
+
+func prepare_dice_receipt() -> void:
+    clear_dice_receipt()
+
+
+func receive_dice_result() -> void:
+    clear_dice_receipt()
+    receipt_age = 0.0
+    receipt_water_origin = Vector2(global_position.x, global_position.z)
+    receipt_water_stern = Vector2(global_basis.z.x, global_basis.z.z).normalized()
+    _set_receipt_emission(.30)
+
+
+func clear_dice_receipt() -> void:
+    position.y -= _receipt_bob
+    _receipt_bob = 0.0
+    receipt_age = -1.0
+    receipt_pending = false
+    for entry in _receipt_materials:
+        var material: StandardMaterial3D = entry.material
+        material.emission_enabled = entry.enabled
+        material.emission = entry.color
+        material.emission_energy_multiplier = entry.energy
+
+
+func receipt_world_position() -> Vector3:
+    return to_global(_receipt_point)
+
+
+func receipt_visible(view: Camera3D) -> bool:
+    if not is_visible_in_tree() or not is_instance_valid(view):
+        return false
+    var point := receipt_world_position()
+    return not view.is_position_behind(point) and view.get_viewport().get_visible_rect().grow(-24).has_point(view.unproject_position(point))
+
+
+func _advance_dice_receipt(delta: float) -> void:
+    if receipt_age < 0.0:
+        return
+    receipt_age += delta
+    if receipt_age >= RECEIPT_DURATION:
+        clear_dice_receipt()
+        return
+    var finish := 1.0 - smoothstep(.62, RECEIPT_DURATION, receipt_age)
+    _receipt_bob = -.145 * sin(receipt_age * TAU / .56) * exp(-receipt_age * 4.3) * finish
+    position.y += _receipt_bob
+    _set_receipt_emission(.30 * exp(-receipt_age * 5.0) * finish)
+
+
+func _set_receipt_emission(strength: float) -> void:
+    var tint: Color = STATE.CARGO[cargo_id].color.lightened(.18)
+    for entry in _receipt_materials:
+        var material: StandardMaterial3D = entry.material
+        material.emission_enabled = true
+        material.emission = tint
+        material.emission_energy_multiplier = float(entry.energy) + strength if entry.enabled else strength
 
 
 func _tune_boat_wood(root: Node) -> void:

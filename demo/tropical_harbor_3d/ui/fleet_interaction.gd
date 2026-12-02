@@ -1,6 +1,8 @@
 extends CanvasLayer
 
 const STATE = preload("res://demo/tropical_harbor_3d/fleet/fleet_state.gd")
+const ROLL_PANEL = preload("res://demo/tropical_harbor_3d/ui/voyage_roll_button.gd")
+const SHIP_STEPS = preload("res://demo/tropical_harbor_3d/ui/voyage_steps.gd")
 var harbor: Node3D
 var root: Control
 var ship_buttons: Array[Button] = []
@@ -8,8 +10,8 @@ var ship_progress: Array[ProgressBar] = []
 var ship_captions: Array[Label] = []
 var slot_buttons: Array[Button] = []
 var overview: Button
-var roll_button: Button
-var pause_button: Button
+var roll_button: ROLL_PANEL
+var actions: HBoxContainer
 var restart: Button
 var detail: PanelContainer
 var title: Label
@@ -22,6 +24,10 @@ var message := ""
 var info := false
 var inspect_button: Button
 var observation_hint: Label
+var character_button: Button
+var character_screen: Control
+var selection_paused_before := false
+var ship_steps: SHIP_STEPS
 
 
 func build(owner_: Node3D) -> void:
@@ -30,6 +36,9 @@ func build(owner_: Node3D) -> void:
     root.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
     root.mouse_filter = Control.MOUSE_FILTER_IGNORE
     add_child(root)
+    ship_steps = SHIP_STEPS.new()
+    ship_steps.harbor = harbor
+    root.add_child(ship_steps)
     var top := HBoxContainer.new()
     top.position = Vector2(24, 20)
     top.add_theme_constant_override("separation", 8)
@@ -94,23 +103,27 @@ func build(owner_: Node3D) -> void:
     var help := _button("?", _help)
     help.tooltip_text = "本阶段范围与操作"
     top.add_child(help)
+    character_button = _button("Select Character", _open_character_select)
+    character_button.name = "OpenCharacterSelect"
+    top.add_child(character_button)
+    if get_tree().has_meta("cinematic_start_character"):
+        harbor.state.players[0].character_id = str(get_tree().get_meta("cinematic_start_character"))
+        get_tree().remove_meta("cinematic_start_character")
     for control in top.get_children():
         if control is Button:
             control.size_flags_vertical = Control.SIZE_SHRINK_BEGIN
-    var actions := HBoxContainer.new()
+            control.add_theme_stylebox_override("disabled", control.get_theme_stylebox("normal"))
+    actions = HBoxContainer.new()
     actions.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_RIGHT)
-    actions.offset_left = -310
-    actions.offset_right = -24
-    actions.offset_top = -62
-    actions.offset_bottom = -20
+    actions.alignment = BoxContainer.ALIGNMENT_END
+    actions.mouse_filter = Control.MOUSE_FILTER_IGNORE
     actions.add_theme_constant_override("separation", 8)
     root.add_child(actions)
-    pause_button = _button("Ⅱ", harbor.toggle_pause)
-    pause_button.tooltip_text = "暂停水面和船只 · 空格"
-    actions.add_child(pause_button)
-    roll_button = _button("掷骰", harbor.roll_dice)
-    roll_button.tooltip_text = "三枚独立骰子 · 每航程最多三次"
-    actions.add_child(roll_button)
+    roll_button = ROLL_PANEL.new()
+    roll_button.name = "VoyageRollButton"
+    root.add_child(roll_button)
+    roll_button.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_RIGHT)
+    roll_button.pressed.connect(harbor.roll_dice)
     restart = _button("新航程", harbor.new_voyage)
     actions.add_child(restart)
     identity = Label.new()
@@ -166,7 +179,26 @@ func build(owner_: Node3D) -> void:
     bottom.add_child(status)
     confirm = _button("派遣", _place)
     bottom.add_child(confirm)
+    root.resized.connect(_layout_actions)
+    _layout_actions()
     refresh()
+
+
+func _layout_actions() -> void:
+    var width := clampf(root.size.x * .12, 120, ROLL_PANEL.ICON_SIZE.x)
+    var margin := clampf(root.size.x * .013, 8, 22)
+    var height := roundf(width * ROLL_PANEL.ICON_SIZE.y / ROLL_PANEL.ICON_SIZE.x)
+    roll_button.offset_right = -margin
+    roll_button.offset_left = -margin - roundf(width)
+    roll_button.offset_bottom = -margin
+    roll_button.offset_top = -margin - height
+    actions.offset_right = roll_button.offset_left - 10
+    actions.offset_left = actions.offset_right - 140
+    actions.offset_bottom = -margin
+    actions.offset_top = -margin - 42
+    if harbor.camera.local_harbor:
+        detail.offset_bottom = roll_button.offset_top - 10
+        detail.offset_top = detail.offset_bottom - 140
 
 
 func _button(text: String, callback: Callable) -> Button:
@@ -211,8 +243,58 @@ func _help() -> void:
     refresh()
 
 
+func _open_character_select() -> void:
+    if harbor.is_casting() or (is_instance_valid(character_screen) and character_screen.visible):
+        return
+    if harbor.dice_view != null and harbor.dice_view.visible:
+        harbor.dice_view.stop()
+    if not is_instance_valid(character_screen):
+        character_screen = load("res://character_preview/cinematic/character_select.tscn").instantiate()
+        character_screen.hide()
+        add_child(character_screen)
+        character_screen.character_confirmed.connect(_select_character)
+        character_screen.closed.connect(_close_character_select)
+    harbor.inspection_dragging = false
+    selection_paused_before = get_tree().paused
+    get_tree().paused = true
+    root.hide()
+    character_screen.open(str(harbor.state.players[harbor.state.current_player].character_id))
+
+
+func _select_character(character_id: String, _display_name: String) -> void:
+    harbor.state.players[harbor.state.current_player].character_id = character_id
+
+
+func _close_character_select() -> void:
+    get_tree().paused = selection_paused_before
+    root.show()
+    character_button.grab_focus()
+    refresh()
+
+
+func _exit_tree() -> void:
+    if is_instance_valid(character_screen) and character_screen.visible:
+        get_tree().paused = selection_paused_before
+
+
+func set_dice_view(show_dice: bool) -> void:
+    for control in overview.get_parent().get_children():
+        if control is Button:
+            control.disabled = show_dice
+    for button in ship_buttons:
+        button.disabled = show_dice
+        button.add_theme_stylebox_override("disabled", button.get_theme_stylebox("normal"))
+    roll_button.disabled = show_dice
+    if show_dice:
+        roll_button.sync(harbor.state.ships, harbor.state.rolls, true)
+        detail.hide()
+        observation_hint.hide()
+
+
 func refresh() -> void:
     if harbor.state.ships.size() != 3:
+        return
+    if harbor.is_casting():
         return
     var state: RefCounted = harbor.state
     var moving: bool = harbor.is_moving()
@@ -248,12 +330,14 @@ func refresh() -> void:
         ship_buttons[i].tooltip_text = "%s · %s" % [cargo.label, "到港" if data.arrived else "进度 %d" % data.progress]
     var player: Dictionary = state.players[state.current_player]
     identity.text = "玩家 %d   ·   %d 币   ·   %d 船员" % [player.player_id + 1, player.cash, player.available]
+    if not str(player.character_id).is_empty():
+        identity.text += "   ·   " + str(player.character_id)
     identity.modulate = STATE.PLAYER_COLORS[state.current_player].lightened(0.4)
-    roll_button.text = "掷骰 %d/3" % state.rolls
-    roll_button.disabled = moving or state.rolls >= 3 or harbor.paused
-    restart.visible = state.rolls >= 3
+    roll_button.sync(state.ships, state.rolls, false)
+    var finished: bool = state.rolls >= 3 or state.next_berth == 3
+    roll_button.disabled = moving or finished or harbor.paused
+    restart.visible = finished
     restart.disabled = moving
-    pause_button.text = "▶" if harbor.paused else "Ⅱ"
     detail.visible = not observing and (harbor.selected >= 0 or info)
     if observing:
         return

@@ -19,9 +19,10 @@ config/icon="res://icon.svg"
 
 window/size/viewport_width=1600
 window/size/viewport_height=900
-window/size/window_width_override=1440
-window/size/window_height_override=810
+window/size/window_width_override=2560
+window/size/window_height_override=1440
 window/stretch/mode="canvas_items"
+window/handheld/orientation=4
 
 [environment]
 
@@ -37,5 +38,6 @@ import/blender/enabled=false
 
 [rendering]
 
+textures/vram_compression/import_etc2_astc=true
 textures/default_filters/anisotropic_filtering_level=3
 anti_aliasing/quality/msaa_3d=2

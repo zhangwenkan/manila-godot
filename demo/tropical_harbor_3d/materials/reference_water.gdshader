@@ -1,5 +1,6 @@
 shader_type spatial;
 render_mode blend_mix, depth_draw_never, cull_disabled;
+#include "res://demo/tropical_harbor_3d/materials/ship_receipt.gdshaderinc"
 uniform sampler2D water_noise : repeat_enable, filter_linear_mipmap;
 uniform sampler2D reflection_tex : source_color, repeat_disable, filter_linear;
 uniform vec4 boats[3];
@@ -44,6 +45,8 @@ void fragment() {
     col*=.94+.09*noise+.055*sin(wp.x*.85+wp.z*1.2+noise*3.0+study_time*.65);
     vec2 grad=vec2(cos(wp.x*.66+wp.z*.43+study_time*.72)*.0165-cos(wp.z*1.15-wp.x*.28+study_time*.93)*.00448,
         cos(wp.x*.66+wp.z*.43+study_time*.72)*.01075+cos(wp.z*1.15-wp.x*.28+study_time*.93)*.0184);
+    vec3 receipt=receipt_water(wp.xz);
+    grad+=receipt.xy;
     NORMAL=normalize(mat3(VIEW_MATRIX)*vec3(-grad.x,1.0,-grad.y));
     // Sparse short white strokes, broken up by the flowing surface.
     vec2 cell=floor(wp.xz*vec2(1.9,1.2));
@@ -54,7 +57,7 @@ void fragment() {
     float edge_width=.025+.025*noise;
     float foam=(1.0-smoothstep(edge_width,edge_width+.04,abs(d-.09-.045*sin(wp.z*1.7+study_time*.9))))*.65;
     float island_foam=(1.0-smoothstep(.03,.13,abs(island_distance-.07-.035*sin(wp.z*2.1+study_time))))*.38;
-    foam=max(foam,island_foam);
+    foam=max(max(foam,island_foam),receipt.z);
     for(int i=0;i<3;i++){
         if(boats[i].w<0.0){continue;}
         vec2 stern=stern_directions[i];
