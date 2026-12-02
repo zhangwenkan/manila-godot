@@ -1,0 +1,33 @@
+{
+  "source": "C:\\Users\\derwyn king\\Downloads\\Isolate_and_extract_three_dice_551a6a27_2K.jpg",
+  "source_sha256": "19b9cf47fd07180aa90b30418720c021c9c52ea0c9ecfdcb6848207891453cd8",
+  "source_size": [
+    2048,
+    2048
+  ],
+  "foreground_bounds": [
+    204,
+    405,
+    1845,
+    1720
+  ],
+  "crop_bounds": [
+    180,
+    381,
+    1869,
+    1744
+  ],
+  "output": "F:\\马尼拉godot\\manila-godot\\demo\\tropical_harbor_3d\\assets\\voyage_dice\\roll_trigger.png",
+  "output_size": [
+    768,
+    620
+  ],
+  "output_mode": "RGBA",
+  "output_sha256": "3e3a05b89bf099a469bd320af0a8907948a840eac79e413380750dfd04de9677",
+  "output_bytes": 417162,
+  "transparent_pixels": 186244,
+  "opaque_pixels": 281463,
+  "edge_pixels": 8453,
+  "border_alpha_max": 0,
+  "source_colors_retained": true
+}

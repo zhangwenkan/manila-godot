@@ -1,0 +1,292 @@
+{
+  "format": "clarity-h3-encoded-v1",
+  "tensor_file": "old-22.safetensors",
+  "tensor_bytes": 2897608,
+  "tensor_sha256": "84082ec0dfca10b62952b0b1df840334b8878aa69634156ed6e7157260ca46be",
+  "tensors": {
+    "t000000": {
+      "shape": [
+        1,
+        3,
+        5120
+      ],
+      "dtype": "torch.float32",
+      "bytes": 61440
+    },
+    "t000001": {
+      "shape": [
+        1,
+        3
+      ],
+      "dtype": "torch.int64",
+      "bytes": 24
+    },
+    "t000002": {
+      "shape": [
+        1,
+        24,
+        1,
+        46,
+        80
+      ],
+      "dtype": "torch.float32",
+      "bytes": 353280
+    },
+    "t000003": {
+      "shape": [
+        1,
+        24,
+        7,
+        46,
+        80
+      ],
+      "dtype": "torch.float32",
+      "bytes": 2472960
+    },
+    "t000004": {
+      "shape": [
+        1,
+        32,
+        2,
+        37
+      ],
+      "dtype": "torch.float32",
+      "bytes": 9472
+    }
+  },
+  "tree": {
+    "kind": "dict",
+    "items": [
+      [
+        {
+          "kind": "str",
+          "value": "conditioning"
+        },
+        {
+          "kind": "list",
+          "items": [
+            {
+              "kind": "list",
+              "items": [
+                {
+                  "kind": "tensor",
+                  "key": "t000000"
+                },
+                {
+                  "kind": "dict",
+                  "items": [
+                    [
+                      {
+                        "kind": "str",
+                        "value": "minimax_token_tags"
+                      },
+                      {
+                        "kind": "tensor",
+                        "key": "t000001"
+                      }
+                    ],
+                    [
+                      {
+                        "kind": "str",
+                        "value": "minimax_keyframes"
+                      },
+                      {
+                        "kind": "list",
+                        "items": [
+                          {
+                            "kind": "dict",
+                            "items": [
+                              [
+                                {
+                                  "kind": "str",
+                                  "value": "resolved_frame_index"
+                                },
+                                {
+                                  "kind": "int",
+                                  "value": 0
+                                }
+                              ],
+                              [
+                                {
+                                  "kind": "str",
+                                  "value": "latent"
+                                },
+                                {
+                                  "kind": "tensor",
+                                  "key": "t000002"
+                                }
+                              ]
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "str",
+          "value": "latent"
+        },
+        {
+          "kind": "dict",
+          "items": [
+            [
+              {
+                "kind": "str",
+                "value": "samples"
+              },
+              {
+                "kind": "nested_tensor",
+                "items": [
+                  {
+                    "kind": "tensor",
+                    "key": "t000003"
+                  },
+                  {
+                    "kind": "tensor",
+                    "key": "t000004"
+                  }
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    ]
+  },
+  "metadata": {
+    "h3": {
+      "width": 1280,
+      "height": 736,
+      "frames": 22,
+      "video_shape": [
+        1,
+        24,
+        7,
+        46,
+        80
+      ],
+      "audio_shape": [
+        1,
+        32,
+        2,
+        37
+      ],
+      "conditioning_entries": 1,
+      "conditioning_shapes": [
+        [
+          1,
+          3,
+          5120
+        ]
+      ],
+      "keyframes": [
+        0
+      ]
+    },
+    "source_prompt": {
+      "128": {
+        "class_type": "CLIPLoader",
+        "inputs": {
+          "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+          "type": "krea2",
+          "device": "default"
+        }
+      },
+      "119": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+        }
+      },
+      "131": {
+        "class_type": "MiniMaxH3ReferenceToVideo",
+        "inputs": {
+          "clip": [
+            "141",
+            0
+          ],
+          "prompt": "<Picture 1> is the exact opening of this continuous stylized 3D shot. Keep this same Kage, the side-on standing pose, charcoal hood and mask, short sleeves, gloves, brown straps, boots, firmly sheathed sword, and the moonlit cherry-blossom rooftop. <Picture 2> confirms his face and chibi character identity; the costume and pose are taken from Picture 1.\n\nintegrated_multimodal_description: He begins with his near hand at his belt as in Picture 1. In one small controlled motion, that hand draws exactly one palm-sized four-point steel throwing star from his belt pouch. It is a flat, thin, dark-silver metal shuriken: four equal triangular points arranged radially around one small round center hole, a clear symmetric four-point star silhouette, with no handle or guard. His gloved thumb and index finger pinch one edge while the other fingers curl behind the object, leaving the central hole and most of all four points visible. His hand moves slightly outward beside his hip, with the flat face of the star presented toward the camera so its shape reads clearly against the dark trousers. The object never turns edge-on. By about 0.55 seconds the hand has stopped; he calmly holds the same single star still for the rest of the shot. Keep the star rigid with an unchanged shape and a subtle cool metallic edge highlight. The back sword remains sheathed.\n\nKeep both feet planted on the same tiles and the torso and face essentially still. Hold the same camera framing throughout, no zoom or cut, keep the full hood and boots inside the central 1280 by 720 safe image. Sparse pink cherry petals continue drifting in the surrounding air without covering the hand or face. Preserve the moon, distant illuminated tower, warm lantern and rigid architecture from Picture 1. This is a short reference-pose study: no throw, jump, combat, camera approach, wardrobe changes or additional characters. No knife, dagger, kunai, long blade, sword drawing, gold guard, extra weapons, duplicate stars, spinning object, glow, motion-blurred star, text or logos.\n\noverall_soundscape: Quiet night wind and a single soft cloth rustle as the hand leaves the pouch. No dialogue, music or impact.\nnon_diegetic_music: None.\n\nGenerate 22 source frames at 24 fps, approximately 0.92 seconds, at 1280 by 736. The top and bottom eight pixels are discarded guards. Only frame zero is guided. Finish holding the single four-point steel throwing star clearly and steadily.\n",
+          "width": 1280,
+          "height": 736,
+          "length": 22,
+          "ref_image_size": "match",
+          "ref_images.ref_image_0": [
+            "142",
+            0
+          ],
+          "ref_images.ref_image_1": [
+            "145",
+            0
+          ]
+        }
+      },
+      "141": {
+        "class_type": "ClipProjApply",
+        "inputs": {
+          "projection": "mmh3-4b-ClipProj-v3.1.safetensors",
+          "clip": [
+            "128",
+            0
+          ]
+        }
+      },
+      "142": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "Kage_StarD_20261128_1280x736_F22_opening.png"
+        }
+      },
+      "145": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "Kage_StarD_20261128_1280x736_F22_identity.png"
+        }
+      },
+      "149": {
+        "class_type": "MiniMaxH3AddGuide",
+        "inputs": {
+          "positive": [
+            "131",
+            0
+          ],
+          "latent": [
+            "131",
+            1
+          ],
+          "vae": [
+            "119",
+            0
+          ],
+          "image": [
+            "142",
+            0
+          ],
+          "frame_idx": 0
+        }
+      },
+      "301": {
+        "class_type": "ClaritySaveH3Encoded",
+        "inputs": {
+          "conditioning": [
+            "149",
+            0
+          ],
+          "latent": [
+            "131",
+            1
+          ],
+          "filename_prefix": "h3cache/Kage_StarD_20261128_1280x736_F22_encoded"
+        }
+      }
+    },
+    "source_prompt_sha256": "24248fa186edb03f5b9fd2f897a54cfddbc2b29197ed9b0c64677bb04f9d7898",
+    "model_objects_serialized": false
+  }
+}

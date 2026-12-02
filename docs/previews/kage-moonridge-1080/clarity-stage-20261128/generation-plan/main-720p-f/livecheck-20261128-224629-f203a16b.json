@@ -1,0 +1,674 @@
+{
+  "time": "2026-11-28T22:47:04+08:00",
+  "session": "20261128-224629-f203a16b",
+  "request": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\sample.api.json",
+  "sha256": "ba0f474b434242e946999fef2c10f1dac105780476a5f755873203cab14c579b",
+  "inputs": [],
+  "schemas": {
+    "BasicGuider": {
+      "input": {
+        "required": {
+          "model": [
+            "MODEL",
+            {}
+          ],
+          "conditioning": [
+            "CONDITIONING",
+            {}
+          ]
+        }
+      },
+      "input_order": {
+        "required": [
+          "model",
+          "conditioning"
+        ]
+      },
+      "is_input_list": false,
+      "output": [
+        "GUIDER"
+      ],
+      "output_is_list": [
+        false
+      ],
+      "output_name": [
+        "GUIDER"
+      ],
+      "output_tooltips": [
+        null
+      ],
+      "output_matchtypes": null,
+      "name": "BasicGuider",
+      "display_name": "Basic Guider",
+      "description": "",
+      "python_module": "comfy_extras.nodes_custom_sampler",
+      "category": "model/sampling/guiders",
+      "output_node": false,
+      "deprecated": false,
+      "experimental": false,
+      "dev_only": false,
+      "api_node": false,
+      "price_badge": null,
+      "search_aliases": null,
+      "essentials_category": null,
+      "has_intermediate_output": false
+    },
+    "BasicScheduler": {
+      "input": {
+        "required": {
+          "model": [
+            "MODEL",
+            {}
+          ],
+          "scheduler": [
+            "COMBO",
+            {
+              "multiselect": false,
+              "options": [
+                "simple",
+                "sgm_uniform",
+                "karras",
+                "exponential",
+                "ddim_uniform",
+                "beta",
+                "normal",
+                "linear_quadratic",
+                "kl_optimal"
+              ]
+            }
+          ],
+          "steps": [
+            "INT",
+            {
+              "default": 20,
+              "min": 1,
+              "max": 10000
+            }
+          ],
+          "denoise": [
+            "FLOAT",
+            {
+              "default": 1.0,
+              "min": 0.0,
+              "max": 1.0,
+              "step": 0.01
+            }
+          ]
+        }
+      },
+      "input_order": {
+        "required": [
+          "model",
+          "scheduler",
+          "steps",
+          "denoise"
+        ]
+      },
+      "is_input_list": false,
+      "output": [
+        "SIGMAS"
+      ],
+      "output_is_list": [
+        false
+      ],
+      "output_name": [
+        "SIGMAS"
+      ],
+      "output_tooltips": [
+        null
+      ],
+      "output_matchtypes": null,
+      "name": "BasicScheduler",
+      "display_name": null,
+      "description": "",
+      "python_module": "comfy_extras.nodes_custom_sampler",
+      "category": "model/sampling/schedulers",
+      "output_node": false,
+      "deprecated": false,
+      "experimental": false,
+      "dev_only": false,
+      "api_node": false,
+      "price_badge": null,
+      "search_aliases": null,
+      "essentials_category": null,
+      "has_intermediate_output": false
+    },
+    "ClarityLoadH3Encoded": {
+      "input": {
+        "required": {
+          "cache_manifest": [
+            "STRING",
+            {
+              "default": "REPLACE_WITH_VERIFIED.h3cache.json"
+            }
+          ],
+          "manifest_sha256": [
+            "STRING",
+            {
+              "default": "REPLACE_WITH_64_HEX_SHA256"
+            }
+          ]
+        }
+      },
+      "input_order": {
+        "required": [
+          "cache_manifest",
+          "manifest_sha256"
+        ]
+      },
+      "is_input_list": false,
+      "output": [
+        "CONDITIONING",
+        "LATENT"
+      ],
+      "output_is_list": [
+        false,
+        false
+      ],
+      "output_name": [
+        "conditioning",
+        "latent"
+      ],
+      "name": "ClarityLoadH3Encoded",
+      "display_name": "Load H3 Encoded Data (isolated)",
+      "description": "",
+      "python_module": "custom_nodes.clarity_h3_cache",
+      "category": "clarity/h3",
+      "output_node": false,
+      "has_intermediate_output": false,
+      "search_aliases": []
+    },
+    "KSamplerSelect": {
+      "input": {
+        "required": {
+          "sampler_name": [
+            "COMBO",
+            {
+              "multiselect": false,
+              "options": [
+                "euler",
+                "euler_cfg_pp",
+                "euler_ancestral",
+                "euler_ancestral_cfg_pp",
+                "heun",
+                "heunpp2",
+                "exp_heun_2_x0",
+                "exp_heun_2_x0_sde",
+                "dpm_2",
+                "dpm_2_ancestral",
+                "lms",
+                "dpm_fast",
+                "dpm_adaptive",
+                "dpmpp_2s_ancestral",
+                "dpmpp_2s_ancestral_cfg_pp",
+                "dpmpp_sde",
+                "dpmpp_sde_gpu",
+                "dpmpp_2m",
+                "dpmpp_2m_cfg_pp",
+                "dpmpp_2m_sde",
+                "dpmpp_2m_sde_gpu",
+                "dpmpp_2m_sde_heun",
+                "dpmpp_2m_sde_heun_gpu",
+                "dpmpp_3m_sde",
+                "dpmpp_3m_sde_gpu",
+                "ddpm",
+                "lcm",
+                "ipndm",
+                "ipndm_v",
+                "deis",
+                "cfgpp_ud10_ab",
+                "res_multistep",
+                "res_multistep_cfg_pp",
+                "res_multistep_ancestral",
+                "res_multistep_ancestral_cfg_pp",
+                "gradient_estimation",
+                "gradient_estimation_cfg_pp",
+                "er_sde",
+                "seeds_2",
+                "seeds_3",
+                "sa_solver",
+                "sa_solver_pece",
+                "ddim",
+                "uni_pc",
+                "uni_pc_bh2"
+              ]
+            }
+          ]
+        }
+      },
+      "input_order": {
+        "required": [
+          "sampler_name"
+        ]
+      },
+      "is_input_list": false,
+      "output": [
+        "SAMPLER"
+      ],
+      "output_is_list": [
+        false
+      ],
+      "output_name": [
+        "SAMPLER"
+      ],
+      "output_tooltips": [
+        null
+      ],
+      "output_matchtypes": null,
+      "name": "KSamplerSelect",
+      "display_name": null,
+      "description": "",
+      "python_module": "comfy_extras.nodes_custom_sampler",
+      "category": "model/sampling/samplers",
+      "output_node": false,
+      "deprecated": false,
+      "experimental": false,
+      "dev_only": false,
+      "api_node": false,
+      "price_badge": null,
+      "search_aliases": null,
+      "essentials_category": null,
+      "has_intermediate_output": false
+    },
+    "LTXVSeparateAVLatent": {
+      "input": {
+        "required": {
+          "av_latent": [
+            "LATENT",
+            {}
+          ]
+        }
+      },
+      "input_order": {
+        "required": [
+          "av_latent"
+        ]
+      },
+      "is_input_list": false,
+      "output": [
+        "LATENT",
+        "LATENT"
+      ],
+      "output_is_list": [
+        false,
+        false
+      ],
+      "output_name": [
+        "video_latent",
+        "audio_latent"
+      ],
+      "output_tooltips": [
+        null,
+        null
+      ],
+      "output_matchtypes": null,
+      "name": "LTXVSeparateAVLatent",
+      "display_name": "Separate AV Latent",
+      "description": "Split a joint AV latent into its video and audio latents (any AV model, e.g. LTXV or MiniMax H3).",
+      "python_module": "comfy_extras.nodes_lt",
+      "category": "model/latent/ltxv",
+      "output_node": false,
+      "deprecated": false,
+      "experimental": false,
+      "dev_only": false,
+      "api_node": false,
+      "price_badge": null,
+      "search_aliases": null,
+      "essentials_category": null,
+      "has_intermediate_output": false
+    },
+    "MiniMaxH3ContextWindows": {
+      "input": {
+        "required": {
+          "model": [
+            "MODEL",
+            {
+              "tooltip": "The model to apply context windows to during sampling."
+            }
+          ],
+          "context_length": [
+            "INT",
+            {
+              "tooltip": "The length of the context window in real frames. Must be 17*n + 5.",
+              "default": 124,
+              "min": 22,
+              "max": 16384,
+              "step": 17
+            }
+          ],
+          "context_overlap": [
+            "INT",
+            {
+              "tooltip": "The overlap of the context window in real frames. Must be 17*n + 5.",
+              "default": 39,
+              "min": 5,
+              "step": 17
+            }
+          ],
+          "fuse_method": [
+            "COMBO",
+            {
+              "tooltip": "The method to use to fuse the context windows.",
+              "default": "pyramid",
+              "multiselect": false,
+              "options": [
+                "pyramid",
+                "relative",
+                "flat",
+                "overlap-linear"
+              ]
+            }
+          ],
+          "freenoise": [
+            "BOOLEAN",
+            {
+              "tooltip": "Whether to apply FreeNoise noise shuffling, improves window blending.",
+              "advanced": true,
+              "default": true
+            }
+          ],
+          "split_conds_to_windows": [
+            "BOOLEAN",
+            {
+              "tooltip": "Whether to split multiple conditionings (created by ConditionCombine) to each window based on region index.",
+              "advanced": true,
+              "default": false
+            }
+          ]
+        }
+      },
+      "input_order": {
+        "required": [
+          "model",
+          "context_length",
+          "context_overlap",
+          "fuse_method",
+          "freenoise",
+          "split_conds_to_windows"
+        ]
+      },
+      "is_input_list": false,
+      "output": [
+        "MODEL"
+      ],
+      "output_is_list": [
+        false
+      ],
+      "output_name": [
+        "MODEL"
+      ],
+      "output_tooltips": [
+        "The model with context windows applied during sampling."
+      ],
+      "output_matchtypes": null,
+      "name": "MiniMaxH3ContextWindows",
+      "display_name": "MiniMax H3 Context Windows",
+      "description": "Set context windows for MiniMax H3. Windows start on the model's 17-frame chunks to keep video and audio in sync.",
+      "python_module": "comfy_extras.nodes_context_windows",
+      "category": "model/patch/minimax",
+      "output_node": false,
+      "deprecated": false,
+      "experimental": true,
+      "dev_only": false,
+      "api_node": false,
+      "price_badge": null,
+      "search_aliases": null,
+      "essentials_category": null,
+      "has_intermediate_output": false
+    },
+    "RandomNoise": {
+      "input": {
+        "required": {
+          "noise_seed": [
+            "INT",
+            {
+              "default": 0,
+              "min": 0,
+              "max": 18446744073709551615,
+              "control_after_generate": true
+            }
+          ]
+        }
+      },
+      "input_order": {
+        "required": [
+          "noise_seed"
+        ]
+      },
+      "is_input_list": false,
+      "output": [
+        "NOISE"
+      ],
+      "output_is_list": [
+        false
+      ],
+      "output_name": [
+        "NOISE"
+      ],
+      "output_tooltips": [
+        null
+      ],
+      "output_matchtypes": null,
+      "name": "RandomNoise",
+      "display_name": null,
+      "description": "",
+      "python_module": "comfy_extras.nodes_custom_sampler",
+      "category": "model/sampling/noise",
+      "output_node": false,
+      "deprecated": false,
+      "experimental": false,
+      "dev_only": false,
+      "api_node": false,
+      "price_badge": null,
+      "search_aliases": null,
+      "essentials_category": null,
+      "has_intermediate_output": false
+    },
+    "SamplerCustomAdvanced": {
+      "input": {
+        "required": {
+          "noise": [
+            "NOISE",
+            {}
+          ],
+          "guider": [
+            "GUIDER",
+            {}
+          ],
+          "sampler": [
+            "SAMPLER",
+            {}
+          ],
+          "sigmas": [
+            "SIGMAS",
+            {}
+          ],
+          "latent_image": [
+            "LATENT",
+            {}
+          ]
+        }
+      },
+      "input_order": {
+        "required": [
+          "noise",
+          "guider",
+          "sampler",
+          "sigmas",
+          "latent_image"
+        ]
+      },
+      "is_input_list": false,
+      "output": [
+        "LATENT",
+        "LATENT"
+      ],
+      "output_is_list": [
+        false,
+        false
+      ],
+      "output_name": [
+        "output",
+        "denoised_output"
+      ],
+      "output_tooltips": [
+        null,
+        null
+      ],
+      "output_matchtypes": null,
+      "name": "SamplerCustomAdvanced",
+      "display_name": null,
+      "description": "",
+      "python_module": "comfy_extras.nodes_custom_sampler",
+      "category": "model/sampling/custom",
+      "output_node": false,
+      "deprecated": false,
+      "experimental": false,
+      "dev_only": false,
+      "api_node": false,
+      "price_badge": null,
+      "search_aliases": null,
+      "essentials_category": null,
+      "has_intermediate_output": false
+    },
+    "SaveLatent": {
+      "input": {
+        "required": {
+          "samples": [
+            "LATENT"
+          ],
+          "filename_prefix": [
+            "STRING",
+            {
+              "default": "latents/ComfyUI"
+            }
+          ]
+        },
+        "hidden": {
+          "prompt": "PROMPT",
+          "extra_pnginfo": "EXTRA_PNGINFO"
+        }
+      },
+      "input_order": {
+        "required": [
+          "samples",
+          "filename_prefix"
+        ],
+        "hidden": [
+          "prompt",
+          "extra_pnginfo"
+        ]
+      },
+      "is_input_list": false,
+      "output": [
+        "LATENT"
+      ],
+      "output_is_list": [
+        false
+      ],
+      "output_name": [
+        "samples"
+      ],
+      "name": "SaveLatent",
+      "display_name": "Save Latent",
+      "description": "",
+      "python_module": "nodes",
+      "category": "model/latent",
+      "output_node": true,
+      "has_intermediate_output": false,
+      "search_aliases": [
+        "export latent"
+      ]
+    },
+    "UnetLoaderGGUFAdvanced": {
+      "input": {
+        "required": {
+          "unet_name": [
+            [
+              "minimax_h3_fl2va_turbo_Q4_K_M.gguf"
+            ]
+          ],
+          "dequant_dtype": [
+            [
+              "default",
+              "target",
+              "float32",
+              "float16",
+              "bfloat16"
+            ],
+            {
+              "default": "default"
+            }
+          ],
+          "patch_dtype": [
+            [
+              "default",
+              "target",
+              "float32",
+              "float16",
+              "bfloat16"
+            ],
+            {
+              "default": "default"
+            }
+          ],
+          "patch_on_device": [
+            "BOOLEAN",
+            {
+              "default": false
+            }
+          ]
+        }
+      },
+      "input_order": {
+        "required": [
+          "unet_name",
+          "dequant_dtype",
+          "patch_dtype",
+          "patch_on_device"
+        ]
+      },
+      "is_input_list": false,
+      "output": [
+        "MODEL"
+      ],
+      "output_is_list": [
+        false
+      ],
+      "output_name": [
+        "MODEL"
+      ],
+      "name": "UnetLoaderGGUFAdvanced",
+      "display_name": "UNET Loader (GGUF/Advanced) ⚡",
+      "description": "",
+      "python_module": "custom_nodes.ComfyUI-GGUF-Loader",
+      "category": "🤖 CCTech/GGUF",
+      "output_node": false,
+      "has_intermediate_output": false,
+      "search_aliases": [
+        "load model",
+        "model loader",
+        "gguf",
+        "unet loader",
+        "diffusion model loader",
+        "quantized model",
+        "advanced"
+      ]
+    }
+  },
+  "resources": {
+    "available_ram_gib": 21.765,
+    "commit_headroom_gib": 48.533,
+    "disk_free_gib": {
+      "C:/": 41.594,
+      "D:/": 13.185,
+      "E:/": 41.716,
+      "F:\\": 11.739
+    },
+    "workspace_free_gib": 11.739
+  },
+  "queue": {
+    "queue_running": [],
+    "queue_pending": []
+  }
+}

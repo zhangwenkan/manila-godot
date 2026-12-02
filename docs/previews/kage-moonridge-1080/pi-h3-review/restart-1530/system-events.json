@@ -1,0 +1,200 @@
+[
+  {
+    "Time": "2026-11-28T13:23:10.0842502+08:00",
+    "Provider": "EventLog",
+    "Id": 6005,
+    "RecordId": 184782,
+    "Level": "信息",
+    "Message": "事件日志服务已启动。",
+    "Xml": "<Event xmlns='http://schemas.microsoft.com/win/2004/08/events/event'><System><Provider Name='EventLog'/><EventID Qualifiers='32768'>6005</EventID><Version>0</Version><Level>4</Level><Task>0</Task><Opcode>0</Opcode><Keywords>0x80000000000000</Keywords><TimeCreated SystemTime='2026-11-28T05:23:10.0842502Z'/><EventRecordID>184782</EventRecordID><Correlation/><Execution ProcessID='3568' ThreadID='3644'/><Channel>System</Channel><Computer>derwyn</Computer><Security/></System><EventData><Binary>EA070B0006001C00050017000A004F000000000000000000</Binary></EventData></Event>"
+  },
+  {
+    "Time": "2026-11-28T13:22:51.7686353+08:00",
+    "Provider": "Microsoft-Windows-Kernel-General",
+    "Id": 12,
+    "RecordId": 184791,
+    "Level": "信息",
+    "Message": "操作系统已在系统时间 ‎2026‎-‎11‎-‎28T05:22:51.500000000Z 启动。",
+    "Xml": "<Event xmlns='http://schemas.microsoft.com/win/2004/08/events/event'><System><Provider Name='Microsoft-Windows-Kernel-General' Guid='{a68ca8b7-004f-d7b6-a698-07e2de0f1f5d}'/><EventID>12</EventID><Version>0</Version><Level>4</Level><Task>1</Task><Opcode>0</Opcode><Keywords>0x8000000000000080</Keywords><TimeCreated SystemTime='2026-11-28T05:22:51.7686353Z'/><EventRecordID>184791</EventRecordID><Correlation/><Execution ProcessID='4' ThreadID='8'/><Channel>System</Channel><Computer>derwyn</Computer><Security UserID='S-1-5-18'/></System><EventData><Data Name='MajorVersion'>10</Data><Data Name='MinorVersion'>0</Data><Data Name='BuildVersion'>26100</Data><Data Name='QfeVersion'>9974</Data><Data Name='ServiceVersion'>0</Data><Data Name='BootMode'>0</Data><Data Name='StartTime'>2026-11-28T05:22:51.5000000Z</Data></EventData></Event>"
+  },
+  {
+    "Time": "2026-11-28T13:42:07.4369094+08:00",
+    "Provider": "disk",
+    "Id": 153,
+    "RecordId": 184955,
+    "Level": "警告",
+    "Message": "已在磁盘 1 (PDO 名称: \\Device\\0000009e)的逻辑块地址 0x0 处重试 IO 操作。",
+    "Xml": "<Event xmlns='http://schemas.microsoft.com/win/2004/08/events/event'><System><Provider Name='disk'/><EventID Qualifiers='32772'>153</EventID><Version>0</Version><Level>3</Level><Task>0</Task><Opcode>0</Opcode><Keywords>0x80000000000000</Keywords><TimeCreated SystemTime='2026-11-28T05:42:07.4369094Z'/><EventRecordID>184955</EventRecordID><Correlation/><Execution ProcessID='4' ThreadID='440'/><Channel>System</Channel><Computer>derwyn</Computer><Security/></System><EventData><Data>\\Device\\Harddisk1\\DR1</Data><Data>0x0</Data><Data>1</Data><Data>\\Device\\0000009e</Data><Binary>0F0118000400400000000000990004800000000000000000000000000000000000000000000000000002042870000B000000000A000000004701000000002D2D</Binary></EventData></Event>"
+  },
+  {
+    "Time": "2026-11-28T13:42:11.4846479+08:00",
+    "Provider": "disk",
+    "Id": 153,
+    "RecordId": 184956,
+    "Level": "警告",
+    "Message": "已在磁盘 1 (PDO 名称: \\Device\\0000009e)的逻辑块地址 0x0 处重试 IO 操作。",
+    "Xml": "<Event xmlns='http://schemas.microsoft.com/win/2004/08/events/event'><System><Provider Name='disk'/><EventID Qualifiers='32772'>153</EventID><Version>0</Version><Level>3</Level><Task>0</Task><Opcode>0</Opcode><Keywords>0x80000000000000</Keywords><TimeCreated SystemTime='2026-11-28T05:42:11.4846479Z'/><EventRecordID>184956</EventRecordID><Correlation/><Execution ProcessID='4' ThreadID='732'/><Channel>System</Channel><Computer>derwyn</Computer><Security/></System><EventData><Data>\\Device\\Harddisk1\\DR1</Data><Data>0x0</Data><Data>1</Data><Data>\\Device\\0000009e</Data><Binary>0F0118000400400000000000990004800000000000000000000000000000000000000000000000000002042870000B000000000A000000004701000000002D2D</Binary></EventData></Event>"
+  },
+  {
+    "Time": "2026-11-28T14:08:13.7690649+08:00",
+    "Provider": "Microsoft-Windows-Kernel-General",
+    "Id": 12,
+    "RecordId": 184961,
+    "Level": "信息",
+    "Message": "操作系统已在系统时间 ‎2026‎-‎11‎-‎28T06:08:13.500000000Z 启动。",
+    "Xml": "<Event xmlns='http://schemas.microsoft.com/win/2004/08/events/event'><System><Provider Name='Microsoft-Windows-Kernel-General' Guid='{a68ca8b7-004f-d7b6-a698-07e2de0f1f5d}'/><EventID>12</EventID><Version>0</Version><Level>4</Level><Task>1</Task><Opcode>0</Opcode><Keywords>0x8000000000000080</Keywords><TimeCreated SystemTime='2026-11-28T06:08:13.7690649Z'/><EventRecordID>184961</EventRecordID><Correlation/><Execution ProcessID='4' ThreadID='8'/><Channel>System</Channel><Computer>derwyn</Computer><Security UserID='S-1-5-18'/></System><EventData><Data Name='MajorVersion'>10</Data><Data Name='MinorVersion'>0</Data><Data Name='BuildVersion'>26100</Data><Data Name='QfeVersion'>9974</Data><Data Name='ServiceVersion'>0</Data><Data Name='BootMode'>0</Data><Data Name='StartTime'>2026-11-28T06:08:13.5000000Z</Data></EventData></Event>"
+  },
+  {
+    "Time": "2026-11-28T14:08:33.6533950+08:00",
+    "Provider": "EventLog",
+    "Id": 6008,
+    "RecordId": 184967,
+    "Level": "错误",
+    "Message": "上一次系统的 13:48:10 在 ‎2026/‎11/‎28 上的关闭是意外的。",
+    "Xml": "<Event xmlns='http://schemas.microsoft.com/win/2004/08/events/event'><System><Provider Name='EventLog'/><EventID Qualifiers='32768'>6008</EventID><Version>0</Version><Level>2</Level><Task>0</Task><Opcode>0</Opcode><Keywords>0x80000000000000</Keywords><TimeCreated SystemTime='2026-11-28T06:08:33.6533950Z'/><EventRecordID>184967</EventRecordID><Correlation/><Execution ProcessID='3608' ThreadID='3664'/><Channel>System</Channel><Computer>derwyn</Computer><Security/></System><EventData><Data>13:48:10</Data><Data>‎2026/‎11/‎28</Data><Data></Data><Data></Data><Data>1518</Data><Data></Data><Data></Data><Binary>EA070B0006001C000D0030000A004D00EA070B0006001C00050030000A004D00DC0500003C00000001000000DC050000010000001E0000000100000000000000</Binary></EventData></Event>"
+  },
+  {
+    "Time": "2026-11-28T14:08:33.6543898+08:00",
+    "Provider": "EventLog",
+    "Id": 6005,
+    "RecordId": 184969,
+    "Level": "信息",
+    "Message": "事件日志服务已启动。",
+    "Xml": "<Event xmlns='http://schemas.microsoft.com/win/2004/08/events/event'><System><Provider Name='EventLog'/><EventID Qualifiers='32768'>6005</EventID><Version>0</Version><Level>4</Level><Task>0</Task><Opcode>0</Opcode><Keywords>0x80000000000000</Keywords><TimeCreated SystemTime='2026-11-28T06:08:33.6543898Z'/><EventRecordID>184969</EventRecordID><Correlation/><Execution ProcessID='3608' ThreadID='3664'/><Channel>System</Channel><Computer>derwyn</Computer><Security/></System><EventData><Binary>EA070B0006001C000600080021008C020000000000000000</Binary></EventData></Event>"
+  },
+  {
+    "Time": "2026-11-28T14:08:17.8477966+08:00",
+    "Provider": "Microsoft-Windows-Kernel-Power",
+    "Id": 41,
+    "RecordId": 185004,
+    "Level": "关键",
+    "Message": "系统已在未先正常关机的情况下重新启动。如果系统停止响应、发生崩溃或意外断电，则可能会导致此错误。",
+    "Xml": "<Event xmlns='http://schemas.microsoft.com/win/2004/08/events/event'><System><Provider Name='Microsoft-Windows-Kernel-Power' Guid='{331c3b3a-2005-44c2-ac5e-77220c37d6b4}'/><EventID>41</EventID><Version>10</Version><Level>1</Level><Task>63</Task><Opcode>0</Opcode><Keywords>0x8000400000000002</Keywords><TimeCreated SystemTime='2026-11-28T06:08:17.8477966Z'/><EventRecordID>185004</EventRecordID><Correlation/><Execution ProcessID='4' ThreadID='8'/><Channel>System</Channel><Computer>derwyn</Computer><Security UserID='S-1-5-18'/></System><EventData><Data Name='BugcheckCode'>0</Data><Data Name='BugcheckParameter1'>0x0</Data><Data Name='BugcheckParameter2'>0x0</Data><Data Name='BugcheckParameter3'>0x0</Data><Data Name='BugcheckParameter4'>0x0</Data><Data Name='SleepInProgress'>0</Data><Data Name='PowerButtonTimestamp'>0</Data><Data Name='BootAppStatus'>0</Data><Data Name='Checkpoint'>0</Data><Data Name='ConnectedStandbyInProgress'>false</Data><Data Name='SystemSleepTransitionsToOn'>0</Data><Data Name='CsEntryScenarioInstanceId'>0</Data><Data Name='BugcheckInfoFromEFI'>false</Data><Data Name='CheckpointStatus'>0</Data><Data Name='CsEntryScenarioInstanceIdV2'>0</Data><Data Name='LongPowerButtonPressDetected'>false</Data><Data Name='LidReliability'>false</Data><Data Name='InputSuppressionState'>0</Data><Data Name='PowerButtonSuppressionState'>0</Data><Data Name='LidState'>3</Data><Data Name='WHEABootErrorCount'>0</Data></EventData></Event>"
+  },
+  {
+    "Time": "2026-11-28T14:22:00.1560713+08:00",
+    "Provider": "User32",
+    "Id": 1074,
+    "RecordId": 185158,
+    "Level": "信息",
+    "Message": "进程 C:\\Windows\\SystemApps\\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\\StartMenuExperienceHost.exe (DERWYN) 由于以下原因已代表用户 derwyn\\derwyn king 启动计算机 DERWYN 的 重启: 其他(计划外)\r\n 原因代码: 0x0\r\n 关机类型: 重启\r\n 注释: ",
+    "Xml": "<Event xmlns='http://schemas.microsoft.com/win/2004/08/events/event'><System><Provider Name='User32' Guid='{b0aa8734-56f7-41cc-b2f4-de228e98b946}' EventSourceName='User32'/><EventID Qualifiers='32768'>1074</EventID><Version>0</Version><Level>4</Level><Task>0</Task><Opcode>0</Opcode><Keywords>0x8080000000000000</Keywords><TimeCreated SystemTime='2026-11-28T06:22:00.1560713Z'/><EventRecordID>185158</EventRecordID><Correlation/><Execution ProcessID='1064' ThreadID='5752'/><Channel>System</Channel><Computer>derwyn</Computer><Security UserID='S-1-5-21-2317408955-1676591004-2321057569-1001'/></System><EventData><Data Name='param1'>C:\\Windows\\SystemApps\\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\\StartMenuExperienceHost.exe (DERWYN)</Data><Data Name='param2'>DERWYN</Data><Data Name='param3'>其他(计划外)</Data><Data Name='param4'>0x0</Data><Data Name='param5'>重启</Data><Data Name='param6'></Data><Data Name='param7'>derwyn\\derwyn king</Data></EventData></Event>"
+  },
+  {
+    "Time": "2026-11-28T14:22:12.3432109+08:00",
+    "Provider": "EventLog",
+    "Id": 6006,
+    "RecordId": 185165,
+    "Level": "信息",
+    "Message": "事件日志服务已停止。",
+    "Xml": "<Event xmlns='http://schemas.microsoft.com/win/2004/08/events/event'><System><Provider Name='EventLog'/><EventID Qualifiers='32768'>6006</EventID><Version>0</Version><Level>4</Level><Task>0</Task><Opcode>0</Opcode><Keywords>0x80000000000000</Keywords><TimeCreated SystemTime='2026-11-28T06:22:12.3432109Z'/><EventRecordID>185165</EventRecordID><Correlation/><Execution ProcessID='3608' ThreadID='16428'/><Channel>System</Channel><Computer>derwyn</Computer><Security/></System><EventData><Binary>0100000000000000</Binary></EventData></Event>"
+  },
+  {
+    "Time": "2026-11-28T14:22:58.6654408+08:00",
+    "Provider": "EventLog",
+    "Id": 6005,
+    "RecordId": 185173,
+    "Level": "信息",
+    "Message": "事件日志服务已启动。",
+    "Xml": "<Event xmlns='http://schemas.microsoft.com/win/2004/08/events/event'><System><Provider Name='EventLog'/><EventID Qualifiers='32768'>6005</EventID><Version>0</Version><Level>4</Level><Task>0</Task><Opcode>0</Opcode><Keywords>0x80000000000000</Keywords><TimeCreated SystemTime='2026-11-28T06:22:58.6654408Z'/><EventRecordID>185173</EventRecordID><Correlation/><Execution ProcessID='3664' ThreadID='3716'/><Channel>System</Channel><Computer>derwyn</Computer><Security/></System><EventData><Binary>EA070B0006001C00060016003A0098020000000000000000</Binary></EventData></Event>"
+  },
+  {
+    "Time": "2026-11-28T14:22:18.6182729+08:00",
+    "Provider": "Microsoft-Windows-Kernel-General",
+    "Id": 13,
+    "RecordId": 185179,
+    "Level": "信息",
+    "Message": "操作系统将在系统时间 ‎2026‎-‎11‎-‎28T06:22:18.618271300Z 关闭。",
+    "Xml": "<Event xmlns='http://schemas.microsoft.com/win/2004/08/events/event'><System><Provider Name='Microsoft-Windows-Kernel-General' Guid='{a68ca8b7-004f-d7b6-a698-07e2de0f1f5d}'/><EventID>13</EventID><Version>0</Version><Level>4</Level><Task>2</Task><Opcode>0</Opcode><Keywords>0x8000000000000080</Keywords><TimeCreated SystemTime='2026-11-28T06:22:18.6182729Z'/><EventRecordID>185179</EventRecordID><Correlation/><Execution ProcessID='4' ThreadID='3012'/><Channel>System</Channel><Computer>derwyn</Computer><Security/></System><EventData><Data Name='StopTime'>2026-11-28T06:22:18.6182713Z</Data></EventData></Event>"
+  },
+  {
+    "Time": "2026-11-28T14:22:40.7661434+08:00",
+    "Provider": "Microsoft-Windows-Kernel-General",
+    "Id": 12,
+    "RecordId": 185180,
+    "Level": "信息",
+    "Message": "操作系统已在系统时间 ‎2026‎-‎11‎-‎28T06:22:40.500000000Z 启动。",
+    "Xml": "<Event xmlns='http://schemas.microsoft.com/win/2004/08/events/event'><System><Provider Name='Microsoft-Windows-Kernel-General' Guid='{a68ca8b7-004f-d7b6-a698-07e2de0f1f5d}'/><EventID>12</EventID><Version>0</Version><Level>4</Level><Task>1</Task><Opcode>0</Opcode><Keywords>0x8000000000000080</Keywords><TimeCreated SystemTime='2026-11-28T06:22:40.7661434Z'/><EventRecordID>185180</EventRecordID><Correlation/><Execution ProcessID='4' ThreadID='8'/><Channel>System</Channel><Computer>derwyn</Computer><Security UserID='S-1-5-18'/></System><EventData><Data Name='MajorVersion'>10</Data><Data Name='MinorVersion'>0</Data><Data Name='BuildVersion'>26100</Data><Data Name='QfeVersion'>9974</Data><Data Name='ServiceVersion'>0</Data><Data Name='BootMode'>0</Data><Data Name='StartTime'>2026-11-28T06:22:40.5000000Z</Data></EventData></Event>"
+  },
+  {
+    "Time": "2026-11-28T15:16:53.7548946+08:00",
+    "Provider": "Microsoft-Windows-Kernel-General",
+    "Id": 12,
+    "RecordId": 185356,
+    "Level": "信息",
+    "Message": "操作系统已在系统时间 ‎2026‎-‎11‎-‎28T07:16:53.500000000Z 启动。",
+    "Xml": "<Event xmlns='http://schemas.microsoft.com/win/2004/08/events/event'><System><Provider Name='Microsoft-Windows-Kernel-General' Guid='{a68ca8b7-004f-d7b6-a698-07e2de0f1f5d}'/><EventID>12</EventID><Version>0</Version><Level>4</Level><Task>1</Task><Opcode>0</Opcode><Keywords>0x8000000000000080</Keywords><TimeCreated SystemTime='2026-11-28T07:16:53.7548946Z'/><EventRecordID>185356</EventRecordID><Correlation/><Execution ProcessID='4' ThreadID='8'/><Channel>System</Channel><Computer>derwyn</Computer><Security UserID='S-1-5-18'/></System><EventData><Data Name='MajorVersion'>10</Data><Data Name='MinorVersion'>0</Data><Data Name='BuildVersion'>26100</Data><Data Name='QfeVersion'>9974</Data><Data Name='ServiceVersion'>0</Data><Data Name='BootMode'>0</Data><Data Name='StartTime'>2026-11-28T07:16:53.5000000Z</Data></EventData></Event>"
+  },
+  {
+    "Time": "2026-11-28T15:17:11.7741830+08:00",
+    "Provider": "EventLog",
+    "Id": 6008,
+    "RecordId": 185362,
+    "Level": "错误",
+    "Message": "上一次系统的 15:12:58 在 ‎2026/‎11/‎28 上的关闭是意外的。",
+    "Xml": "<Event xmlns='http://schemas.microsoft.com/win/2004/08/events/event'><System><Provider Name='EventLog'/><EventID Qualifiers='32768'>6008</EventID><Version>0</Version><Level>2</Level><Task>0</Task><Opcode>0</Opcode><Keywords>0x80000000000000</Keywords><TimeCreated SystemTime='2026-11-28T07:17:11.7741830Z'/><EventRecordID>185362</EventRecordID><Correlation/><Execution ProcessID='3596' ThreadID='3648'/><Channel>System</Channel><Computer>derwyn</Computer><Security/></System><EventData><Data>15:12:58</Data><Data>‎2026/‎11/‎28</Data><Data></Data><Data></Data><Data>3018</Data><Data></Data><Data></Data><Binary>EA070B0006001C000F000C003A00B202EA070B0006001C0007000C003A00B202DC0500003C00000001000000DC050000010000001E0000000100000000000000</Binary></EventData></Event>"
+  },
+  {
+    "Time": "2026-11-28T15:17:11.7749521+08:00",
+    "Provider": "EventLog",
+    "Id": 6005,
+    "RecordId": 185364,
+    "Level": "信息",
+    "Message": "事件日志服务已启动。",
+    "Xml": "<Event xmlns='http://schemas.microsoft.com/win/2004/08/events/event'><System><Provider Name='EventLog'/><EventID Qualifiers='32768'>6005</EventID><Version>0</Version><Level>4</Level><Task>0</Task><Opcode>0</Opcode><Keywords>0x80000000000000</Keywords><TimeCreated SystemTime='2026-11-28T07:17:11.7749521Z'/><EventRecordID>185364</EventRecordID><Correlation/><Execution ProcessID='3596' ThreadID='3648'/><Channel>System</Channel><Computer>derwyn</Computer><Security/></System><EventData><Binary>EA070B0006001C00070011000B0005030000000000000000</Binary></EventData></Event>"
+  },
+  {
+    "Time": "2026-11-28T15:16:56.0923519+08:00",
+    "Provider": "Microsoft-Windows-Kernel-Power",
+    "Id": 41,
+    "RecordId": 185399,
+    "Level": "关键",
+    "Message": "系统已在未先正常关机的情况下重新启动。如果系统停止响应、发生崩溃或意外断电，则可能会导致此错误。",
+    "Xml": "<Event xmlns='http://schemas.microsoft.com/win/2004/08/events/event'><System><Provider Name='Microsoft-Windows-Kernel-Power' Guid='{331c3b3a-2005-44c2-ac5e-77220c37d6b4}'/><EventID>41</EventID><Version>10</Version><Level>1</Level><Task>63</Task><Opcode>0</Opcode><Keywords>0x8000400000000002</Keywords><TimeCreated SystemTime='2026-11-28T07:16:56.0923519Z'/><EventRecordID>185399</EventRecordID><Correlation/><Execution ProcessID='4' ThreadID='8'/><Channel>System</Channel><Computer>derwyn</Computer><Security UserID='S-1-5-18'/></System><EventData><Data Name='BugcheckCode'>0</Data><Data Name='BugcheckParameter1'>0x0</Data><Data Name='BugcheckParameter2'>0x0</Data><Data Name='BugcheckParameter3'>0x0</Data><Data Name='BugcheckParameter4'>0x0</Data><Data Name='SleepInProgress'>0</Data><Data Name='PowerButtonTimestamp'>0</Data><Data Name='BootAppStatus'>0</Data><Data Name='Checkpoint'>0</Data><Data Name='ConnectedStandbyInProgress'>false</Data><Data Name='SystemSleepTransitionsToOn'>0</Data><Data Name='CsEntryScenarioInstanceId'>0</Data><Data Name='BugcheckInfoFromEFI'>false</Data><Data Name='CheckpointStatus'>0</Data><Data Name='CsEntryScenarioInstanceIdV2'>0</Data><Data Name='LongPowerButtonPressDetected'>false</Data><Data Name='LidReliability'>false</Data><Data Name='InputSuppressionState'>0</Data><Data Name='PowerButtonSuppressionState'>0</Data><Data Name='LidState'>3</Data><Data Name='WHEABootErrorCount'>0</Data></EventData></Event>"
+  },
+  {
+    "Time": "2026-11-28T15:30:11.3458659+08:00",
+    "Provider": "User32",
+    "Id": 1074,
+    "RecordId": 185546,
+    "Level": "信息",
+    "Message": "进程 C:\\Windows\\system32\\winlogon.exe (DERWYN) 由于以下原因已代表用户 NT AUTHORITY\\SYSTEM 启动计算机 DERWYN 的 重启: 没有找到这个原因的标题\r\n 原因代码: 0x500ff\r\n 关机类型: 重启\r\n 注释: ",
+    "Xml": "<Event xmlns='http://schemas.microsoft.com/win/2004/08/events/event'><System><Provider Name='User32' Guid='{b0aa8734-56f7-41cc-b2f4-de228e98b946}' EventSourceName='User32'/><EventID Qualifiers='32768'>1074</EventID><Version>0</Version><Level>4</Level><Task>0</Task><Opcode>0</Opcode><Keywords>0x8080000000000000</Keywords><TimeCreated SystemTime='2026-11-28T07:30:11.3458659Z'/><EventRecordID>185546</EventRecordID><Correlation/><Execution ProcessID='1120' ThreadID='2220'/><Channel>System</Channel><Computer>derwyn</Computer><Security UserID='S-1-5-18'/></System><EventData><Data Name='param1'>C:\\Windows\\system32\\winlogon.exe (DERWYN)</Data><Data Name='param2'>DERWYN</Data><Data Name='param3'>没有找到这个原因的标题</Data><Data Name='param4'>0x500ff</Data><Data Name='param5'>重启</Data><Data Name='param6'></Data><Data Name='param7'>NT AUTHORITY\\SYSTEM</Data></EventData></Event>"
+  },
+  {
+    "Time": "2026-11-28T15:30:13.4290244+08:00",
+    "Provider": "EventLog",
+    "Id": 6006,
+    "RecordId": 185548,
+    "Level": "信息",
+    "Message": "事件日志服务已停止。",
+    "Xml": "<Event xmlns='http://schemas.microsoft.com/win/2004/08/events/event'><System><Provider Name='EventLog'/><EventID Qualifiers='32768'>6006</EventID><Version>0</Version><Level>4</Level><Task>0</Task><Opcode>0</Opcode><Keywords>0x80000000000000</Keywords><TimeCreated SystemTime='2026-11-28T07:30:13.4290244Z'/><EventRecordID>185548</EventRecordID><Correlation/><Execution ProcessID='3596' ThreadID='21312'/><Channel>System</Channel><Computer>derwyn</Computer><Security/></System><EventData><Binary>0100000000000000</Binary></EventData></Event>"
+  },
+  {
+    "Time": "2026-11-28T15:30:59.9132248+08:00",
+    "Provider": "EventLog",
+    "Id": 6005,
+    "RecordId": 185555,
+    "Level": "信息",
+    "Message": "事件日志服务已启动。",
+    "Xml": "<Event xmlns='http://schemas.microsoft.com/win/2004/08/events/event'><System><Provider Name='EventLog'/><EventID Qualifiers='32768'>6005</EventID><Version>0</Version><Level>4</Level><Task>0</Task><Opcode>0</Opcode><Keywords>0x80000000000000</Keywords><TimeCreated SystemTime='2026-11-28T07:30:59.9132248Z'/><EventRecordID>185555</EventRecordID><Correlation/><Execution ProcessID='3584' ThreadID='3632'/><Channel>System</Channel><Computer>derwyn</Computer><Security/></System><EventData><Binary>EA070B0006001C0007001E003B0090030000000000000000</Binary></EventData></Event>"
+  },
+  {
+    "Time": "2026-11-28T15:30:19.7334396+08:00",
+    "Provider": "Microsoft-Windows-Kernel-General",
+    "Id": 13,
+    "RecordId": 185563,
+    "Level": "信息",
+    "Message": "操作系统将在系统时间 ‎2026‎-‎11‎-‎28T07:30:19.733437400Z 关闭。",
+    "Xml": "<Event xmlns='http://schemas.microsoft.com/win/2004/08/events/event'><System><Provider Name='Microsoft-Windows-Kernel-General' Guid='{a68ca8b7-004f-d7b6-a698-07e2de0f1f5d}'/><EventID>13</EventID><Version>0</Version><Level>4</Level><Task>2</Task><Opcode>0</Opcode><Keywords>0x8000000000000080</Keywords><TimeCreated SystemTime='2026-11-28T07:30:19.7334396Z'/><EventRecordID>185563</EventRecordID><Correlation/><Execution ProcessID='4' ThreadID='3240'/><Channel>System</Channel><Computer>derwyn</Computer><Security/></System><EventData><Data Name='StopTime'>2026-11-28T07:30:19.7334374Z</Data></EventData></Event>"
+  },
+  {
+    "Time": "2026-11-28T15:30:41.7666291+08:00",
+    "Provider": "Microsoft-Windows-Kernel-General",
+    "Id": 12,
+    "RecordId": 185564,
+    "Level": "信息",
+    "Message": "操作系统已在系统时间 ‎2026‎-‎11‎-‎28T07:30:41.500000000Z 启动。",
+    "Xml": "<Event xmlns='http://schemas.microsoft.com/win/2004/08/events/event'><System><Provider Name='Microsoft-Windows-Kernel-General' Guid='{a68ca8b7-004f-d7b6-a698-07e2de0f1f5d}'/><EventID>12</EventID><Version>0</Version><Level>4</Level><Task>1</Task><Opcode>0</Opcode><Keywords>0x8000000000000080</Keywords><TimeCreated SystemTime='2026-11-28T07:30:41.7666291Z'/><EventRecordID>185564</EventRecordID><Correlation/><Execution ProcessID='4' ThreadID='8'/><Channel>System</Channel><Computer>derwyn</Computer><Security UserID='S-1-5-18'/></System><EventData><Data Name='MajorVersion'>10</Data><Data Name='MinorVersion'>0</Data><Data Name='BuildVersion'>26100</Data><Data Name='QfeVersion'>9974</Data><Data Name='ServiceVersion'>0</Data><Data Name='BootMode'>0</Data><Data Name='StartTime'>2026-11-28T07:30:41.5000000Z</Data></EventData></Event>"
+  }
+]

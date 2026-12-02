@@ -1,0 +1,228 @@
+{
+  "date": "2026-11-29",
+  "purpose": "Read-only source/metadata calculation. No weights downloaded or inference executed.",
+  "codeCommit": "d95d151",
+  "units": "GB=10^9 bytes; GiB=2^30 bytes",
+  "metadataSources": [
+    "https://huggingface.co/api/models/nihui-szyl/h3-ncnn/tree/main?recursive=true&expand=false",
+    "https://huggingface.co/api/models/Pika-Labs/Pika-H3-Flex-Turbo-LoRA/tree/main?recursive=true&expand=false",
+    "https://huggingface.co/api/models/Lakonik/pi-H3/tree/main?recursive=true&expand=false",
+    "https://huggingface.co/api/models/larryvrh/MiniMax-H3-Turbo-Lora/tree/main?recursive=true&expand=false"
+  ],
+  "baseFiles": [
+    {
+      "path": "config.json",
+      "bytes": 241
+    },
+    {
+      "path": "h3/LICENSE",
+      "bytes": 17604
+    },
+    {
+      "path": "h3/NOTICE",
+      "bytes": 412
+    },
+    {
+      "path": "h3/processor/added_tokens.txt",
+      "bytes": 366
+    },
+    {
+      "path": "h3/processor/merges.txt",
+      "bytes": 1671839
+    },
+    {
+      "path": "h3/processor/vocab.txt",
+      "bytes": 1521492
+    },
+    {
+      "path": "h3/text_encoder/embedding.bin",
+      "bytes": 1555824644
+    },
+    {
+      "path": "h3/text_encoder/text_encoder.ncnn.bin",
+      "bytes": 48760884200
+    },
+    {
+      "path": "h3/text_encoder/text_encoder.ncnn.param",
+      "bytes": 87392
+    },
+    {
+      "path": "h3/transformer/fl2va/transformer-core.ncnn.bin",
+      "bytes": 40139518216
+    },
+    {
+      "path": "h3/transformer/fl2va/transformer-core.ncnn.param",
+      "bytes": 140279
+    },
+    {
+      "path": "h3/transformer/fl2va/fixed-build/modulations.ncnn.bin",
+      "bytes": 26142079912
+    },
+    {
+      "path": "h3/transformer/fl2va/fixed-build/modulations.ncnn.param",
+      "bytes": 6061
+    },
+    {
+      "path": "h3/vae/decoder.ncnn.bin",
+      "bytes": 9694134328
+    },
+    {
+      "path": "h3/vae/decoder.ncnn.param",
+      "bytes": 83992
+    },
+    {
+      "path": "h3/vae/encoder_spatial.ncnn.bin",
+      "bytes": 242386952
+    },
+    {
+      "path": "h3/vae/encoder_spatial.ncnn.param",
+      "bytes": 13005
+    },
+    {
+      "path": "h3/audio_vae/decoder.ncnn.bin",
+      "bytes": 261417816
+    },
+    {
+      "path": "h3/audio_vae/decoder.ncnn.param",
+      "bytes": 70145
+    },
+    {
+      "path": "h3/vision/vision_encoder.ncnn.bin",
+      "bytes": 1185534856
+    },
+    {
+      "path": "h3/vision/vision_encoder.ncnn.param",
+      "bytes": 39716
+    },
+    {
+      "path": "h3/vision/vision_pos_embed.f32",
+      "bytes": 10616832
+    }
+  ],
+  "calculation": {
+    "baseOnlyNoBank": {
+      "bytes": 127996050300,
+      "GB": 127.9960503,
+      "GiB": 119.20561110600829
+    },
+    "FLDefault50VideoBankOnly": {
+      "bytes": 129412003479,
+      "GB": 129.412003479,
+      "GiB": 120.52432026620954
+    },
+    "READMET2VAThenFLAddBothNoneAndVideoBanks": {
+      "bytes": 130352739762,
+      "GB": 130.352739762,
+      "GiB": 121.4004492033273
+    },
+    "Larry4WithoutBank": {
+      "bytes": 128775900172,
+      "GB": 128.775900172,
+      "GiB": 119.93190289661288
+    },
+    "Pika4Or8HDWithoutBank": {
+      "bytes": 131908361700,
+      "GB": 131.9083617,
+      "GiB": 122.84923503175378
+    },
+    "Pi4WithoutOptionalBank": {
+      "bytes": 128518826372,
+      "GB": 128.518826372,
+      "GiB": 119.6924842633307
+    },
+    "Pi4WithOptionalVideoBank": {
+      "bytes": 128635206426,
+      "GB": 128.635206426,
+      "GiB": 119.80087163485587
+    },
+    "largestSingleFile": {
+      "bytes": 48760884200,
+      "GB": 48.7608842,
+      "GiB": 45.41211221367121
+    }
+  },
+  "extraFiles": [
+    {
+      "repo": "nihui-szyl/h3-ncnn",
+      "path": "h3/transformer/fl2va/fixed-modulations-bf16-steps50-none.bin",
+      "bytes": 940736283
+    },
+    {
+      "repo": "nihui-szyl/h3-ncnn",
+      "path": "h3/transformer/fl2va/fixed-modulations-bf16-steps50-video.bin",
+      "bytes": 1415953179
+    },
+    {
+      "repo": "nihui-szyl/h3-ncnn",
+      "path": "h3/transformer/pi-h3.safetensors",
+      "bytes": 19392264
+    },
+    {
+      "repo": "nihui-szyl/h3-ncnn",
+      "path": "h3/transformer/fl2va/fixed-modulations-bf16-pi-h3-4step-video.bin",
+      "bytes": 116380054
+    },
+    {
+      "repo": "Lakonik/pi-H3",
+      "path": "pi_h3_4step_adapter/diffusion_pytorch_model.safetensors",
+      "bytes": 503383808
+    },
+    {
+      "repo": "larryvrh/MiniMax-H3-Turbo-Lora",
+      "path": "minimax_h3_turbo_4step.safetensors",
+      "bytes": 779849872
+    },
+    {
+      "repo": "Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
+      "path": "pika_h3_flex_turbo_4step_fl2va.safetensors",
+      "bytes": 3912311400
+    },
+    {
+      "repo": "Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
+      "path": "pika_h3_flex_turbo_8step_hd_fl2va.safetensors",
+      "bytes": 3912311400
+    }
+  ],
+  "assumptions": [
+    "FL2VA static first/last images, generated stereo audio, no input audio/video.",
+    "Temporal video encoder and audio encoder excluded. Ref2VA weights excluded.",
+    "config.json and legal files included for completeness; tiny nonruntime files do not affect rounded conclusions.",
+    "Stock unmodified d95d151. fixed-build .param/.bin are mandatory for bank fingerprints even in pi mode.",
+    "Portable banks optional for download: missing bank is built and cached; download subtotal does not include generated bank.",
+    "Pika lite rank32 exists but untested matching filename/preset and tensor support; excluded from concrete recommended ranges.",
+    "Download temp/cache duplication, executable, outputs and tens-of-GiB streamed weight temporary storage excluded.",
+    "Metadata tree files were read only; sums are not empirical installation measurements."
+  ],
+  "evidence": [
+    {
+      "file": "ncnn-d95d151-condition_tables.cpp",
+      "lines": [
+        141,
+        157,
+        223,
+        261
+      ],
+      "point": "bank_model_key always includes core and producer param/bin; both portable and runtime cached banks call it"
+    },
+    {
+      "file": "ncnn-d95d151-modulation_builder.cpp",
+      "lines": [
+        38,
+        49
+      ],
+      "point": "pi skips executing producer but does not bypass prior fingerprint checks"
+    },
+    {
+      "file": "ncnn-d95d151-models.cpp",
+      "lines": [
+        159,
+        180
+      ],
+      "point": "H3_WEIGHT_TMPDIR checked for plan.disk_weights"
+    },
+    {
+      "file": "ncnn-README-d95d151.md",
+      "point": "Keep fixed-build; temporary weight disk needs tens of GiB; mapped weight RAM may exceed plan"
+    }
+  ]
+}

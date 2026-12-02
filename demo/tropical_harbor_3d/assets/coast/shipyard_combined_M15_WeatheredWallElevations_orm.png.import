@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bs1yypsdnaj2r"
 path.s3tc="res://.godot/imported/shipyard_combined_M15_WeatheredWallElevations_orm.png-9fbd8fd95941e5e38564a71ec1df0234.s3tc.ctex"
+path.etc2="res://.godot/imported/shipyard_combined_M15_WeatheredWallElevations_orm.png-9fbd8fd95941e5e38564a71ec1df0234.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/coast/shipyard_combined_M15_WeatheredWallElevations_orm.png"
-dest_files=["res://.godot/imported/shipyard_combined_M15_WeatheredWallElevations_orm.png-9fbd8fd95941e5e38564a71ec1df0234.s3tc.ctex"]
+dest_files=["res://.godot/imported/shipyard_combined_M15_WeatheredWallElevations_orm.png-9fbd8fd95941e5e38564a71ec1df0234.s3tc.ctex", "res://.godot/imported/shipyard_combined_M15_WeatheredWallElevations_orm.png-9fbd8fd95941e5e38564a71ec1df0234.etc2.ctex"]
 
 [params]
 

@@ -1,0 +1,614 @@
+{
+  "status": "technical_decode_success_visual_review_pending",
+  "decode_prompt_id": "625b9b1f-db5b-4e0c-a3d0-28f293c5ca09",
+  "sample_prompt_id": "575556ba-d253-48b2-a086-fdf028c95505",
+  "native": [
+    1280,
+    736,
+    56,
+    24
+  ],
+  "video": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\video\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE_00001_.mp4",
+  "full_video_decode": true,
+  "exact_video_pts": true,
+  "video_duration_seconds": 2.3333333333333335,
+  "full_audio_decode": true,
+  "audio_sample_rate": 32000,
+  "audio_samples": 74400,
+  "audio_duration_seconds": 2.325,
+  "audio_pts_contiguous": true,
+  "images": [
+    {
+      "index": 0,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00001_.png",
+      "sha256": "8b9e072eccfa4e55e3a2e7dc73f9bc1a7aca55ca49650ebf2121ccc1c309ff29"
+    },
+    {
+      "index": 1,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00002_.png",
+      "sha256": "3115ebc82a65fc6f1ed2a3e3c72cce7525e28a6776e3e6247d3eabffbe81de79"
+    },
+    {
+      "index": 2,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00003_.png",
+      "sha256": "e542e15d5b1c61cadf454c1ee9186a0c1c2780189f2488c44312c991fad99891"
+    },
+    {
+      "index": 3,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00004_.png",
+      "sha256": "2ad92c17e02a7e6b54b849e09a7e1e565f690b55eeceeca9c70ea33214843bf6"
+    },
+    {
+      "index": 4,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00005_.png",
+      "sha256": "964eba9567bcb02b8033239629bf5ab84735cbd2e80b37f465f4420774082316"
+    },
+    {
+      "index": 5,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00006_.png",
+      "sha256": "b31c55746fbacd1a57020cfa7cdb69890fd2d1ccc4c49c099587ca307919dd0e"
+    },
+    {
+      "index": 6,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00007_.png",
+      "sha256": "69cbfda50cdba6ed6afd0e76e9cc352bcff6f7a410b22fd438bce985b5e5abed"
+    },
+    {
+      "index": 7,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00008_.png",
+      "sha256": "93396105f91b102846d9dbe2ddc77049af0d83b4a96c85ec544b2d9941f1e353"
+    },
+    {
+      "index": 8,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00009_.png",
+      "sha256": "1254eac7be23c9f35f256651c2ebcc0be998b004420f5216fac831f91599d4f2"
+    },
+    {
+      "index": 9,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00010_.png",
+      "sha256": "0cb149e15e186395a9298f73feeb6015a06191682eed8c59802ac67e815434e1"
+    },
+    {
+      "index": 10,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00011_.png",
+      "sha256": "aed654748ad28da5351113732115ca4859c3292a40a946185d36a2ee44d98c58"
+    },
+    {
+      "index": 11,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00012_.png",
+      "sha256": "3318cfe4fa0bfa061ece1ee4031846db406d54b257f11717561a1decda0b114b"
+    },
+    {
+      "index": 12,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00013_.png",
+      "sha256": "0fb93026c2549db36af4394d065baa371ceb36c242cf33bb3ac8554684f40c11"
+    },
+    {
+      "index": 13,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00014_.png",
+      "sha256": "8d9acffe7f3e0aca364dc36bd0e0d2ed101d56d78da70702c591858b29d4dc44"
+    },
+    {
+      "index": 14,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00015_.png",
+      "sha256": "943d8bb4ef18d0ee19381fda481935879a706c61ddac37b1c46bc2760463f197"
+    },
+    {
+      "index": 15,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00016_.png",
+      "sha256": "05f223f5b379658a5aa1a556bbd1153f7e9257373268d844575080fb37d9e757"
+    },
+    {
+      "index": 16,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00017_.png",
+      "sha256": "6477ab46a5b6d2dde6253a7a7074450962bfbbd2f4c2c2a3969c3b9fada2bedd"
+    },
+    {
+      "index": 17,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00018_.png",
+      "sha256": "805287f340d29717d1fd7ea7caec231a75161a9b8e3196750fdd5ddd81568d58"
+    },
+    {
+      "index": 18,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00019_.png",
+      "sha256": "45944e815c3de7b91e7d4786df3506f48c972398340c1c0a4d3297671083e846"
+    },
+    {
+      "index": 19,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00020_.png",
+      "sha256": "1eb98c5740ad00071d3fb367de475d00776e1122e4f509f284110d2130b4207e"
+    },
+    {
+      "index": 20,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00021_.png",
+      "sha256": "47b440bcf2bd1e3534ddc98cae3518724b328ac4c7891ac0a38422d9fb0e6470"
+    },
+    {
+      "index": 21,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00022_.png",
+      "sha256": "1362d7e10edd5a566cc927641a65391d408c90289fd54ddcbbf14aea7cfcbd18"
+    },
+    {
+      "index": 22,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00023_.png",
+      "sha256": "1466dbfc93e155967c5302067ce9b03ca902ce4987445a952770b4c2214616e8"
+    },
+    {
+      "index": 23,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00024_.png",
+      "sha256": "aacdaffa31a5ff869bb9de24fe4eb919773da6dad575d4200e8ed529ba85beb5"
+    },
+    {
+      "index": 24,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00025_.png",
+      "sha256": "d0cb434bb0129a0f337b9af8694a5bd8ebee49162cd02e37d36bd68ad3c6b573"
+    },
+    {
+      "index": 25,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00026_.png",
+      "sha256": "fea968ddde9e434a0f0b6c01e0b5a2370b01c0fa16e9a26aa4b04ccfc7751f0b"
+    },
+    {
+      "index": 26,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00027_.png",
+      "sha256": "63f49616853ecc967625dcbf7f8da78f5ce7d8ad3549916762d06b67b4c68c3d"
+    },
+    {
+      "index": 27,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00028_.png",
+      "sha256": "e3a1254f0e34de2dd83994a971c57de430bfa6884949430469e10c5663477168"
+    },
+    {
+      "index": 28,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00029_.png",
+      "sha256": "cb6f636b586b96b598d04e591f6a3246ea1113341e71e5b9e4a0d11a4d2ed09f"
+    },
+    {
+      "index": 29,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00030_.png",
+      "sha256": "1720ed28c7d25546369aafa8142c8179f9ff9d1d478d51bf1384966cdd9b41c3"
+    },
+    {
+      "index": 30,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00031_.png",
+      "sha256": "3257cdc5b2264de75e91fe5252dc60028ae8f7a13a22089f259cc172ada982df"
+    },
+    {
+      "index": 31,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00032_.png",
+      "sha256": "a42052edd61c5b84f055ef356e2cfe420ea3997574bbc6c37430157217854284"
+    },
+    {
+      "index": 32,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00033_.png",
+      "sha256": "e43e83c17e153a825879fc933c6e9c534a858f7c46d11905f7e594a585527daf"
+    },
+    {
+      "index": 33,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00034_.png",
+      "sha256": "130e1f2022fc45bbd965e3f3d6a108c42e9e54ec88088fd3f9a6c51f90e1732a"
+    },
+    {
+      "index": 34,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00035_.png",
+      "sha256": "9cbb67797681e174086816283835f97bb909cc9e00d6f83f2036848d418916f1"
+    },
+    {
+      "index": 35,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00036_.png",
+      "sha256": "5b7a9eee0f5d8b5c445b4aef67de0e3a4ac2d82f4256a565182123f4587d24ec"
+    },
+    {
+      "index": 36,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00037_.png",
+      "sha256": "33ea4921aefd16e63bb4e7fd2daad2c861c6d9d36fedeb9aae9df0093738e151"
+    },
+    {
+      "index": 37,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00038_.png",
+      "sha256": "ad78ece9869bbbc92dbaafa5e9365edebc1afa2045ace301d0c9b9753e695022"
+    },
+    {
+      "index": 38,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00039_.png",
+      "sha256": "2cc9459197a7b8719dc3243f7ce0c07f87d52ac3db6f9132b115b8e87a9834e1"
+    },
+    {
+      "index": 39,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00040_.png",
+      "sha256": "3439970bfeafd2f1bec6bf5cb14043c39fa191f85cdac47818b2b13243ce2eef"
+    },
+    {
+      "index": 40,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00041_.png",
+      "sha256": "271e654d7a03f8ee5d493710f65f50234c63dd3d7020cebda21f9409652ea7d6"
+    },
+    {
+      "index": 41,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00042_.png",
+      "sha256": "df3a2583f000cd625e49ffa61cee890a6ecc33a8dd4b77c5db707c34377c299d"
+    },
+    {
+      "index": 42,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00043_.png",
+      "sha256": "aa119ac86d9a0db8729546fa651e8cd5ba2f2f2137bf3d3b837c0f46aec1f15a"
+    },
+    {
+      "index": 43,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00044_.png",
+      "sha256": "852c5968fde38393ef0f1614f49d26bd914992f04d5d1d811bc7498299e0f14d"
+    },
+    {
+      "index": 44,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00045_.png",
+      "sha256": "033fabd7f8509f6394dfe3c4d2f10b6b6fb59a2cd8ab0d824a812764f7f3c566"
+    },
+    {
+      "index": 45,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00046_.png",
+      "sha256": "379420ee6ef296dca3ecc75ef7a056b72d49b3aaef473a964977f9dad4ade174"
+    },
+    {
+      "index": 46,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00047_.png",
+      "sha256": "9de2876ee5d7ec503b9796812dc0eeb9263321ea5fee238be1e39248a6a6e507"
+    },
+    {
+      "index": 47,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00048_.png",
+      "sha256": "342e7b5ccfcf772d3341f03d6cc7e024b9efc3019cae198ef382668b2fa35210"
+    },
+    {
+      "index": 48,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00049_.png",
+      "sha256": "969e8f4a008bbd333abac04d1b58e254c100f090efc5ab1bf9daaa55920fbafe"
+    },
+    {
+      "index": 49,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00050_.png",
+      "sha256": "3cf1826f4771ebf29e779e794eedf54a41e3cd10911200c3b5780be8b4cedbbe"
+    },
+    {
+      "index": 50,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00051_.png",
+      "sha256": "b302ef5c796855c1724055de6db917fe829111782fc67cb4e3c3f4b6a19ad72e"
+    },
+    {
+      "index": 51,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00052_.png",
+      "sha256": "ece581f9e3ebe8baea7a297e6640e01fc2b38e189446bf09736e23f08ea796e3"
+    },
+    {
+      "index": 52,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00053_.png",
+      "sha256": "8ff32f231290c8ad797d812c279a1c0fc5a498f1fd102a70f7e009e82641b60f"
+    },
+    {
+      "index": 53,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00054_.png",
+      "sha256": "1e76e8e614cea807f082f8285be05292c1007e6f20eb5986dd20150954027bd3"
+    },
+    {
+      "index": 54,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00055_.png",
+      "sha256": "551efdfbe28e8c9d07711d541216d91b6347a1319031ba99b2fafdf9dfab00ef"
+    },
+    {
+      "index": 55,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00056_.png",
+      "sha256": "73104ad28cb727a17baa82b22b45476ee52ad5f5a61a808fe4ff3de05bb2588a"
+    }
+  ],
+  "safe_crop_xywh": [
+    0,
+    8,
+    1280,
+    720
+  ],
+  "sheet": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-pose-c\\review-575556ba-d253-48b2-a086-fdf028c95505\\pose-contact-sheet.jpg",
+  "protected_sources": [
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\jobs\\posec-decode\\history.json",
+      "sha256": "622754b85f509c6e023139f08239aa1c84ff8ded93cc80365704207a4a0415ac",
+      "bytes": 22821
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-pose-c\\decode-575556ba-d253-48b2-a086-fdf028c95505\\preparation.json",
+      "sha256": "9d4fd5d631164b0d96bf58bad0a39b0dfc5437c2b786044172c11dc45ea9c50a",
+      "bytes": 6748
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-pose-c\\decode-575556ba-d253-48b2-a086-fdf028c95505\\decode.api.json",
+      "sha256": "e925739a427793b81dcb30dd7b12f1f7ef0a5e526b28cd8228fc3604cdecc91a",
+      "bytes": 2040
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00001_.png",
+      "sha256": "8b9e072eccfa4e55e3a2e7dc73f9bc1a7aca55ca49650ebf2121ccc1c309ff29",
+      "bytes": 1306382
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00002_.png",
+      "sha256": "3115ebc82a65fc6f1ed2a3e3c72cce7525e28a6776e3e6247d3eabffbe81de79",
+      "bytes": 1320737
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00003_.png",
+      "sha256": "e542e15d5b1c61cadf454c1ee9186a0c1c2780189f2488c44312c991fad99891",
+      "bytes": 1328044
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00004_.png",
+      "sha256": "2ad92c17e02a7e6b54b849e09a7e1e565f690b55eeceeca9c70ea33214843bf6",
+      "bytes": 1328282
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00005_.png",
+      "sha256": "964eba9567bcb02b8033239629bf5ab84735cbd2e80b37f465f4420774082316",
+      "bytes": 1329035
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00006_.png",
+      "sha256": "b31c55746fbacd1a57020cfa7cdb69890fd2d1ccc4c49c099587ca307919dd0e",
+      "bytes": 1322384
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00007_.png",
+      "sha256": "69cbfda50cdba6ed6afd0e76e9cc352bcff6f7a410b22fd438bce985b5e5abed",
+      "bytes": 1325246
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00008_.png",
+      "sha256": "93396105f91b102846d9dbe2ddc77049af0d83b4a96c85ec544b2d9941f1e353",
+      "bytes": 1325182
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00009_.png",
+      "sha256": "1254eac7be23c9f35f256651c2ebcc0be998b004420f5216fac831f91599d4f2",
+      "bytes": 1323434
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00010_.png",
+      "sha256": "0cb149e15e186395a9298f73feeb6015a06191682eed8c59802ac67e815434e1",
+      "bytes": 1313371
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00011_.png",
+      "sha256": "aed654748ad28da5351113732115ca4859c3292a40a946185d36a2ee44d98c58",
+      "bytes": 1318361
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00012_.png",
+      "sha256": "3318cfe4fa0bfa061ece1ee4031846db406d54b257f11717561a1decda0b114b",
+      "bytes": 1314686
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00013_.png",
+      "sha256": "0fb93026c2549db36af4394d065baa371ceb36c242cf33bb3ac8554684f40c11",
+      "bytes": 1322702
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00014_.png",
+      "sha256": "8d9acffe7f3e0aca364dc36bd0e0d2ed101d56d78da70702c591858b29d4dc44",
+      "bytes": 1315165
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00015_.png",
+      "sha256": "943d8bb4ef18d0ee19381fda481935879a706c61ddac37b1c46bc2760463f197",
+      "bytes": 1323103
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00016_.png",
+      "sha256": "05f223f5b379658a5aa1a556bbd1153f7e9257373268d844575080fb37d9e757",
+      "bytes": 1320168
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00017_.png",
+      "sha256": "6477ab46a5b6d2dde6253a7a7074450962bfbbd2f4c2c2a3969c3b9fada2bedd",
+      "bytes": 1324871
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00018_.png",
+      "sha256": "805287f340d29717d1fd7ea7caec231a75161a9b8e3196750fdd5ddd81568d58",
+      "bytes": 1301236
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00019_.png",
+      "sha256": "45944e815c3de7b91e7d4786df3506f48c972398340c1c0a4d3297671083e846",
+      "bytes": 1320914
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00020_.png",
+      "sha256": "1eb98c5740ad00071d3fb367de475d00776e1122e4f509f284110d2130b4207e",
+      "bytes": 1319637
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00021_.png",
+      "sha256": "47b440bcf2bd1e3534ddc98cae3518724b328ac4c7891ac0a38422d9fb0e6470",
+      "bytes": 1327313
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00022_.png",
+      "sha256": "1362d7e10edd5a566cc927641a65391d408c90289fd54ddcbbf14aea7cfcbd18",
+      "bytes": 1320440
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00023_.png",
+      "sha256": "1466dbfc93e155967c5302067ce9b03ca902ce4987445a952770b4c2214616e8",
+      "bytes": 1343212
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00024_.png",
+      "sha256": "aacdaffa31a5ff869bb9de24fe4eb919773da6dad575d4200e8ed529ba85beb5",
+      "bytes": 1342758
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00025_.png",
+      "sha256": "d0cb434bb0129a0f337b9af8694a5bd8ebee49162cd02e37d36bd68ad3c6b573",
+      "bytes": 1351398
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00026_.png",
+      "sha256": "fea968ddde9e434a0f0b6c01e0b5a2370b01c0fa16e9a26aa4b04ccfc7751f0b",
+      "bytes": 1343762
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00027_.png",
+      "sha256": "63f49616853ecc967625dcbf7f8da78f5ce7d8ad3549916762d06b67b4c68c3d",
+      "bytes": 1353189
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00028_.png",
+      "sha256": "e3a1254f0e34de2dd83994a971c57de430bfa6884949430469e10c5663477168",
+      "bytes": 1350637
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00029_.png",
+      "sha256": "cb6f636b586b96b598d04e591f6a3246ea1113341e71e5b9e4a0d11a4d2ed09f",
+      "bytes": 1355557
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00030_.png",
+      "sha256": "1720ed28c7d25546369aafa8142c8179f9ff9d1d478d51bf1384966cdd9b41c3",
+      "bytes": 1349727
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00031_.png",
+      "sha256": "3257cdc5b2264de75e91fe5252dc60028ae8f7a13a22089f259cc172ada982df",
+      "bytes": 1355653
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00032_.png",
+      "sha256": "a42052edd61c5b84f055ef356e2cfe420ea3997574bbc6c37430157217854284",
+      "bytes": 1354266
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00033_.png",
+      "sha256": "e43e83c17e153a825879fc933c6e9c534a858f7c46d11905f7e594a585527daf",
+      "bytes": 1361958
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00034_.png",
+      "sha256": "130e1f2022fc45bbd965e3f3d6a108c42e9e54ec88088fd3f9a6c51f90e1732a",
+      "bytes": 1358636
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00035_.png",
+      "sha256": "9cbb67797681e174086816283835f97bb909cc9e00d6f83f2036848d418916f1",
+      "bytes": 1362412
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00036_.png",
+      "sha256": "5b7a9eee0f5d8b5c445b4aef67de0e3a4ac2d82f4256a565182123f4587d24ec",
+      "bytes": 1360146
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00037_.png",
+      "sha256": "33ea4921aefd16e63bb4e7fd2daad2c861c6d9d36fedeb9aae9df0093738e151",
+      "bytes": 1358192
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00038_.png",
+      "sha256": "ad78ece9869bbbc92dbaafa5e9365edebc1afa2045ace301d0c9b9753e695022",
+      "bytes": 1365556
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00039_.png",
+      "sha256": "2cc9459197a7b8719dc3243f7ce0c07f87d52ac3db6f9132b115b8e87a9834e1",
+      "bytes": 1371306
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00040_.png",
+      "sha256": "3439970bfeafd2f1bec6bf5cb14043c39fa191f85cdac47818b2b13243ce2eef",
+      "bytes": 1390268
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00041_.png",
+      "sha256": "271e654d7a03f8ee5d493710f65f50234c63dd3d7020cebda21f9409652ea7d6",
+      "bytes": 1392749
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00042_.png",
+      "sha256": "df3a2583f000cd625e49ffa61cee890a6ecc33a8dd4b77c5db707c34377c299d",
+      "bytes": 1396621
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00043_.png",
+      "sha256": "aa119ac86d9a0db8729546fa651e8cd5ba2f2f2137bf3d3b837c0f46aec1f15a",
+      "bytes": 1392346
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00044_.png",
+      "sha256": "852c5968fde38393ef0f1614f49d26bd914992f04d5d1d811bc7498299e0f14d",
+      "bytes": 1392564
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00045_.png",
+      "sha256": "033fabd7f8509f6394dfe3c4d2f10b6b6fb59a2cd8ab0d824a812764f7f3c566",
+      "bytes": 1393575
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00046_.png",
+      "sha256": "379420ee6ef296dca3ecc75ef7a056b72d49b3aaef473a964977f9dad4ade174",
+      "bytes": 1396747
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00047_.png",
+      "sha256": "9de2876ee5d7ec503b9796812dc0eeb9263321ea5fee238be1e39248a6a6e507",
+      "bytes": 1390742
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00048_.png",
+      "sha256": "342e7b5ccfcf772d3341f03d6cc7e024b9efc3019cae198ef382668b2fa35210",
+      "bytes": 1393154
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00049_.png",
+      "sha256": "969e8f4a008bbd333abac04d1b58e254c100f090efc5ab1bf9daaa55920fbafe",
+      "bytes": 1395435
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00050_.png",
+      "sha256": "3cf1826f4771ebf29e779e794eedf54a41e3cd10911200c3b5780be8b4cedbbe",
+      "bytes": 1397864
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00051_.png",
+      "sha256": "b302ef5c796855c1724055de6db917fe829111782fc67cb4e3c3f4b6a19ad72e",
+      "bytes": 1393142
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00052_.png",
+      "sha256": "ece581f9e3ebe8baea7a297e6640e01fc2b38e189446bf09736e23f08ea796e3",
+      "bytes": 1387926
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00053_.png",
+      "sha256": "8ff32f231290c8ad797d812c279a1c0fc5a498f1fd102a70f7e009e82641b60f",
+      "bytes": 1394975
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00054_.png",
+      "sha256": "1e76e8e614cea807f082f8285be05292c1007e6f20eb5986dd20150954027bd3",
+      "bytes": 1397229
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00055_.png",
+      "sha256": "551efdfbe28e8c9d07711d541216d91b6347a1319031ba99b2fafdf9dfab00ef",
+      "bytes": 1400880
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00056_.png",
+      "sha256": "73104ad28cb727a17baa82b22b45476ee52ad5f5a61a808fe4ff3de05bb2588a",
+      "bytes": 1395051
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\video\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE_00001_.mp4",
+      "sha256": "eb33295c5f9053a4316a7cf79089a85754c7f7dd86fd6d736e2019aa83fabd7a",
+      "bytes": 1560735
+    }
+  ],
+  "sources_unchanged": true,
+  "no_gpu_or_service_actions": true,
+  "candidate_selection": "none; parent/user must inspect pose, hand/kunai, face and safe frame"
+}

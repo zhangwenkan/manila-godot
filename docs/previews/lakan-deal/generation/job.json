@@ -1,0 +1,16 @@
+{
+  "state": "success",
+  "prefix": "Lakan_Deal_20261128_Take_A",
+  "prompt_id": "668d8b5f-150d-4c05-ab49-26c91b07e6cc",
+  "seed": 11283001,
+  "source_sha256": "b43c58b4e865803f0df2fda2601f6c3507f25de3ac1333238ccc30ca95f7fd32",
+  "request_sha256": "12fec1b5fff9d0069ca46acff3944e0628f9ebb3a5a19baa5c35969c25f111ff",
+  "inputs": {
+    "opening": "14ed90ef8406dff8629a0696041fc2add300b54c121cfdcf6987c262a2885d32",
+    "identity": "7ee3d1b96d2a1939999f4ff2d7aec304ff921a5a8ed207a49105b166de35048a",
+    "closing": "0489cec2dfaee47264d5b1db17a7504760a87bdff52f9c2242cf9612a4843ac5"
+  },
+  "submitted": "2026-11-28T00:02:24+08:00",
+  "log_offset": 109175,
+  "finished": "2026-11-28T00:49:04+08:00"
+}

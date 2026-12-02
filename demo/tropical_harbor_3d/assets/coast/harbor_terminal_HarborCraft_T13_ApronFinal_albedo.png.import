@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://b2m2vreqxo36j"
 path.bptc="res://.godot/imported/harbor_terminal_HarborCraft_T13_ApronFinal_albedo.png-e3d5f624dd06bc200d44f69269ce8020.bptc.ctex"
+path.astc="res://.godot/imported/harbor_terminal_HarborCraft_T13_ApronFinal_albedo.png-e3d5f624dd06bc200d44f69269ce8020.astc.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/coast/harbor_terminal_HarborCraft_T13_ApronFinal_albedo.png"
-dest_files=["res://.godot/imported/harbor_terminal_HarborCraft_T13_ApronFinal_albedo.png-e3d5f624dd06bc200d44f69269ce8020.bptc.ctex"]
+dest_files=["res://.godot/imported/harbor_terminal_HarborCraft_T13_ApronFinal_albedo.png-e3d5f624dd06bc200d44f69269ce8020.bptc.ctex", "res://.godot/imported/harbor_terminal_HarborCraft_T13_ApronFinal_albedo.png-e3d5f624dd06bc200d44f69269ce8020.astc.ctex"]
 
 [params]
 

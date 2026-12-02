@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cv6ijiwhvh702"
 path.bptc="res://.godot/imported/harbor_terminal_HarborCraft_WorkingTimber_roughness.png-0a1cfa880cf7348779b2b41aa742925b.bptc.ctex"
+path.astc="res://.godot/imported/harbor_terminal_HarborCraft_WorkingTimber_roughness.png-0a1cfa880cf7348779b2b41aa742925b.astc.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/coast/harbor_terminal_HarborCraft_WorkingTimber_roughness.png"
-dest_files=["res://.godot/imported/harbor_terminal_HarborCraft_WorkingTimber_roughness.png-0a1cfa880cf7348779b2b41aa742925b.bptc.ctex"]
+dest_files=["res://.godot/imported/harbor_terminal_HarborCraft_WorkingTimber_roughness.png-0a1cfa880cf7348779b2b41aa742925b.bptc.ctex", "res://.godot/imported/harbor_terminal_HarborCraft_WorkingTimber_roughness.png-0a1cfa880cf7348779b2b41aa742925b.astc.ctex"]
 
 [params]
 

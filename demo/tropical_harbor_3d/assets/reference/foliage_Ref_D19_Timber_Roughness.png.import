@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://51fxue5eh5l5"
 path.s3tc="res://.godot/imported/foliage_Ref_D19_Timber_Roughness.png-3e4f54f5c7157ec0f7aa069263438a73.s3tc.ctex"
+path.etc2="res://.godot/imported/foliage_Ref_D19_Timber_Roughness.png-3e4f54f5c7157ec0f7aa069263438a73.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/foliage_Ref_D19_Timber_Roughness.png"
-dest_files=["res://.godot/imported/foliage_Ref_D19_Timber_Roughness.png-3e4f54f5c7157ec0f7aa069263438a73.s3tc.ctex"]
+dest_files=["res://.godot/imported/foliage_Ref_D19_Timber_Roughness.png-3e4f54f5c7157ec0f7aa069263438a73.s3tc.ctex", "res://.godot/imported/foliage_Ref_D19_Timber_Roughness.png-3e4f54f5c7157ec0f7aa069263438a73.etc2.ctex"]
 
 [params]
 

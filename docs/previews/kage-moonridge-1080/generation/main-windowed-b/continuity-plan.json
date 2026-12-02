@@ -1,0 +1,38 @@
+{
+  "native_dimensions": [
+    1920,
+    1088
+  ],
+  "native_frames": 124,
+  "fps": 24,
+  "delivery_frames": 120,
+  "context_length_frames": 90,
+  "context_overlap_frames": 56,
+  "latent_total": 37,
+  "latent_windows_half_open": [
+    [
+      0,
+      27
+    ],
+    [
+      10,
+      37
+    ]
+  ],
+  "frame_windows_half_open": [
+    [
+      0,
+      90
+    ],
+    [
+      34,
+      124
+    ]
+  ],
+  "fuse_method": "pyramid",
+  "freenoise": false,
+  "interpretation": "Two overlapping windows of the SAME latent trajectory are predicted and fused at every denoising step. They are not separate generated clips and do not use a post-render splice. Audio is windowed using the same video time boundaries.",
+  "limitations": "Experimental installed node. Motion, brightness and audio continuity require review; no advance guarantee of seamless perception.",
+  "previous_failed_prompt_id": "a4679b10-d8d7-4645-b76f-837d09508271",
+  "previous_error": "CUDA out of memory. Tried to allocate 2.21 GiB. GPU 0 has a total capacity of 12.23 GiB of which 0 bytes is free. Of the allocated memory 11.11 GiB is allocated by PyTorch, and 1.41 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\nThis error means you ran out of memory on your GPU.\n\n"
+}

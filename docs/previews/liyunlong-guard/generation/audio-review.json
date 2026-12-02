@@ -1,0 +1,7 @@
+{
+  "status": "pending",
+  "sha256": "746fdfc15adf800c638659c8e38387873f9ca28ca4bf944e18b777ec2a3a8c23",
+  "perceptual_audio_visual_sync_reviewed": false,
+  "technical_audio_decode_and_timestamps_passed": true,
+  "notes": "原生同期声保留。已验证解码、电平、峰值及音频时间戳，实际听感与动作声对齐尚待听审。"
+}

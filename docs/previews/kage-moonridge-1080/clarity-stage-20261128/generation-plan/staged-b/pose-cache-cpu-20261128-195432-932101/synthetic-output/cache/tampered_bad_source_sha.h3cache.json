@@ -1,0 +1,391 @@
+{
+  "format": "clarity-h3-encoded-v1",
+  "tensor_file": "pose1280_00001_.safetensors",
+  "tensor_bytes": 6453742,
+  "tensor_sha256": "f365d81337fbaa933d080eef649b7e18e0bb90bd6952570e7e1f88bcf27c2026",
+  "tensors": {
+    "t000000": {
+      "shape": [
+        1,
+        4,
+        5120
+      ],
+      "dtype": "torch.float32",
+      "bytes": 81920
+    },
+    "t000001": {
+      "shape": [
+        4
+      ],
+      "dtype": "torch.int64",
+      "bytes": 32
+    },
+    "t000002": {
+      "shape": [
+        1,
+        24,
+        1,
+        46,
+        80
+      ],
+      "dtype": "torch.float32",
+      "bytes": 353280
+    },
+    "t000003": {
+      "shape": [
+        1,
+        24,
+        17,
+        46,
+        80
+      ],
+      "dtype": "torch.float32",
+      "bytes": 6005760
+    },
+    "t000004": {
+      "shape": [
+        1,
+        32,
+        2,
+        93
+      ],
+      "dtype": "torch.bfloat16",
+      "bytes": 11904
+    },
+    "t000005": {
+      "shape": [
+        1,
+        1,
+        17,
+        1,
+        1
+      ],
+      "dtype": "torch.float32",
+      "bytes": 68
+    },
+    "t000006": {
+      "shape": [
+        1,
+        1,
+        2,
+        93
+      ],
+      "dtype": "torch.bool",
+      "bytes": 186
+    }
+  },
+  "tree": {
+    "kind": "dict",
+    "items": [
+      [
+        {
+          "kind": "str",
+          "value": "conditioning"
+        },
+        {
+          "kind": "list",
+          "items": [
+            {
+              "kind": "list",
+              "items": [
+                {
+                  "kind": "tensor",
+                  "key": "t000000"
+                },
+                {
+                  "kind": "dict",
+                  "items": [
+                    [
+                      {
+                        "kind": "str",
+                        "value": "pooled_output"
+                      },
+                      {
+                        "kind": "none"
+                      }
+                    ],
+                    [
+                      {
+                        "kind": "str",
+                        "value": "minimax_token_tags"
+                      },
+                      {
+                        "kind": "tensor",
+                        "key": "t000001"
+                      }
+                    ],
+                    [
+                      {
+                        "kind": "str",
+                        "value": "minimax_keyframes"
+                      },
+                      {
+                        "kind": "list",
+                        "items": [
+                          {
+                            "kind": "dict",
+                            "items": [
+                              [
+                                {
+                                  "kind": "str",
+                                  "value": "resolved_frame_index"
+                                },
+                                {
+                                  "kind": "int",
+                                  "value": 0
+                                }
+                              ],
+                              [
+                                {
+                                  "kind": "str",
+                                  "value": "latent"
+                                },
+                                {
+                                  "kind": "tensor",
+                                  "key": "t000002"
+                                }
+                              ]
+                            ]
+                          }
+                        ]
+                      }
+                    ],
+                    [
+                      {
+                        "kind": "str",
+                        "value": "shared_tensor"
+                      },
+                      {
+                        "kind": "tensor",
+                        "key": "t000002"
+                      }
+                    ],
+                    [
+                      {
+                        "kind": "str",
+                        "value": "test_tuple"
+                      },
+                      {
+                        "kind": "tuple",
+                        "items": [
+                          {
+                            "kind": "str",
+                            "value": "exact"
+                          },
+                          {
+                            "kind": "int",
+                            "value": 3
+                          },
+                          {
+                            "kind": "none"
+                          },
+                          {
+                            "kind": "bool",
+                            "value": true
+                          }
+                        ]
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "str",
+          "value": "latent"
+        },
+        {
+          "kind": "dict",
+          "items": [
+            [
+              {
+                "kind": "str",
+                "value": "samples"
+              },
+              {
+                "kind": "nested_tensor",
+                "items": [
+                  {
+                    "kind": "tensor",
+                    "key": "t000003"
+                  },
+                  {
+                    "kind": "tensor",
+                    "key": "t000004"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "kind": "str",
+                "value": "noise_mask"
+              },
+              {
+                "kind": "nested_tensor",
+                "items": [
+                  {
+                    "kind": "tensor",
+                    "key": "t000005"
+                  },
+                  {
+                    "kind": "tensor",
+                    "key": "t000006"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "kind": "str",
+                "value": "batch_index"
+              },
+              {
+                "kind": "list",
+                "items": [
+                  {
+                    "kind": "int",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    ]
+  },
+  "metadata": {
+    "h3": {
+      "width": 1280,
+      "height": 736,
+      "frames": 56,
+      "video_shape": [
+        1,
+        24,
+        17,
+        46,
+        80
+      ],
+      "audio_shape": [
+        1,
+        32,
+        2,
+        93
+      ],
+      "conditioning_entries": 1,
+      "conditioning_shapes": [
+        [
+          1,
+          4,
+          5120
+        ]
+      ],
+      "keyframes": [
+        0
+      ]
+    },
+    "source_prompt_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "source_prompt": {
+      "128": {
+        "class_type": "CLIPLoader",
+        "inputs": {
+          "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+          "type": "krea2",
+          "device": "default"
+        }
+      },
+      "119": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+        }
+      },
+      "131": {
+        "class_type": "MiniMaxH3ReferenceToVideo",
+        "inputs": {
+          "clip": [
+            "141",
+            0
+          ],
+          "prompt": "<Picture 1> is the exact opening frame of this five-second stylized 3D animated character-select intro. <Picture 2> is a close detail of the SAME Kage to preserve his sculpt, short dark fringe, bold angular brows, brown eyes, charcoal hood and cloth face mask. One ninja, two separate tiled rooftops on a moonlit spring evening, one continuous camera move. The wrapped hilt stays firmly sheathed at the same angle behind his shoulder throughout.\n\nintegrated_multimodal_description: Start low at roof level with Kage in the supplied crouching pose on rooftop A, the warm lantern to the right, blossom branches and distant moonlit castle to the left. A few individual pink petals drift slowly through the air, readable against the dark background. During the first second his eyes snap to screen right, his planted fingertips peel off the tile and his rear boot visibly compresses into it. As he prepares, the camera smoothly pulls wider and slightly back to leave ample headroom for the jump and reveal the launch edge of rooftop A, a real open-air gap, and the separate landing rooftop B to screen right.\n\nHe makes ONE decisive athletic leap from rooftop A ACROSS THE VISIBLE GAP onto rooftop B, traveling at least a crouched body-width laterally. Both boots clearly leave A; knees tuck and arms counterbalance. A small whirl of loose petals at the takeoff point makes the distance visible. Keep his entire airborne silhouette, hood tip, sheathed hilt and both boots inside the frame, with clear air below both feet and the two separate roof edges visible. For a beat he outruns the camera; the camera catches up in a smooth rightward lateral follow. Rooftop A moves left out of the foreground while rooftop B enters beneath him; nearby eaves travel left faster than the distant castle. The jump must read as a real transfer between buildings, not a hop in place or several tiles along one continuous ridge. Keep the face and silhouette readable during brief natural motion blur.\n\nHe lands once on rooftop B by about 2.7 seconds: one foot grips, the knee absorbs his weight and the other leg settles into a balanced crouch. Let the landing settle before the close approach begins around 3 seconds. The camera then eases continuously into the supplied tight three-quarter head portrait, excluding the knee and planted hand. His head turns the last few degrees, eyes steady, understated and cool. Hold his eyes in sharp focus for the final second while his scarf settles, one pink petal drifts past the far shoulder and the defocused lantern flame pulses softly. Gradually defocus the actual castle lights, blossom forms, roof shadows and lantern toward subdued graphite #36383D; preserve their light positions and depth instead of replacing the scene with a flat backdrop. Dark graphite fabric retains its original weave, cool moonlit edge and restrained amber rim. Hilt, belt, gloves and chibi proportions stay consistent. No teleportation, clones, magical smoke, sword draw, costume changes, cuts, dissolves, lettering or other characters.\n\noverall_soundscape: Sparse quiet night air with leaves stirring. Soft shoe friction on roof tile at takeoff, a tight airy cloth swish through the traveling leap, a single muted tile contact on landing, then quiet wind and fabric settling. No dialogue or music.\nnon_diegetic_music: None.\n\nDelivery framing: the top and bottom 12 pixels of the 640 by 384 generation canvas are crop guards. Keep the whole opening pose and the entire airborne body within the central 640 by 360 safe image; do not zoom toward the face until after the landing. The final portrait is guided at source frame 119.\n",
+          "width": 1280,
+          "height": 736,
+          "length": 56,
+          "ref_image_size": "match",
+          "ref_images.ref_image_0": [
+            "142",
+            0
+          ],
+          "ref_images.ref_image_1": [
+            "145",
+            0
+          ]
+        }
+      },
+      "141": {
+        "class_type": "ClipProjApply",
+        "inputs": {
+          "projection": "mmh3-4b-ClipProj-v3.1.safetensors",
+          "clip": [
+            "128",
+            0
+          ]
+        }
+      },
+      "142": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "Kage_Clarity_20261128_640x384_A_opening.png"
+        }
+      },
+      "145": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "Kage_Clarity_20261128_640x384_A_identity.png"
+        }
+      },
+      "149": {
+        "class_type": "MiniMaxH3AddGuide",
+        "inputs": {
+          "positive": [
+            "131",
+            0
+          ],
+          "latent": [
+            "131",
+            1
+          ],
+          "vae": [
+            "119",
+            0
+          ],
+          "image": [
+            "142",
+            0
+          ],
+          "frame_idx": 0
+        }
+      },
+      "301": {
+        "class_type": "ClaritySaveH3Encoded",
+        "inputs": {
+          "conditioning": [
+            "149",
+            0
+          ],
+          "latent": [
+            "131",
+            1
+          ],
+          "filename_prefix": "h3cache/Kage_Clarity_20261128_640x384_B_encoded"
+        }
+      }
+    },
+    "model_objects_serialized": false
+  }
+}

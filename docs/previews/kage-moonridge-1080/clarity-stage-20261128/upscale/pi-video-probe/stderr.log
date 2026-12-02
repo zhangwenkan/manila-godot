@@ -1,0 +1,40 @@
+[0 AMD Radeon 780M Graphics]  queueC=1[2]  queueG=0[1]  queueT=2[1]
+[0 AMD Radeon 780M Graphics]  bugsbn1=0  bugbilz=0  bugcopc=0  bugihfa=0
+[0 AMD Radeon 780M Graphics]  fp16-p/s/a=1/1/1  int8-p/s/a=1/1/1
+[0 AMD Radeon 780M Graphics]  subgroup=64  basic=1  vote=1  ballot=1  shuffle=1
+0.00%
+8.33%
+16.67%
+25.00%
+33.33%
+41.67%
+50.00%
+58.33%
+66.67%
+75.00%
+83.33%
+91.67%
+0.00%
+8.33%
+16.67%
+25.00%
+33.33%
+41.67%
+50.00%
+58.33%
+66.67%
+75.00%
+83.33%
+91.67%
+0.00%
+8.33%
+16.67%
+25.00%
+33.33%
+41.67%
+50.00%
+58.33%
+66.67%
+75.00%
+83.33%
+91.67%

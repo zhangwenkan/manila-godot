@@ -1,0 +1,1597 @@
+{
+  "prompt": [
+    14,
+    "63bb44dc-c27a-40dd-a8ea-71e35f595479",
+    {
+      "92": {
+        "class_type": "SaveVideo",
+        "inputs": {
+          "filename_prefix": "video/Lakan_Deal_20261128_Take_B",
+          "format": "mp4",
+          "format.codec": "h264",
+          "video": [
+            "130",
+            0
+          ]
+        }
+      },
+      "119": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+        }
+      },
+      "120": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+        }
+      },
+      "121": {
+        "class_type": "VAEDecodeAudio",
+        "inputs": {
+          "samples": [
+            "125",
+            0
+          ],
+          "vae": [
+            "120",
+            0
+          ]
+        }
+      },
+      "122": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "125",
+            0
+          ],
+          "vae": [
+            "119",
+            0
+          ]
+        }
+      },
+      "123": {
+        "class_type": "KSamplerSelect",
+        "inputs": {
+          "sampler_name": "res_multistep"
+        }
+      },
+      "124": {
+        "class_type": "BasicScheduler",
+        "inputs": {
+          "scheduler": "simple",
+          "steps": 8,
+          "denoise": 1.0,
+          "model": [
+            "127",
+            0
+          ]
+        }
+      },
+      "125": {
+        "class_type": "SamplerCustomAdvanced",
+        "inputs": {
+          "noise": [
+            "129",
+            0
+          ],
+          "guider": [
+            "126",
+            0
+          ],
+          "sampler": [
+            "123",
+            0
+          ],
+          "sigmas": [
+            "124",
+            0
+          ],
+          "latent_image": [
+            "131",
+            1
+          ]
+        }
+      },
+      "126": {
+        "class_type": "BasicGuider",
+        "inputs": {
+          "model": [
+            "127",
+            0
+          ],
+          "conditioning": [
+            "147",
+            0
+          ]
+        }
+      },
+      "127": {
+        "class_type": "UnetLoaderGGUFAdvanced",
+        "inputs": {
+          "unet_name": "minimax_h3_fl2va_turbo_Q4_K_M.gguf",
+          "dequant_dtype": "default",
+          "patch_dtype": "default",
+          "patch_on_device": false
+        }
+      },
+      "128": {
+        "class_type": "CLIPLoader",
+        "inputs": {
+          "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+          "type": "krea2",
+          "device": "default"
+        }
+      },
+      "129": {
+        "class_type": "RandomNoise",
+        "inputs": {
+          "noise_seed": 11283002
+        }
+      },
+      "130": {
+        "class_type": "CreateVideo",
+        "inputs": {
+          "fps": 24.0,
+          "bit_depth": 8,
+          "images": [
+            "122",
+            0
+          ],
+          "audio": [
+            "121",
+            0
+          ]
+        }
+      },
+      "131": {
+        "class_type": "MiniMaxH3ReferenceToVideo",
+        "inputs": {
+          "clip": [
+            "141",
+            0
+          ],
+          "prompt": "<Picture 1> is the exact first frame of this shot. The Manila merchant Lakan Bautista is nearly facing the camera, looking slightly toward picture left, with both hands still in his trouser pockets. A customer's blue sleeve and offered right hand are already visible at the left edge, waiting for Lakan's decision. <Picture 2> defines Lakan's original identity. Preserve his broad rounded face, full cheeks, thick dark eyebrows, naturally proportioned brown eyes, swept-back dark hair, stout torso, off-white rolled-sleeve open shirt, plain brown waistcoat, pale pocket square, black belt with gold buckle, round gold pendant, and watch on his left wrist.\n\nintegrated_multimodal_description: A continuous five-second cinematic stylized 3D shot in the busy Manila cargo harbor. Begin precisely with Picture 1. A shrewd merchant spots the cargo he wants, indicates his choice, then closes the deal with one brief handshake. The opening is a front-facing assessment with relaxed hands in pockets. The ending is the supplied closer portrait turned slightly toward picture right, with a satisfied knowing smile. Show a clear progression of gaze, posture and intention between these two different moments.\n\n0.0-0.7 seconds: The customer is already offering a hand. Lakan keeps his chin level, briefly shifts his eyes toward the working crane and cargo stack at picture left, and focuses his brows as he picks out the useful shipment. The crane hoist is visibly lifting a strapped cargo crate from the loading lane, with taut vertical cables shortening. His eyes follow that real cargo movement. Keep his eyelids natural and his eyes open long enough for the assessment to read.\n\n0.7-1.4 seconds: Lakan draws his right hand clearly out of the picture-left trouser pocket. With a small forward shift of his shoulders, he briefly presents his open palm toward the selected cargo at waist height, conveying \"that shipment.\" It is one compact purposeful gesture on the way to the deal. His eyes return to the customer, and his focused expression opens into a restrained confident smile. His left hand stays in its pocket, with the wristwatch fixed naturally to that wrist.\n\n1.4-2.6 seconds: The same right hand smoothly turns from the cargo indication into the customer's offered right hand. Show the two hands meet clearly, one brief firm clasp, and a clean release. Keep the connected wrists, palms, fingers and forearms anatomically consistent. The handshake finishes by 2.6 seconds. The customer withdraws to the left. Lakan lowers his right arm alongside his body, then lets his hand settle naturally toward his pocket.\n\n2.6-3.6 seconds: The camera begins moving closer as their hands separate. Lakan straightens from his slight forward lean and turns his shoulders and head gently toward picture right. His eyes settle just to picture right of the lens with the knowing expression of the supplied closing portrait. His head makes one smooth level turn. His hair, face, open shirt, waistcoat shoulders, gold chain and pendant keep their original proportions. The camera settles into the exact right-side composition of the supplied closing frame, with room for the full hair crown and broad harbor space on the left. Preserve distinct brown irises, dark pupils and small natural daylight highlights.\n\n3.6-5.0 seconds: Sustain the supplied closing expression and composition for the last 1.4 seconds. Quiet breathing and slight clothing settling keep the portrait alive. Keep his chin level and his eyes alert. The original working harbor progressively defocuses into warm earth-beige midtones around #D3B896. The upper-left dock lamp remains a warm glow, pale sky becomes a broad soft highlight, and crane beams, wood posts and cargo masses remain soft shadows in their established locations. Background blur and warm color transition cover every visible background opening around the hair, behind both ears and between nape and shirt collar. Fine dark hair tips and the ear silhouette remain sharply connected to the character. The little gaps around the hair show the same defocused warm harbor tone as their adjacent background, with clean natural edges throughout the camera move. Use the supplied clean closing frame as the exact target for those edges, pose and gaze.\n\nThe working port has clearly visible independent motion from the opening through the camera approach. At picture left, the crane's hoist motor pulls its vertical cables upward and lifts one strapped cargo crate by roughly its own height, while the existing yellow trolley progresses slowly along the rigid crane crossbeam. Keep the crane towers and boom structurally rigid. The lifted crate hangs from the cables with restrained weight and tiny sway. At picture right, the large cargo ship, bridge and masts rise and settle together gently on harbor water, with moving reflections along the hull. A small distant harbor launch travels steadily across the open water beside the ship, leaving a narrow wake. Water ripples, hull reflections and the crane load remain visible moving elements. Distant seagulls may glide above. The character's glance and cargo gesture respond to the loading operation.\n\noverall_soundscape: Low harbor water and a distant ship engine. A quiet electric hoist motor and restrained cable mechanism accompany the lifting cargo, with distant working-port activity. Soft shirt fabric and one subtle hand-clasp sound follow the gesture and handshake. Calm ambience continues into the portrait. No speech.\n\nnon_diegetic_music: None.",
+          "width": 640,
+          "height": 480,
+          "length": 124,
+          "ref_image_size": "match",
+          "ref_images.ref_image_0": [
+            "142",
+            0
+          ],
+          "ref_images.ref_image_1": [
+            "145",
+            0
+          ]
+        }
+      },
+      "141": {
+        "class_type": "ClipProjApply",
+        "inputs": {
+          "projection": "mmh3-4b-ClipProj-v3.1.safetensors",
+          "clip": [
+            "128",
+            0
+          ]
+        }
+      },
+      "142": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "Lakan_Deal_20261128_Take_B_opening.png"
+        }
+      },
+      "143": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "filename_prefix": "Lakan_Deal_20261128_Take_B/frame",
+          "images": [
+            "122",
+            0
+          ]
+        }
+      },
+      "144": {
+        "class_type": "SaveAudio",
+        "inputs": {
+          "filename_prefix": "audio/Lakan_Deal_20261128_Take_B",
+          "audio": [
+            "121",
+            0
+          ]
+        }
+      },
+      "145": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "Lakan_Deal_20261128_Take_B_identity.png"
+        }
+      },
+      "146": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "Lakan_Deal_20261128_Take_B_closing.png"
+        }
+      },
+      "147": {
+        "class_type": "MiniMaxH3AddGuide",
+        "inputs": {
+          "positive": [
+            "149",
+            0
+          ],
+          "latent": [
+            "131",
+            1
+          ],
+          "vae": [
+            "119",
+            0
+          ],
+          "image": [
+            "146",
+            0
+          ],
+          "frame_idx": 119
+        }
+      },
+      "149": {
+        "class_type": "MiniMaxH3AddGuide",
+        "inputs": {
+          "positive": [
+            "131",
+            0
+          ],
+          "latent": [
+            "131",
+            1
+          ],
+          "vae": [
+            "119",
+            0
+          ],
+          "image": [
+            "142",
+            0
+          ],
+          "frame_idx": 0
+        }
+      }
+    },
+    {
+      "create_time": 1795800390621
+    },
+    [
+      "92",
+      "143",
+      "144"
+    ]
+  ],
+  "outputs": {
+    "144": {
+      "audio": [
+        {
+          "filename": "Lakan_Deal_20261128_Take_B_00001.flac",
+          "subfolder": "audio",
+          "type": "output"
+        }
+      ]
+    },
+    "143": {
+      "images": [
+        {
+          "filename": "frame_00001_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00002_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00003_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00004_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00005_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00006_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00007_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00008_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00009_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00010_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00011_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00012_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00013_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00014_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00015_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00016_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00017_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00018_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00019_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00020_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00021_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00022_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00023_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00024_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00025_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00026_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00027_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00028_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00029_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00030_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00031_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00032_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00033_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00034_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00035_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00036_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00037_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00038_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00039_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00040_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00041_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00042_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00043_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00044_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00045_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00046_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00047_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00048_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00049_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00050_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00051_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00052_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00053_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00054_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00055_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00056_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00057_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00058_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00059_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00060_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00061_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00062_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00063_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00064_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00065_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00066_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00067_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00068_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00069_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00070_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00071_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00072_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00073_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00074_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00075_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00076_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00077_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00078_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00079_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00080_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00081_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00082_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00083_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00084_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00085_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00086_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00087_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00088_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00089_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00090_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00091_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00092_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00093_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00094_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00095_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00096_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00097_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00098_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00099_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00100_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00101_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00102_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00103_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00104_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00105_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00106_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00107_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00108_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00109_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00110_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00111_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00112_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00113_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00114_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00115_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00116_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00117_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00118_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00119_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00120_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00121_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00122_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00123_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00124_.png",
+          "subfolder": "Lakan_Deal_20261128_Take_B",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        }
+      ]
+    },
+    "92": {
+      "images": [
+        {
+          "filename": "Lakan_Deal_20261128_Take_B_00001_.mp4",
+          "subfolder": "video",
+          "type": "output",
+          "metadata": {
+            "kind": "video",
+            "width": 640,
+            "height": 480,
+            "duration": 5.166666666666667,
+            "fps": 24.0,
+            "frame_count": 124
+          }
+        }
+      ],
+      "animated": [
+        true
+      ]
+    }
+  },
+  "status": {
+    "status_str": "success",
+    "completed": true,
+    "messages": [
+      [
+        "execution_start",
+        {
+          "prompt_id": "63bb44dc-c27a-40dd-a8ea-71e35f595479",
+          "timestamp": 1795800390626
+        }
+      ],
+      [
+        "execution_cached",
+        {
+          "nodes": [],
+          "prompt_id": "63bb44dc-c27a-40dd-a8ea-71e35f595479",
+          "timestamp": 1795800390627
+        }
+      ],
+      [
+        "execution_success",
+        {
+          "prompt_id": "63bb44dc-c27a-40dd-a8ea-71e35f595479",
+          "timestamp": 1795803214852
+        }
+      ]
+    ]
+  },
+  "meta": {
+    "144": {
+      "node_id": "144",
+      "display_node": "144",
+      "parent_node": null,
+      "real_node_id": "144"
+    },
+    "143": {
+      "node_id": "143",
+      "display_node": "143",
+      "parent_node": null,
+      "real_node_id": "143"
+    },
+    "92": {
+      "node_id": "92",
+      "display_node": "92",
+      "parent_node": null,
+      "real_node_id": "92"
+    }
+  }
+}

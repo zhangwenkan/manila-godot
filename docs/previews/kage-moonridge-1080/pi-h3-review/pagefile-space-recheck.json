@@ -1,0 +1,34 @@
+{
+  "Time": "2026-11-28T17:19:23.9487663+08:00",
+  "Volumes": [
+    {
+      "Name": "C",
+      "Used": 182747414528,
+      "Free": 10548129792,
+      "Root": "C:\\"
+    },
+    {
+      "Name": "D",
+      "Used": 261743771648,
+      "Free": 78403792896,
+      "Root": "D:\\"
+    },
+    {
+      "Name": "E",
+      "Used": 292886274048,
+      "Free": 43958276096,
+      "Root": "E:\\"
+    },
+    {
+      "Name": "F",
+      "Used": 114734182400,
+      "Free": 14113783808,
+      "Root": "F:\\"
+    }
+  ],
+  "ProposedDPagefileMiB": 32768,
+  "ProposedDedicatedDumpMiB": 33025,
+  "ProposedCPagefileMiB": 2048,
+  "DRemainingGiB": 8.768245697021484,
+  "SystemModified": false
+}

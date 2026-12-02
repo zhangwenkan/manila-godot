@@ -1,0 +1,61 @@
+{
+  "resources": {
+    "observed_at": "2026-11-29T15:43:51.1277669+08:00",
+    "last_boot": "2026-11-29T15:38:40.5000000+08:00",
+    "visible_ram_gib": 31.292,
+    "free_ram_gib": 17.79,
+    "available_ram_gib": 17.775,
+    "commit_used_gib": 15.596,
+    "commit_limit_gib": 65.292,
+    "listeners": [],
+    "relevant_processes": [
+      {
+        "ProcessId": 24856,
+        "ParentProcessId": 25112,
+        "Name": "python.exe",
+        "CreationDate": "2026-11-29T15:41:38.536435+08:00",
+        "ExecutablePath": "C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\python.exe",
+        "CommandIdentity": "Blender related"
+      },
+      {
+        "ProcessId": 25268,
+        "ParentProcessId": 24856,
+        "Name": "python.exe",
+        "CreationDate": "2026-11-29T15:41:38.592749+08:00",
+        "ExecutablePath": "C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\python\\python.exe",
+        "CommandIdentity": "Blender related"
+      }
+    ]
+  },
+  "disk": {
+    "observed_at": "2026-11-29T15:46:48.0275354+08:00",
+    "disk_free_gib": [
+      {
+        "Name": "C",
+        "FreeGiB": 28.714
+      },
+      {
+        "Name": "D",
+        "FreeGiB": 13.178
+      },
+      {
+        "Name": "E",
+        "FreeGiB": 48.584
+      },
+      {
+        "Name": "F",
+        "FreeGiB": 10.13
+      }
+    ],
+    "available_video_vae_files": [
+      {
+        "Name": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "Length": 2811065184
+      },
+      {
+        "Name": "minimax_h3_video_vae_int8_convrot.safetensors.progress.json",
+        "Length": 100
+      }
+    ]
+  }
+}

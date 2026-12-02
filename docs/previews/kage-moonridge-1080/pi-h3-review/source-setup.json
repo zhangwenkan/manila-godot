@@ -1,0 +1,26 @@
+[
+  {
+    "path": "F:\\马尼拉godot\\manila-godot\\.godot\\pi-h3-lab\\ComfyUI",
+    "url": "https://api.github.com/repos/Comfy-Org/ComfyUI/zipball/v0.46.0",
+    "archive_sha256": "6dc00a7feed10b57e21d9f5128ee47d2a0305fa47993324418d5987364b8e17f"
+  },
+  {
+    "path": "F:\\马尼拉godot\\manila-godot\\.godot\\pi-h3-lab\\ComfyUI\\custom_nodes\\ComfyUI-piFlow",
+    "url": "https://api.github.com/repos/Lakonik/ComfyUI-piFlow/zipball/4355cc47944e3dbfb175d5f4be3f5af0cfdc08f1",
+    "archive_sha256": "851077c07e62ac49c007dd2a0e54328e856986ebe41b4eeb9038f41122a7397e"
+  },
+  {
+    "adapter": {
+      "type": "file",
+      "oid": "75cd71bf49149f5376accaf92d440b545949283e",
+      "size": 2192176240,
+      "lfs": {
+        "oid": "a2fa1caae2cd4a12f85cc3eccd2a360fe9dabf430623d47deca619605e96ee6d",
+        "size": 2192176240,
+        "pointerSize": 135
+      },
+      "xetHash": "887842f7cdea77ffd2ea422ea48107efb7f6f5b1637cd9f208ed83b9c8dd114e",
+      "path": "pi_h3_4step_dwd_adapter_int8_convrot.safetensors"
+    }
+  }
+]

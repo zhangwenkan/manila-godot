@@ -1,0 +1,106 @@
+{
+  "time": "2026-11-28T21:18:11.265676+08:00",
+  "status": "candidate_exported_visual_corrections_needed_not_approved_for_main_film",
+  "sample_prompt_id": "575556ba-d253-48b2-a086-fdf028c95505",
+  "decode_prompt_id": "625b9b1f-db5b-4e0c-a3d0-28f293c5ca09",
+  "inspection": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-pose-c\\review-575556ba-d253-48b2-a086-fdf028c95505\\inspection.json",
+  "inspection_sha256": "9025b4bcf931dfd8145e46d72193b2675a03ada280dc0c56106d95bc8180b8d0",
+  "source_frame_index_zero_based": 48,
+  "source_time_seconds": 2.0,
+  "source_png": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00049_.png",
+  "source_sha256": "969e8f4a008bbd333abac04d1b58e254c100f090efc5ab1bf9daaa55920fbafe",
+  "native_copy": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-pose-c\\selected-frame-48\\opening-candidate-frame48-1280x736.png",
+  "native_sha256": "969e8f4a008bbd333abac04d1b58e254c100f090efc5ab1bf9daaa55920fbafe",
+  "safe_crop": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-pose-c\\selected-frame-48\\opening-candidate-frame48-1280x720.png",
+  "safe_crop_sha256": "f266e0639ba545f14b9a18fdb2b53adfe848d0201c33b93b2341fd95a5d8211c",
+  "crop_box_xyxy": [
+    0,
+    8,
+    1280,
+    728
+  ],
+  "crop_pixels_exact": true,
+  "postprocess": "Only 8px top/bottom crop; no scaling, sharpening, AI enhancement or repaint",
+  "preview": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-pose-c\\selected-frame-48\\opening-pose-study-1280x720.mp4",
+  "preview_sha256": "50dff548177987dab7fd89594ac4fa989c1988a448c792ed120cdc6cd67ec85b",
+  "preview_export_command": [
+    "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\python_embeded\\Lib\\site-packages\\imageio_ffmpeg\\binaries\\ffmpeg-win-x86_64-v9.0.2.exe",
+    "-hide_banner",
+    "-nostdin",
+    "-n",
+    "-loglevel",
+    "warning",
+    "-xerror",
+    "-framerate",
+    "24",
+    "-start_number",
+    "1",
+    "-i",
+    "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_%05d_.png",
+    "-i",
+    "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\video\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE_00001_.mp4",
+    "-map",
+    "0:v:0",
+    "-map",
+    "1:a:0",
+    "-vf",
+    "crop=1280:720:0:8",
+    "-frames:v",
+    "56",
+    "-c:v",
+    "libx264",
+    "-preset",
+    "slow",
+    "-crf",
+    "16",
+    "-threads",
+    "2",
+    "-pix_fmt",
+    "yuv420p",
+    "-c:a",
+    "copy",
+    "-movflags",
+    "+faststart",
+    "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-pose-c\\selected-frame-48\\opening-pose-study-1280x720.mp4"
+  ],
+  "preview_validation": {
+    "frame_count": 56,
+    "fps": 24,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "full_decode": true,
+    "exact_video_pts": true,
+    "audio_packets_and_timestamps_preserved": true
+  },
+  "visual_review": {
+    "selected_reason": "Stable three-quarter standing pose at 2s, face and whole silhouette readable; petals avoid obscuring face and weapon.",
+    "reviewed_full_frames": [
+      32,
+      39,
+      40,
+      47,
+      48,
+      49,
+      55
+    ],
+    "successes": [
+      "Different from original crouched ending pose",
+      "Full head and boots inside 720 crop",
+      "Cherry petals, moon, tower and rooftop environment retained",
+      "Single held blade"
+    ],
+    "defects": [
+      "Weapon-side long sleeve becomes short, exposing elbow",
+      "Weapon resembles a short dagger with gold guard rather than the requested kunai",
+      "Pose is fairly upright with slightly flexed knees, weaker stealth anticipation than requested"
+    ],
+    "limits": [
+      "No claim of full original costume consistency",
+      "No claim that requested moonlight/tower animation is fully achieved",
+      "Normal-speed subjective playback and audio listening remain for user review",
+      "No formal five-second video submitted or game asset replaced"
+    ]
+  }
+}

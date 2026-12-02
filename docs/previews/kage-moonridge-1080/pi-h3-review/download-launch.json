@@ -1,0 +1,11 @@
+{
+  "started": "2026-11-28T15:42:18.492527+08:00",
+  "pid": 7620,
+  "log": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\pi-h3-review\\download-20261128-154218.log",
+  "workers": 2,
+  "source": "Hugging Face main and its official redirects",
+  "mode": "download only",
+  "state": "completed",
+  "finished": "2026-11-28T16:17:09.622225+08:00",
+  "exit_code": 0
+}

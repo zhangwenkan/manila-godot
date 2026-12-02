@@ -1,0 +1,37 @@
+{
+  "time": "2026-11-28T21:34:58+08:00",
+  "encode_uuid": "0ca3029b-7718-4f14-a0be-02bd8b76adf4",
+  "manifest": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\h3cache\\Kage_StarD_20261128_1280x736_F22_encoded_00001_.h3cache.json",
+  "sha256": "e94dd9bd5bb39899181976927d6178aa4eda59a193c6461c409c11b4b69cb696",
+  "tensor_sha256": "2a0ac65fda1e0ee7f4cbf045a7a138dfc90a921354167cbea27fb0c0e6ed335f",
+  "summary": {
+    "width": 1280,
+    "height": 736,
+    "frames": 22,
+    "video_shape": [
+      1,
+      24,
+      7,
+      46,
+      80
+    ],
+    "audio_shape": [
+      1,
+      32,
+      2,
+      37
+    ],
+    "conditioning_entries": 1,
+    "conditioning_shapes": [
+      [
+        1,
+        1629,
+        5120
+      ]
+    ],
+    "keyframes": [
+      0
+    ]
+  },
+  "sample_ready_not_submitted": true
+}

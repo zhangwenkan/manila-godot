@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-29",
+  "source": "three user-returned cloud diagnostic outputs",
+  "cgroup_version": 1,
+  "limit_bytes": 30064771072,
+  "usage_bytes": 25289875456,
+  "total_cache": 12206833664,
+  "total_rss": 13082234880,
+  "total_inactive_file": 11567390720,
+  "total_active_file": 630984704,
+  "total_shmem": 8515584,
+  "total_dirty": 540672,
+  "total_writeback": 0,
+  "failcnt": 0,
+  "under_oom": 0,
+  "oom_kill": 0,
+  "raw_headroom_bytes": 4774895616,
+  "conservative_reclaimable_estimate_bytes": 11558334464,
+  "available_estimate_bytes": 16333230080,
+  "available_estimate_gib": 15.211505889892578,
+  "main_node": {
+    "pid": 713,
+    "ppid": 481,
+    "exe": "/etc/dsw/runtime/node/bin/node",
+    "program": "/etc/dsw/cache/pre-install/plugins/next-ide/v0.1.3/lib/node_modules/@alife/hermes-ide-server/node_modules/@alife/hermes-server/lib/cli/entry",
+    "cwd": "/etc/dsw/cache/pre-install/plugin-packages/next-ide/v0.1.3",
+    "rss_kib": 11182604,
+    "anonymous_rss_kib": 11141240,
+    "file_rss_kib": 41364,
+    "role": "ModelScope web IDE backend, not video inference",
+    "high_memory_cause": "not established; do not label upload leak as proven",
+    "terminated": false
+  },
+  "node_parent": {
+    "pid": 481,
+    "program": "/etc/dsw/cache/pre-install/plugins/next-ide/v0.1.3/bin/next-server"
+  },
+  "comfy_process": {"pid": 47390, "rss_kib": 1067096},
+  "service_restart_performed": false,
+  "gpu_task_submitted": false,
+  "next": "Apply separately delivered exact-version memory-accounting update, then run one monitored sample using existing plan. Application and cloud sampling not yet confirmed."
+}

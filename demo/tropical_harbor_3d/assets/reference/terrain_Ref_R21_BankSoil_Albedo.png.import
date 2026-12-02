@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://codjyl4fvq4b3"
 path.s3tc="res://.godot/imported/terrain_Ref_R21_BankSoil_Albedo.png-d9224072ff5bf599f2c17bccabb936f8.s3tc.ctex"
+path.etc2="res://.godot/imported/terrain_Ref_R21_BankSoil_Albedo.png-d9224072ff5bf599f2c17bccabb936f8.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/terrain_Ref_R21_BankSoil_Albedo.png"
-dest_files=["res://.godot/imported/terrain_Ref_R21_BankSoil_Albedo.png-d9224072ff5bf599f2c17bccabb936f8.s3tc.ctex"]
+dest_files=["res://.godot/imported/terrain_Ref_R21_BankSoil_Albedo.png-d9224072ff5bf599f2c17bccabb936f8.s3tc.ctex", "res://.godot/imported/terrain_Ref_R21_BankSoil_Albedo.png-d9224072ff5bf599f2c17bccabb936f8.etc2.ctex"]
 
 [params]
 

@@ -1,0 +1,6 @@
+{
+  "prompt_id": "59e8310d-7a44-4a96-8b10-eaf2a96f71c1",
+  "requested": "2026-11-28T07:09:00.585990+08:00",
+  "reason": "90-frame window emitted allocator OOM warning and remained at first window/0 completed steps for ~10min after warning. Request targeted interruption to retry 56-frame windows with more memory margin. Not claiming definitive deadlock.",
+  "response": 200
+}

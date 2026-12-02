@@ -1,0 +1,28 @@
+{
+  "state": "runtime_crashed",
+  "prompt_id": "f4a90930-cbbe-4dfc-b256-747ac2735c05",
+  "label": "Kage_Moonridge_1080_20261128_Windowed_D",
+  "prepared": "2026-11-28T07:11:30+08:00",
+  "source_sha256": "43fb3f1d542f9a9a8c3a419dc81ee630e143e80487695a1cc1a0eff21c048675",
+  "request_sha256": "265cf1064859761d9734c08f796fa34ca30fc390554b5d80fbb846936053d71d",
+  "plates": {
+    "Kage_Moonridge_1080_20261128_Windowed_D_opening.png": {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\generation\\opening.png",
+      "sha256": "bdf0d55316b543feb80d6ad8e9b7fc0d135ffd45e7226f49d9559fd89a112c3c"
+    },
+    "Kage_Moonridge_1080_20261128_Windowed_D_identity.png": {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\generation\\identity.png",
+      "sha256": "43236a54aef60a3b1f23412b06ef544e9174b456ae9726f544ebacce7f5a75d5"
+    },
+    "Kage_Moonridge_1080_20261128_Windowed_D_closing.png": {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\generation\\closing.png",
+      "sha256": "937d7f2e9201e1e26123b07697d10e7c595e3d217b97ba2e540cc9e850294a7f"
+    }
+  },
+  "submitted": "2026-11-28T07:11:32+08:00",
+  "log_offset": 16688,
+  "failure_observed_at": "2026-11-28T07:48:17+08:00",
+  "checked_at": "2026-11-28T13:35:55.880314+08:00",
+  "evidence": "crash-recheck.json",
+  "output_verified": false
+}

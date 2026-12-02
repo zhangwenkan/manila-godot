@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dy7lq0taqn4b6"
 path.bptc="res://.godot/imported/shipyard_combined_Shipyard_Props_WorkedIron_albedo.png-4c67a852e4d9f81dbfa693042e872d57.bptc.ctex"
+path.astc="res://.godot/imported/shipyard_combined_Shipyard_Props_WorkedIron_albedo.png-4c67a852e4d9f81dbfa693042e872d57.astc.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/coast/shipyard_combined_Shipyard_Props_WorkedIron_albedo.png"
-dest_files=["res://.godot/imported/shipyard_combined_Shipyard_Props_WorkedIron_albedo.png-4c67a852e4d9f81dbfa693042e872d57.bptc.ctex"]
+dest_files=["res://.godot/imported/shipyard_combined_Shipyard_Props_WorkedIron_albedo.png-4c67a852e4d9f81dbfa693042e872d57.bptc.ctex", "res://.godot/imported/shipyard_combined_Shipyard_Props_WorkedIron_albedo.png-4c67a852e4d9f81dbfa693042e872d57.astc.ctex"]
 
 [params]
 

@@ -1,0 +1,37 @@
+{
+  "time": "2026-11-28T19:58:58+08:00",
+  "encode_uuid": "ab8a2a30-6d3e-426d-8cd7-8aeb06e5795c",
+  "manifest": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\h3cache\\Kage_PoseC_20261128_1280x736_F56_encoded_00001_.h3cache.json",
+  "sha256": "a4c4d5a8f31a9343254734b9f0da3f143c834ba0f7d7da302641ac9d8eb04326",
+  "tensor_sha256": "d517cbbc45262b054a97838af0bb73b9bf29bdc4b9402072eed18e572be5493c",
+  "summary": {
+    "width": 1280,
+    "height": 736,
+    "frames": 56,
+    "video_shape": [
+      1,
+      24,
+      17,
+      46,
+      80
+    ],
+    "audio_shape": [
+      1,
+      32,
+      2,
+      93
+    ],
+    "conditioning_entries": 1,
+    "conditioning_shapes": [
+      [
+        1,
+        1719,
+        5120
+      ]
+    ],
+    "keyframes": [
+      0
+    ]
+  },
+  "sample_ready_not_submitted": true
+}

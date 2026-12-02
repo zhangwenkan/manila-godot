@@ -1,0 +1,194 @@
+{
+  "status": "cpu_serialization_and_static_compatibility_passed",
+  "scope": "Exact AST-extracted installed SeparateAV/SaveLatent/LoadLatent methods with CPU tensors and isolated folder stubs; no Comfy runtime import, server, GPU API, model load, sampling or decode.",
+  "installed_version": "0.44.0",
+  "checks": [
+    {
+      "direct_nested_save_rejected_as_expected": "'NestedTensor' object has no attribute 'contiguous'"
+    },
+    {
+      "role": "video",
+      "stored_dtype": "float32",
+      "loaded_dtype": "torch.float32",
+      "shape": [
+        1,
+        24,
+        37,
+        24,
+        40
+      ],
+      "exact_values_after_fp32_load": true,
+      "max_absolute_error": 0.0,
+      "file": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\compatibility-audit\\output\\float32\\video_00001_.latent",
+      "bytes": 3410144,
+      "sha256": "7642193692c8a0638a1f4617aa377c8e0c7236d4eda63a4435fe633717f1ac24"
+    },
+    {
+      "role": "audio",
+      "stored_dtype": "float32",
+      "loaded_dtype": "torch.float32",
+      "shape": [
+        1,
+        32,
+        2,
+        207
+      ],
+      "exact_values_after_fp32_load": true,
+      "max_absolute_error": 0.0,
+      "file": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\compatibility-audit\\output\\float32\\audio_00001_.latent",
+      "bytes": 53208,
+      "sha256": "a6ca6c48de5c8035f95651585965fc57f97d3a919c27b7dd3309049f6a0977bb"
+    },
+    {
+      "role": "video",
+      "stored_dtype": "float16",
+      "loaded_dtype": "torch.float32",
+      "shape": [
+        1,
+        24,
+        37,
+        24,
+        40
+      ],
+      "exact_values_after_fp32_load": true,
+      "max_absolute_error": 0.0,
+      "file": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\compatibility-audit\\output\\float16\\video_00001_.latent",
+      "bytes": 1705184,
+      "sha256": "a76ddc6a9901ef93fd28c24a47b26d69876708f6fcb73f747707d6a869f67ab6"
+    },
+    {
+      "role": "audio",
+      "stored_dtype": "float16",
+      "loaded_dtype": "torch.float32",
+      "shape": [
+        1,
+        32,
+        2,
+        207
+      ],
+      "exact_values_after_fp32_load": true,
+      "max_absolute_error": 0.0,
+      "file": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\compatibility-audit\\output\\float16\\audio_00001_.latent",
+      "bytes": 26712,
+      "sha256": "8584fd1ec8ff359580a95e7881f08ce7e6f4796985e67949ef726694485e2f15"
+    }
+  ],
+  "candidates": [
+    {
+      "candidate": "640x384",
+      "schema_and_links_reviewed": true,
+      "image_files": [
+        {
+          "node": "142",
+          "filename": "Kage_Clarity_20261128_640x384_A_opening.png",
+          "size": [
+            640,
+            384
+          ],
+          "mode": "RGB",
+          "sha256": "fbe7ffca4380184ca4172ef121c55bf42c1e9a4b64741ddc4f8a842019ea014c"
+        },
+        {
+          "node": "145",
+          "filename": "Kage_Clarity_20261128_640x384_A_identity.png",
+          "size": [
+            368,
+            412
+          ],
+          "mode": "RGB",
+          "sha256": "43236a54aef60a3b1f23412b06ef544e9174b456ae9726f544ebacce7f5a75d5"
+        },
+        {
+          "node": "146",
+          "filename": "Kage_Clarity_20261128_640x384_A_closing.png",
+          "size": [
+            640,
+            384
+          ],
+          "mode": "RGB",
+          "sha256": "6c412c873ecae5c6e920e1551e70a675e3357c926e1097851adf1336693b334b"
+        }
+      ],
+      "decode_template_has_intentional_placeholders": true
+    },
+    {
+      "candidate": "768x448",
+      "schema_and_links_reviewed": true,
+      "image_files": [
+        {
+          "node": "142",
+          "filename": "Kage_Clarity_20261128_768x448_A_opening.png",
+          "size": [
+            768,
+            448
+          ],
+          "mode": "RGB",
+          "sha256": "d7ca5fb2e1cad7e65f522635b76ae8c2366399037ca3f19c0ba4e63eb0dc5e83"
+        },
+        {
+          "node": "145",
+          "filename": "Kage_Clarity_20261128_768x448_A_identity.png",
+          "size": [
+            368,
+            412
+          ],
+          "mode": "RGB",
+          "sha256": "43236a54aef60a3b1f23412b06ef544e9174b456ae9726f544ebacce7f5a75d5"
+        },
+        {
+          "node": "146",
+          "filename": "Kage_Clarity_20261128_768x448_A_closing.png",
+          "size": [
+            768,
+            448
+          ],
+          "mode": "RGB",
+          "sha256": "57aaa154838fd588a4f69c9247999e70f335f3b3dc06d0abca0a78c714e60bb3"
+        }
+      ],
+      "decode_template_has_intentional_placeholders": true
+    }
+  ],
+  "model_files_exist": {
+    "minimax_h3_fl2va_turbo_Q4_K_M.gguf": {
+      "path": "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\models\\unet\\minimax_h3_fl2va_turbo_Q4_K_M.gguf",
+      "bytes": 11388228544
+    },
+    "qwen3vl_4b_int8_convrot.safetensors": {
+      "path": "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\models\\text_encoders\\qwen3vl_4b_int8_convrot.safetensors",
+      "bytes": 4858559240
+    },
+    "mmh3-4b-ClipProj-v3.1.safetensors": {
+      "path": "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\models\\clip_projections\\mmh3-4b-ClipProj-v3.1.safetensors",
+      "bytes": 26256128
+    },
+    "minimax_h3_video_vae_int8_convrot.safetensors": {
+      "path": "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\models\\vae\\minimax_h3_video_vae_int8_convrot.safetensors",
+      "bytes": 2811065184
+    },
+    "minimax_h3_audio_vae_fp32.safetensors": {
+      "path": "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\models\\vae\\minimax_h3_audio_vae_fp32.safetensors",
+      "bytes": 605254808
+    }
+  },
+  "source_hashes": {
+    "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\nodes.py": "4cfd9be3754f9dc25213febdf96b690d6e32007c2e539d37e799d82226d758c5",
+    "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\comfyui_version.py": "bf55dba3c9a8c1c466a3f171d87aa54cb98056faa60e176e96f3e3b1b7d232b9",
+    "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\comfy\\nested_tensor.py": "d4d1f56e90bbf1b758de069a0949d6c26c0329cd3894188124a65235aa704aeb",
+    "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\comfy\\utils.py": "c2df3fbcf76865312d31dffede06de8594a363e2fdf852679312418e91b1d5d4",
+    "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\comfy\\samplers.py": "2d2dcdee55ff336ad5920a9af9326694ed8e4512390edaf7bbb12590a4ae002a",
+    "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\comfy_extras\\nodes_custom_sampler.py": "b0ba1521c72475e06fed15db004274ed7c8bb2bf73f1d58849faf6f9f9d264fe",
+    "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\comfy_extras\\nodes_minimax_h3.py": "75514fe9093c589da231938287ef0ceeb2dcf31179143a1de9a269fb2f7bb626",
+    "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\comfy_extras\\nodes_lt.py": "09ddb30d42244d64ae72e9c64261d1a6b4c512afe0570372222c43dbebd64243",
+    "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\comfy_extras\\nodes_audio.py": "483466af050a43bf96f9fcdfa56ab2759dbf8611dd6a14a9543f6d136ecbdf43",
+    "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\comfy_extras\\nodes_video.py": "b121ce53f3f241f1389a2d69151cc9ddc4357ea40645c7c9ac923a63df922317"
+  },
+  "remaining_runtime_checks": [
+    "Stage PNG inputs and verify API node registration",
+    "Full five-second sampling memory/stability",
+    "Real VAE video/audio decode",
+    "Latent history files both exist before stage two",
+    "Release generation models before decode",
+    "Replace decode placeholders with verified unique input-root filenames"
+  ]
+}

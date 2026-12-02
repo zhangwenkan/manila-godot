@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://ch64hjqdapavr"
 path.s3tc="res://.godot/imported/shipyard_Shipyard_Painterly_Worked_HarborCraft_Joinery_barrel_V2_albedo.png-5408ac6a0992e373641758a5c2fdc248.s3tc.ctex"
+path.etc2="res://.godot/imported/shipyard_Shipyard_Painterly_Worked_HarborCraft_Joinery_barrel_V2_albedo.png-5408ac6a0992e373641758a5c2fdc248.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/shipyard_Shipyard_Painterly_Worked_HarborCraft_Joinery_barrel_V2_albedo.png"
-dest_files=["res://.godot/imported/shipyard_Shipyard_Painterly_Worked_HarborCraft_Joinery_barrel_V2_albedo.png-5408ac6a0992e373641758a5c2fdc248.s3tc.ctex"]
+dest_files=["res://.godot/imported/shipyard_Shipyard_Painterly_Worked_HarborCraft_Joinery_barrel_V2_albedo.png-5408ac6a0992e373641758a5c2fdc248.s3tc.ctex", "res://.godot/imported/shipyard_Shipyard_Painterly_Worked_HarborCraft_Joinery_barrel_V2_albedo.png-5408ac6a0992e373641758a5c2fdc248.etc2.ctex"]
 
 [params]
 

@@ -1,0 +1,46 @@
+{
+  "original_path": "C:\\Users\\derwyn king\\Downloads\\33267f96-a8ff-4290-9294-553610fcfbfb.png",
+  "sha256": "43fb3f1d542f9a9a8c3a419dc81ee630e143e80487695a1cc1a0eff21c048675",
+  "original_dimensions": [
+    1448,
+    1086
+  ],
+  "opening_preparation": "Local H3 reference-conditioned wide composition study; frame selection pending.",
+  "identity": "Exact original Kage identity crop; unchanged pixels.",
+  "closing": {
+    "crop_xyxy": [
+      188,
+      33,
+      1340,
+      681
+    ],
+    "crop_dimensions": [
+      1152,
+      648
+    ],
+    "target_dimensions": [
+      1024,
+      576
+    ],
+    "subject_processing": "Original source pixels preserved under refined silhouette; one Lanczos downsample; no synthetic sharpening.",
+    "background_processing": "Normalize defocus over source background only, then map its own light to graphite #36383D.",
+    "sha256": "3f681370fc3c063c87acc527e2df4149f1ec7bf85abf253c10095706c600c64e"
+  },
+  "opening": {
+    "prompt_id": "5bd0b7ee-5969-4cfa-b29a-1f79c1dec525",
+    "frame_index_zero_based": 11,
+    "native_frame": "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\output\\Kage_Moonridge_169_20261128_Opening_A\\frame_00012_.png",
+    "native_sha256": "169df9070bfc5a481db4100ea659cd9940186c01b417f61e04eb5a382d7b6978",
+    "sha256": "c7f0d0e53009d7dd10194fb6deca4b32bae366527adb470668798fa2c47a7cca",
+    "selection": "Original full 4:3 image downsampled once to 768x576 at x128 within a 1024x576 canvas. Outer scenery comes from reviewed H3 wide study frame; no mirror or stretch.",
+    "blend_pixels": {
+      "left": 68,
+      "right": 44
+    },
+    "exact_original_resampled_columns": [
+      196,
+      851
+    ],
+    "subject_identity": "The full ninja, eyes, hands, boots, and sword come from original source pixels."
+  }
+}

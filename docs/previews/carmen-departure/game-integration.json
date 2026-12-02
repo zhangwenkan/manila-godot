@@ -1,0 +1,357 @@
+{
+  "state": "integrated",
+  "recorded_at": "2026-11-27T23:59:54+08:00",
+  "user_decision": {
+    "status": "provisionally_accepted_with_remaining_issues",
+    "recorded_at": "2026-11-27T23:59:54+08:00",
+    "user_feedback_excerpt": "还行吧，先这样吧，虽然细节还有不少问题",
+    "scope": "当前Carmen短片暂用并接入选角界面，保留现有视觉限制。",
+    "sha256": "21d24eb8587b509effcbd02bfc0974f155315c5ca22eb5c3382b534513cb041c"
+  },
+  "media": {
+    "source": "docs\\previews\\carmen-departure\\Carmen-示意启航.mp4",
+    "source_sha256": "21d24eb8587b509effcbd02bfc0974f155315c5ca22eb5c3382b534513cb041c",
+    "video": "character_preview\\cinematic\\media\\carmen_intro.ogv",
+    "video_sha256": "635845ea401b14c7e2b4ce07b68795be0d6ece3fcdc9a6e6265387ebce12da8d",
+    "ending": "character_preview\\cinematic\\media\\carmen_end.webp",
+    "ending_sha256": "b1fa2f7e95ec3f15cbadd071c8cfe30f6613c9c602adba7d1a469491db8ffc03",
+    "width": 864,
+    "height": 480,
+    "frames": 120,
+    "fps": 24,
+    "duration_seconds": 5,
+    "source_translation_px": [
+      224,
+      0
+    ],
+    "source_geometry_unchanged_before_encode": true,
+    "extension": "224 pixels on left, reflected scenery with sigma 13 blur fading to unchanged seam over 48 pixels",
+    "video_codec": "theora",
+    "video_quality": 8,
+    "pixel_format": "yuv420p",
+    "encode_yuv_matrix": "bt601",
+    "audio_codec": "vorbis",
+    "audio_quality": 5,
+    "audio_hz": 48000,
+    "audio_channels": 2,
+    "audio_decoded_samples_per_channel": 240000,
+    "audio_gain_applied": false,
+    "maximum_audio_frame_pts_offset_samples": 448,
+    "audio_pts_note": "Decoded Vorbis frame offsets are bounded by the same 448-sample offset observed in the existing Jack OGV; stream duration and total decoded samples are exactly five seconds.",
+    "complete_decode_and_timestamps_passed": true,
+    "poster_equals_decoded_video_last_frame": true,
+    "source_area_mean_absolute_rgb_error_after_encode": 2.8435781002044678,
+    "limitations": [
+      "Theora and Vorbis are lossy transcodes",
+      "Left scenery extension is mirrored and blurred for the existing UI canvas"
+    ]
+  },
+  "runtime_files": {
+    "character_preview/cinematic/media/carmen_intro.ogv": "635845ea401b14c7e2b4ce07b68795be0d6ece3fcdc9a6e6265387ebce12da8d",
+    "character_preview/cinematic/media/carmen_end.webp": "b1fa2f7e95ec3f15cbadd071c8cfe30f6613c9c602adba7d1a469491db8ffc03",
+    "character_preview/cinematic/media/carmen_end.webp.import": "f2ae18cc02ab7498567430ef373f796c127668d1bd50b4ef3032ee9be8a94e84",
+    "character_preview/cinematic/character_select.gd": "d467c536f484c733cf46f5b209edb9b41455e8c550e877e46ccb229d89f15672"
+  },
+  "entry": "Root project main harbor scene, Select Character button, Carmen card",
+  "godot_version": "4.7.2.stable.official.ed1daf0bf",
+  "renderer": "Forward+ Vulkan, AMD Radeon 780M Graphics",
+  "checks": {
+    "checks": [
+      {
+        "label": "root main entry",
+        "passed": true
+      },
+      {
+        "label": "harbor entry on screen",
+        "passed": true
+      },
+      {
+        "label": "default Jack and paused harbor",
+        "passed": true
+      },
+      {
+        "label": "jack playback advances while harbor paused",
+        "passed": true
+      },
+      {
+        "label": "jack correct video",
+        "passed": true
+      },
+      {
+        "label": "jack correct ending",
+        "passed": true
+      },
+      {
+        "label": "jack video controls",
+        "passed": true
+      },
+      {
+        "label": "carmen playback advances while harbor paused",
+        "passed": true
+      },
+      {
+        "label": "carmen correct video",
+        "passed": true
+      },
+      {
+        "label": "carmen correct ending",
+        "passed": true
+      },
+      {
+        "label": "carmen video controls",
+        "passed": true
+      },
+      {
+        "label": "capture carmen-playing",
+        "passed": true
+      },
+      {
+        "label": "mute Carmen",
+        "passed": true
+      },
+      {
+        "label": "kage playback advances while harbor paused",
+        "passed": true
+      },
+      {
+        "label": "kage correct video",
+        "passed": true
+      },
+      {
+        "label": "kage correct ending",
+        "passed": true
+      },
+      {
+        "label": "kage video controls",
+        "passed": true
+      },
+      {
+        "label": "mute persists across video switch",
+        "passed": true
+      },
+      {
+        "label": "switch during playback to static portrait",
+        "passed": true
+      },
+      {
+        "label": "static portrait hides video controls",
+        "passed": true
+      },
+      {
+        "label": "unmute Carmen",
+        "passed": true
+      },
+      {
+        "label": "carmen playback advances while harbor paused",
+        "passed": true
+      },
+      {
+        "label": "carmen correct video",
+        "passed": true
+      },
+      {
+        "label": "carmen correct ending",
+        "passed": true
+      },
+      {
+        "label": "carmen video controls",
+        "passed": true
+      },
+      {
+        "label": "carmen holds ending",
+        "passed": true
+      },
+      {
+        "label": "capture carmen-ending",
+        "passed": true
+      },
+      {
+        "label": "Carmen replay button",
+        "passed": true
+      },
+      {
+        "label": "same Carmen tile restarts film",
+        "passed": true
+      },
+      {
+        "label": "confirm Carmen returns to harbor",
+        "passed": true
+      },
+      {
+        "label": "carmen playback advances while harbor paused",
+        "passed": true
+      },
+      {
+        "label": "carmen correct video",
+        "passed": true
+      },
+      {
+        "label": "carmen correct ending",
+        "passed": true
+      },
+      {
+        "label": "carmen video controls",
+        "passed": true
+      },
+      {
+        "label": "jack playback advances while harbor paused",
+        "passed": true
+      },
+      {
+        "label": "jack correct video",
+        "passed": true
+      },
+      {
+        "label": "jack correct ending",
+        "passed": true
+      },
+      {
+        "label": "jack video controls",
+        "passed": true
+      },
+      {
+        "label": "cancel preserves Carmen",
+        "passed": true
+      },
+      {
+        "label": "carmen playback advances while harbor paused",
+        "passed": true
+      },
+      {
+        "label": "carmen correct video",
+        "passed": true
+      },
+      {
+        "label": "carmen correct ending",
+        "passed": true
+      },
+      {
+        "label": "carmen video controls",
+        "passed": true
+      },
+      {
+        "label": "Enter confirms Carmen",
+        "passed": true
+      },
+      {
+        "label": "izefia playback advances while harbor paused",
+        "passed": true
+      },
+      {
+        "label": "izefia correct video",
+        "passed": true
+      },
+      {
+        "label": "izefia correct ending",
+        "passed": true
+      },
+      {
+        "label": "izefia video controls",
+        "passed": true
+      },
+      {
+        "label": "static roster 2",
+        "passed": true
+      },
+      {
+        "label": "static roster 3",
+        "passed": true
+      },
+      {
+        "label": "narrow six cards and confirm visible",
+        "passed": true
+      },
+      {
+        "label": "carmen playback advances while harbor paused",
+        "passed": true
+      },
+      {
+        "label": "carmen correct video",
+        "passed": true
+      },
+      {
+        "label": "carmen correct ending",
+        "passed": true
+      },
+      {
+        "label": "carmen video controls",
+        "passed": true
+      },
+      {
+        "label": "carmen narrow holds ending",
+        "passed": true
+      },
+      {
+        "label": "capture carmen-narrow-ending",
+        "passed": true
+      },
+      {
+        "label": "narrow back preserves Carmen",
+        "passed": true
+      },
+      {
+        "label": "cash and ship state retained",
+        "passed": true
+      }
+    ],
+    "failures": []
+  },
+  "runtime_errors": [],
+  "runtime_exit_code": 0,
+  "runtime_process_id": 15812,
+  "runtime_process_exit_verified": true,
+  "unrelated_preexisting_godot_process_id": 8900,
+  "import": {
+    "carmen_end_imported": true,
+    "exit_code": 0,
+    "shutdown_errors": [
+      "Cannot save file 'C:/Users/derwyn king/AppData/Roaming/Godot/editor_settings-4.7.tres'.",
+      "Error saving editor settings to C:/Users/derwyn king/AppData/Roaming/Godot/editor_settings-4.7.tres"
+    ],
+    "cause": "Editor settings path is outside the writable workspace."
+  },
+  "reviewed_images": [
+    ".godot/carmen-intro-integration/carmen-media-review.jpg",
+    ".godot/carmen-intro-integration/carmen-playing.png",
+    ".godot/carmen-intro-integration/carmen-ending.png",
+    ".godot/carmen-intro-integration/carmen-narrow-ending.png"
+  ],
+  "published_screenshot": "docs/previews/character-select/Carmen-选角画面.png",
+  "published_screenshot_sha256": "c6f88c26a4d70d71f8dc19af58deda13345a12d1facfa77004e367bfe2998a78",
+  "visual_observations": "横屏主体比例保持，人物及选角控件可见。窄屏按现有布局裁去部分发梢和肩部，末帧双眼和操作控件可见。",
+  "normal_speed_playback_reviewed": false,
+  "actual_listening_reviewed": false,
+  "perceptual_audio_visual_sync_reviewed": false,
+  "scope_note": "选角专项验证，未执行全航行回归。原片既有动作、服饰及头发问题仍待改善。",
+  "prior_runtime_media_and_protected_entry_hashes_verified": {
+    "character_preview\\cinematic\\media\\carmen.webp": "e0814114ee31beb6e6ac5669f0d5810f468a11f91c92a84b7211e8a9cd6bc648",
+    "character_preview\\cinematic\\media\\carmen.webp.import": "de5da931a48c13eb1bb032d7d564a507bbc4fa22e2fe7d24f49230672c7cc1b0",
+    "character_preview\\cinematic\\media\\izefia.webp": "0849ebd91c63bac310bed86e53c70df541ab24fe12a3a887470ad19ec305fcea",
+    "character_preview\\cinematic\\media\\izefia.webp.import": "7de744c3a8eeb3be8102f279f0e053c7c204d0e1f708cad39ef489c42ac1816c",
+    "character_preview\\cinematic\\media\\izefia_end.webp": "9cfe9554f9b0a6acd7baba15a338bde36a4990693e2d538a678960b500c93d3d",
+    "character_preview\\cinematic\\media\\izefia_end.webp.import": "1ee3d60785a62ec9767616b8e1c1cea5be90d7c77d07191e48e1b73dd6fa1fee",
+    "character_preview\\cinematic\\media\\izefia_intro.ogv": "609ecb0b208aca7a7c36b0ac77ad00e2a652572fdb52072e4819a70cd6b7a322",
+    "character_preview\\cinematic\\media\\izefia_intro.ogv.uid": "d11421cab080e189c76df74ff0a579d781afacbf2680f7cb2b10b70025638836",
+    "character_preview\\cinematic\\media\\jack.webp": "495a0c850447fa898db7f274ef6991f83a1e2b733ee21598e0be10f1af89f498",
+    "character_preview\\cinematic\\media\\jack.webp.import": "31e92adbbc0360103de447d9a121587adf4dba2c829514e103b63c99041a330e",
+    "character_preview\\cinematic\\media\\jack_end.webp": "56019c1e892f44ce928d11cc90c1491cf82a17b9453cbddef84d214c8bd4f527",
+    "character_preview\\cinematic\\media\\jack_end.webp.import": "b5c8a5a09abbb6be8675466aa09ecb68fdf573a1e86c9e1ade3c6547adcf6618",
+    "character_preview\\cinematic\\media\\jack_intro.ogv": "d66ecf72c9c5fb6ce6d8acdedc8abd9fb76bb3e97556fd391dfdfe0b7a2386de",
+    "character_preview\\cinematic\\media\\jack_intro.ogv.uid": "5bfe2548fbc79d9f2ff164a05e9b5a3daf6e0b1924a0fdedd6708aef232755e3",
+    "character_preview\\cinematic\\media\\kage.webp": "b597d59d0c0406053d1ac9aa9c2884768c558e427f0fe353a4f025ff03272241",
+    "character_preview\\cinematic\\media\\kage.webp.import": "9e4a56af389805dfbd307b9dfbc5729efa46805dadabc550b18dfa55e03acbd1",
+    "character_preview\\cinematic\\media\\kage_end.webp": "eeb175479dec1d12caae90e058a9d83c8a4bcfc5067ea5012c1a9d16d7225e1e",
+    "character_preview\\cinematic\\media\\kage_end.webp.import": "cd30f162818cf749862536e0a946c9f6fde0a1a6a1269cf63672080a944c7a26",
+    "character_preview\\cinematic\\media\\kage_intro.ogv": "29c5d560c52f2b5f1fba0d11396ea3b0fa5d5c2991617b5d7f955414cefc8fc6",
+    "character_preview\\cinematic\\media\\kage_intro.ogv.uid": "7b8b88e755c4065edd3ed8ad25b272a4b974f5f2471e40a12d31d487b0489e56",
+    "character_preview\\cinematic\\media\\lakan.webp": "f02402ea769207b3b1d08748326c934b4330ce1c8fc39981ff0545f0ea6ef6d4",
+    "character_preview\\cinematic\\media\\lakan.webp.import": "b058e6f2df732b0b188accfc96c1a2e8626d13c399822b3288f7ac667abad20c",
+    "character_preview\\cinematic\\media\\li.webp": "504e02d44f34abc93645fdb41392d062ff2bc5086aaed4a6ecba81a7960f3fae",
+    "character_preview\\cinematic\\media\\li.webp.import": "247556f9f610a77a66bdd40d390d326bf2fe5942f65781a89100292d109dc4a6",
+    "demo\\tropical_harbor_3d\\ui\\fleet_interaction.gd": "83d9b8ac28a9a66c38f3e7dcc9195379a6666caf8534caad1ef6380ee94539a2",
+    "scene\\scene_bg.tscn": "a1f29ad618fe5e098bb29c8f22fc3ca1367b4e77c414813a6f204ce0fa891b62",
+    "project.godot": "e5278b02dda2e60257171c11d7f55e67bda3621d0893128ef09330f2742b3a77"
+  },
+  "code_change": "Only Carmen's roster entry gained film and ending resources.",
+  "evidence": ".godot/carmen-intro-integration/"
+}

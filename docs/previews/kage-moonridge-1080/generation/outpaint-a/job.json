@@ -1,0 +1,34 @@
+{
+  "state": "success",
+  "prompt_id": "630e45ce-1d42-43a3-b730-13579025732b",
+  "label": "Kage_Moonridge_1080_20261128_Outpaint_A",
+  "prepared": "2026-11-28T05:30:13+08:00",
+  "source_sha256": "43fb3f1d542f9a9a8c3a419dc81ee630e143e80487695a1cc1a0eff21c048675",
+  "request_sha256": "64812422835519b251e488bee443f2fa2005d0613601a7da8fcefb49d38cdec7",
+  "plates": {
+    "Kage_Moonridge_1080_20261128_Outpaint_A_source.png": {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\generation\\source.png",
+      "sha256": "43fb3f1d542f9a9a8c3a419dc81ee630e143e80487695a1cc1a0eff21c048675"
+    },
+    "Kage_Moonridge_1080_20261128_Outpaint_A_identity.png": {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\generation\\identity.png",
+      "sha256": "43236a54aef60a3b1f23412b06ef544e9174b456ae9726f544ebacce7f5a75d5"
+    },
+    "Kage_Moonridge_1080_20261128_Outpaint_A_padded.png": {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\generation\\outpaint-a\\padded-source.png",
+      "sha256": "8f978a424d27d5023cafa73c7195720b362e553377e47eff71d7a3ce6e4e0a31"
+    },
+    "Kage_Moonridge_1080_20261128_Outpaint_A_mask.png": {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\generation\\outpaint-a\\outpaint-mask.png",
+      "sha256": "689842d44990c0dafd98e61cefc856ba152ff62924660e48d4a4624ab0a6fd86"
+    }
+  },
+  "submitted": "2026-11-28T06:02:05+08:00",
+  "log_offset": 142048,
+  "last_checked": "2026-11-28T06:04:03+08:00",
+  "progress": [
+    "initializing",
+    "\u001b[32m[INFO]\u001b[0m loaded completely; 5331.05 MB usable, 4633.34 MB loaded, full load: True"
+  ],
+  "finished": "2026-11-28T06:29:00+08:00"
+}

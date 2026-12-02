@@ -1,0 +1,1629 @@
+{
+  "prompt": [
+    5,
+    "69ef1334-5f55-4a8e-8066-0188976e23fe",
+    {
+      "92": {
+        "class_type": "SaveVideo",
+        "inputs": {
+          "filename_prefix": "video/LiYunlong_Guard_20261127_Take_A",
+          "format": "mp4",
+          "format.codec": "h264",
+          "video": [
+            "130",
+            0
+          ]
+        }
+      },
+      "119": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+        }
+      },
+      "120": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+        }
+      },
+      "121": {
+        "class_type": "VAEDecodeAudio",
+        "inputs": {
+          "samples": [
+            "125",
+            0
+          ],
+          "vae": [
+            "120",
+            0
+          ]
+        }
+      },
+      "122": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "125",
+            0
+          ],
+          "vae": [
+            "119",
+            0
+          ]
+        }
+      },
+      "123": {
+        "class_type": "KSamplerSelect",
+        "inputs": {
+          "sampler_name": "res_multistep"
+        }
+      },
+      "124": {
+        "class_type": "BasicScheduler",
+        "inputs": {
+          "scheduler": "simple",
+          "steps": 8,
+          "denoise": 1.0,
+          "model": [
+            "127",
+            0
+          ]
+        }
+      },
+      "125": {
+        "class_type": "SamplerCustomAdvanced",
+        "inputs": {
+          "noise": [
+            "129",
+            0
+          ],
+          "guider": [
+            "126",
+            0
+          ],
+          "sampler": [
+            "123",
+            0
+          ],
+          "sigmas": [
+            "124",
+            0
+          ],
+          "latent_image": [
+            "131",
+            1
+          ]
+        }
+      },
+      "126": {
+        "class_type": "BasicGuider",
+        "inputs": {
+          "model": [
+            "127",
+            0
+          ],
+          "conditioning": [
+            "147",
+            0
+          ]
+        }
+      },
+      "127": {
+        "class_type": "UnetLoaderGGUFAdvanced",
+        "inputs": {
+          "unet_name": "minimax_h3_fl2va_turbo_Q4_K_M.gguf",
+          "dequant_dtype": "default",
+          "patch_dtype": "default",
+          "patch_on_device": false
+        }
+      },
+      "128": {
+        "class_type": "CLIPLoader",
+        "inputs": {
+          "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+          "type": "krea2",
+          "device": "default"
+        }
+      },
+      "129": {
+        "class_type": "RandomNoise",
+        "inputs": {
+          "noise_seed": 11272847
+        }
+      },
+      "130": {
+        "class_type": "CreateVideo",
+        "inputs": {
+          "fps": 24.0,
+          "bit_depth": 8,
+          "images": [
+            "122",
+            0
+          ],
+          "audio": [
+            "121",
+            0
+          ]
+        }
+      },
+      "131": {
+        "class_type": "MiniMaxH3ReferenceToVideo",
+        "inputs": {
+          "clip": [
+            "141",
+            0
+          ],
+          "prompt": "<Picture 1> is the exact opening composition and mountain fortress for Li Yunlong. <Picture 2> is the original face of the SAME mature Chinese warrior. Preserve his swept-back black hair and high topknot with bronze ornament, strong dark eyebrows, original brown eyes, mustache, short pointed beard, charcoal dragon-decorated armor, bronze shoulder clasps, red cords and deep red cape. <Picture 3> shows his existing single straight sword and decorated scabbard at his LEFT hip, seen on the right side of the opening picture. The sword, guard, hilt and scabbard retain this design.\n\nintegrated_multimodal_description: One continuous five-second stylized 3D character-select shot of a courageous fortress defender stepping forward to meet danger. Begin in the exact original pose under grey cloud light, with weathered stone and a torn dark-red banner on the left, and the same distant mountain gate on the right. Wind pulls the banner and cape sideways. His eyes first focus toward the approaching threat in front of him. His LEFT hand remains wrapped around the decorated scabbard just below its mouth, firmly stabilizing it as his RIGHT hand crosses his body to the exposed sword grip at his left waist. His right fingers close firmly around that grip. Both hands have clear, distinct contact with their own parts of the weapon. He advances a deliberate half-step toward the camera, weight moving forward into a planted stance. In the same decisive movement his RIGHT hand pulls the single straight blade cleanly along the scabbard axis until the blade is fully clear, the LEFT hand keeping the empty scabbard attached to his left hip. The emerging metal catches a short reflection of the cloudy sky. His right forearm then settles into a low ready position beside his body, the blade angled outward and downward, always below his face. This is one readable draw and a grounded forward step. His chest and shoulders settle firmly while the heavy cape follows and swings once behind him.\n\nThe camera begins slightly below chest level, follows his short forward movement, then eases closer and sideways into a chest-and-shoulder portrait with him on the RIGHT. As the sword lowers below the bottom of the closer framing, his head turns toward the lens, nose almost straight toward the viewer and both eyes making natural direct eye contact. Finish the movement by about 3.45 seconds. The whole topknot, both eyes, beard, shoulder armor and upper dragon breastplate remain visible in the ending reference composition. His face stays at roughly two-thirds of the frame width, with ample soft scenery to the left. His brows retain their strong original form and a restrained concentrated set, eyelids comfortably open. His mouth is gently closed, jaw composed. Preserve the original adult eye size and warm brown iris color, clear dark pupils and small cool reflected sky highlights. Hold the resolute expression with a level chin and steady head through the last beat. Quiet breathing and the cape's final small movement keep him alive in the frame.\n\nAs the camera closes, the original cloudy sky, stone silhouette, red banner and distant fortress progressively soften in place into gunmetal grey. Keep the sky as a broad cool glow, the left stonework as a dark soft mass, and the red banner as a subdued warm trace. The character's warm skin, bronze armor details and red cape retain their own colors. The ending is a living portrait with soft scene depth and sharply readable eyes. Keep this one warrior and his one existing sword throughout the continuous shot, with the original clothing and a clean picture.\n\noverall_soundscape: Sparse mountain wind with the torn banner and heavy cape moving. One clear, restrained metallic friction sound follows the blade leaving its scabbard, accompanied by a firm stone footstep and a brief soft armor-and-cloth rustle. The draw resolves once and the ending returns to wind with slight cape movement. His lips remain closed throughout.\nnon_diegetic_music: None.",
+          "width": 640,
+          "height": 480,
+          "length": 124,
+          "ref_image_size": "match",
+          "ref_images.ref_image_0": [
+            "142",
+            0
+          ],
+          "ref_images.ref_image_1": [
+            "145",
+            0
+          ],
+          "ref_images.ref_image_2": [
+            "148",
+            0
+          ]
+        }
+      },
+      "141": {
+        "class_type": "ClipProjApply",
+        "inputs": {
+          "projection": "mmh3-4b-ClipProj-v3.1.safetensors",
+          "clip": [
+            "128",
+            0
+          ]
+        }
+      },
+      "142": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "LiYunlong_Guard_20261127_Take_A_opening.png"
+        }
+      },
+      "143": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "filename_prefix": "LiYunlong_Guard_20261127_Take_A/frame",
+          "images": [
+            "122",
+            0
+          ]
+        }
+      },
+      "144": {
+        "class_type": "SaveAudio",
+        "inputs": {
+          "filename_prefix": "audio/LiYunlong_Guard_20261127_Take_A",
+          "audio": [
+            "121",
+            0
+          ]
+        }
+      },
+      "145": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "LiYunlong_Guard_20261127_Take_A_identity.png"
+        }
+      },
+      "146": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "LiYunlong_Guard_20261127_Take_A_closing.png"
+        }
+      },
+      "147": {
+        "class_type": "MiniMaxH3AddGuide",
+        "inputs": {
+          "positive": [
+            "150",
+            0
+          ],
+          "latent": [
+            "131",
+            1
+          ],
+          "vae": [
+            "119",
+            0
+          ],
+          "image": [
+            "146",
+            0
+          ],
+          "frame_idx": 119
+        }
+      },
+      "149": {
+        "class_type": "MiniMaxH3AddGuide",
+        "inputs": {
+          "positive": [
+            "131",
+            0
+          ],
+          "latent": [
+            "131",
+            1
+          ],
+          "vae": [
+            "119",
+            0
+          ],
+          "image": [
+            "142",
+            0
+          ],
+          "frame_idx": 0
+        }
+      },
+      "148": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "LiYunlong_Guard_20261127_Take_A_sword.png"
+        }
+      },
+      "150": {
+        "class_type": "MiniMaxH3AddGuide",
+        "inputs": {
+          "positive": [
+            "149",
+            0
+          ],
+          "latent": [
+            "131",
+            1
+          ],
+          "vae": [
+            "119",
+            0
+          ],
+          "image": [
+            "146",
+            0
+          ],
+          "frame_idx": 83
+        }
+      }
+    },
+    {
+      "create_time": 1795776910482
+    },
+    [
+      "92",
+      "143",
+      "144"
+    ]
+  ],
+  "outputs": {
+    "144": {
+      "audio": [
+        {
+          "filename": "LiYunlong_Guard_20261127_Take_A_00001.flac",
+          "subfolder": "audio",
+          "type": "output"
+        }
+      ]
+    },
+    "143": {
+      "images": [
+        {
+          "filename": "frame_00001_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00002_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00003_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00004_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00005_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00006_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00007_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00008_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00009_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00010_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00011_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00012_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00013_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00014_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00015_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00016_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00017_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00018_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00019_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00020_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00021_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00022_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00023_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00024_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00025_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00026_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00027_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00028_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00029_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00030_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00031_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00032_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00033_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00034_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00035_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00036_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00037_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00038_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00039_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00040_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00041_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00042_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00043_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00044_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00045_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00046_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00047_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00048_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00049_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00050_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00051_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00052_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00053_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00054_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00055_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00056_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00057_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00058_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00059_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00060_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00061_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00062_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00063_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00064_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00065_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00066_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00067_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00068_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00069_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00070_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00071_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00072_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00073_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00074_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00075_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00076_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00077_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00078_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00079_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00080_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00081_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00082_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00083_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00084_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00085_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00086_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00087_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00088_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00089_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00090_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00091_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00092_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00093_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00094_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00095_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00096_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00097_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00098_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00099_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00100_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00101_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00102_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00103_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00104_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00105_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00106_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00107_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00108_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00109_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00110_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00111_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00112_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00113_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00114_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00115_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00116_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00117_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00118_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00119_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00120_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00121_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00122_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00123_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00124_.png",
+          "subfolder": "LiYunlong_Guard_20261127_Take_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        }
+      ]
+    },
+    "92": {
+      "images": [
+        {
+          "filename": "LiYunlong_Guard_20261127_Take_A_00001_.mp4",
+          "subfolder": "video",
+          "type": "output",
+          "metadata": {
+            "kind": "video",
+            "width": 640,
+            "height": 480,
+            "duration": 5.166666666666667,
+            "fps": 24.0,
+            "frame_count": 124
+          }
+        }
+      ],
+      "animated": [
+        true
+      ]
+    }
+  },
+  "status": {
+    "status_str": "success",
+    "completed": true,
+    "messages": [
+      [
+        "execution_start",
+        {
+          "prompt_id": "69ef1334-5f55-4a8e-8066-0188976e23fe",
+          "timestamp": 1795776910489
+        }
+      ],
+      [
+        "execution_cached",
+        {
+          "nodes": [],
+          "prompt_id": "69ef1334-5f55-4a8e-8066-0188976e23fe",
+          "timestamp": 1795776910491
+        }
+      ],
+      [
+        "execution_success",
+        {
+          "prompt_id": "69ef1334-5f55-4a8e-8066-0188976e23fe",
+          "timestamp": 1795779815779
+        }
+      ]
+    ]
+  },
+  "meta": {
+    "144": {
+      "node_id": "144",
+      "display_node": "144",
+      "parent_node": null,
+      "real_node_id": "144"
+    },
+    "143": {
+      "node_id": "143",
+      "display_node": "143",
+      "parent_node": null,
+      "real_node_id": "143"
+    },
+    "92": {
+      "node_id": "92",
+      "display_node": "92",
+      "parent_node": null,
+      "real_node_id": "92"
+    }
+  }
+}

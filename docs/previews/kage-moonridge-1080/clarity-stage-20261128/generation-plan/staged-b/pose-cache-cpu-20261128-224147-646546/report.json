@@ -1,0 +1,762 @@
+{
+  "status": "cpu_regression_passed",
+  "synthetic_only": true,
+  "checks": [
+    {
+      "case": "legacy640_summary_source_consistency",
+      "passed": true,
+      "summary": {
+        "width": 640,
+        "height": 384,
+        "frames": 124,
+        "video_shape": [
+          1,
+          24,
+          37,
+          24,
+          40
+        ],
+        "audio_shape": [
+          1,
+          32,
+          2,
+          207
+        ],
+        "conditioning_entries": 1,
+        "conditioning_shapes": [
+          [
+            1,
+            4,
+            5120
+          ]
+        ],
+        "keyframes": [
+          0,
+          119
+        ]
+      }
+    },
+    {
+      "case": "legacy640_actual_wrapper_roundtrip_cpu_exact",
+      "passed": true
+    },
+    {
+      "case": "legacy640_metadata_and_payload_roundtrip_exact",
+      "passed": true
+    },
+    {
+      "case": "legacy768_summary_source_consistency",
+      "passed": true,
+      "summary": {
+        "width": 768,
+        "height": 448,
+        "frames": 124,
+        "video_shape": [
+          1,
+          24,
+          37,
+          28,
+          48
+        ],
+        "audio_shape": [
+          1,
+          32,
+          2,
+          207
+        ],
+        "conditioning_entries": 1,
+        "conditioning_shapes": [
+          [
+            1,
+            4,
+            5120
+          ]
+        ],
+        "keyframes": [
+          0,
+          119
+        ]
+      }
+    },
+    {
+      "case": "legacy768_actual_wrapper_roundtrip_cpu_exact",
+      "passed": true
+    },
+    {
+      "case": "legacy768_metadata_and_payload_roundtrip_exact",
+      "passed": true
+    },
+    {
+      "case": "pose1280_summary_source_consistency",
+      "passed": true,
+      "summary": {
+        "width": 1280,
+        "height": 736,
+        "frames": 56,
+        "video_shape": [
+          1,
+          24,
+          17,
+          46,
+          80
+        ],
+        "audio_shape": [
+          1,
+          32,
+          2,
+          93
+        ],
+        "conditioning_entries": 1,
+        "conditioning_shapes": [
+          [
+            1,
+            4,
+            5120
+          ]
+        ],
+        "keyframes": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "pose1280_actual_wrapper_roundtrip_cpu_exact",
+      "passed": true
+    },
+    {
+      "case": "pose1280_metadata_and_payload_roundtrip_exact",
+      "passed": true
+    },
+    {
+      "case": "star1280_summary_source_consistency",
+      "passed": true,
+      "summary": {
+        "width": 1280,
+        "height": 736,
+        "frames": 22,
+        "video_shape": [
+          1,
+          24,
+          7,
+          46,
+          80
+        ],
+        "audio_shape": [
+          1,
+          32,
+          2,
+          37
+        ],
+        "conditioning_entries": 1,
+        "conditioning_shapes": [
+          [
+            1,
+            4,
+            5120
+          ]
+        ],
+        "keyframes": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "star1280_actual_wrapper_roundtrip_cpu_exact",
+      "passed": true
+    },
+    {
+      "case": "star1280_metadata_and_payload_roundtrip_exact",
+      "passed": true
+    },
+    {
+      "case": "still1280_summary_source_consistency",
+      "passed": true,
+      "summary": {
+        "width": 1280,
+        "height": 736,
+        "frames": 5,
+        "video_shape": [
+          1,
+          24,
+          2,
+          46,
+          80
+        ],
+        "audio_shape": [
+          1,
+          32,
+          2,
+          8
+        ],
+        "conditioning_entries": 1,
+        "conditioning_shapes": [
+          [
+            1,
+            4,
+            5120
+          ]
+        ],
+        "keyframes": []
+      }
+    },
+    {
+      "case": "still1280_actual_wrapper_roundtrip_cpu_exact",
+      "passed": true
+    },
+    {
+      "case": "still1280_metadata_and_payload_roundtrip_exact",
+      "passed": true
+    },
+    {
+      "case": "main1280_summary_source_consistency",
+      "passed": true,
+      "summary": {
+        "width": 1280,
+        "height": 736,
+        "frames": 124,
+        "video_shape": [
+          1,
+          24,
+          37,
+          46,
+          80
+        ],
+        "audio_shape": [
+          1,
+          32,
+          2,
+          207
+        ],
+        "conditioning_entries": 1,
+        "conditioning_shapes": [
+          [
+            1,
+            4,
+            5120
+          ]
+        ],
+        "keyframes": [
+          0,
+          119
+        ]
+      }
+    },
+    {
+      "case": "main1280_actual_wrapper_roundtrip_cpu_exact",
+      "passed": true
+    },
+    {
+      "case": "main1280_metadata_and_payload_roundtrip_exact",
+      "passed": true
+    },
+    {
+      "case": "source_reject_length_52",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "source_reject_length_55",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "source_reject_length_124",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "source_reject_width_640",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "source_reject_height_768",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "source_reject_wrong_guide_index",
+      "passed": true,
+      "rejected": "Source guide chain disagrees with H3 payload keyframes"
+    },
+    {
+      "case": "source_reject_bypassed_guide",
+      "passed": true,
+      "rejected": "Source guide chain disagrees with H3 payload keyframes"
+    },
+    {
+      "case": "source_reject_guide_cycle",
+      "passed": true,
+      "rejected": "Unexpected or cyclic guide chain"
+    },
+    {
+      "case": "source_reject_wrong_latent_port",
+      "passed": true,
+      "rejected": "Guide latent must come from the same H3 reference node"
+    },
+    {
+      "case": "source_reject_no_saver",
+      "passed": true,
+      "rejected": "Source graph must contain exactly one encoded-cache saver"
+    },
+    {
+      "case": "source_reject_ambiguous_saver",
+      "passed": true,
+      "rejected": "Source graph must contain exactly one encoded-cache saver"
+    },
+    {
+      "case": "source_reject_missing_prompt",
+      "passed": true,
+      "rejected": "Missing source encoding graph"
+    },
+    {
+      "case": "payload_reject_unreviewed_56_spatial_size",
+      "passed": true,
+      "rejected": "Unsupported H3 video profile; expected 124 frames or reviewed 1280x736/56, 22, or 5 pose"
+    },
+    {
+      "case": "payload_reject_mixed_audio_profile",
+      "passed": true,
+      "rejected": "Audio shape disagrees with the approved H3 video profile"
+    },
+    {
+      "case": "payload_reject_unreviewed_temporal_length",
+      "passed": true,
+      "rejected": "Unsupported H3 video profile; expected 124 frames or reviewed 1280x736/56, 22, or 5 pose"
+    },
+    {
+      "case": "payload_reject_pose_closing_guide",
+      "passed": true,
+      "rejected": "Expected reviewed H3 keyframes [0]"
+    },
+    {
+      "case": "payload_reject_non_dict_guide",
+      "passed": true,
+      "rejected": "Expected reviewed H3 keyframes [0]"
+    },
+    {
+      "case": "legacy_reject_missing_closing_guide",
+      "passed": true,
+      "rejected": "Expected reviewed H3 keyframes [0, 119]"
+    },
+    {
+      "case": "legacy_reject_silently_rounded_120",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "load_wrapper_reject_wrong_summary",
+      "passed": true,
+      "rejected": "H3 manifest summary disagrees with tensor payload"
+    },
+    {
+      "case": "load_wrapper_reject_bad_source_sha",
+      "passed": true,
+      "rejected": "Encoded source prompt SHA256 mismatch"
+    },
+    {
+      "case": "load_wrapper_reject_source52_with_recomputed_sha",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "load_wrapper_reject_missing_data_only_marker",
+      "passed": true,
+      "rejected": "Cache must declare data-only serialization"
+    },
+    {
+      "case": "save_wrapper_reject_source52",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "rejected_save_produced_no_bundle",
+      "passed": true
+    },
+    {
+      "case": "serializer_still_rejects_model_objects",
+      "passed": true,
+      "rejected": "Unsupported cache object builtins.object; model/hooks/unknown objects are never serialized"
+    },
+    {
+      "case": "serializer_still_rejects_nan",
+      "passed": true,
+      "rejected": "Tensor contains NaN or Infinity"
+    },
+    {
+      "case": "serializer_still_rejects_path_escape",
+      "passed": true,
+      "rejected": "Unsafe cache path or extension"
+    },
+    {
+      "case": "serializer_still_rejects_manifest_sha",
+      "passed": true,
+      "rejected": "Cache manifest SHA256 mismatch"
+    },
+    {
+      "case": "star_source_reject_length_21",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "star_source_reject_length_5",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "star_source_reject_length_39",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "star_source_reject_length_56",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "star_source_reject_width_640",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "star_source_reject_height_768",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "star_payload_reject_unreviewed_size",
+      "passed": true,
+      "rejected": "Unsupported H3 video profile; expected 124 frames or reviewed 1280x736/56, 22, or 5 pose"
+    },
+    {
+      "case": "star_payload_reject_56_audio",
+      "passed": true,
+      "rejected": "Audio shape disagrees with the approved H3 video profile"
+    },
+    {
+      "case": "star_payload_reject_wrong_guide",
+      "passed": true,
+      "rejected": "Expected reviewed H3 keyframes [0]"
+    },
+    {
+      "case": "star_load_wrapper_reject_source21_with_recomputed_sha",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "star_save_wrapper_reject_source21",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "star_rejected_save_produced_no_bundle",
+      "passed": true
+    },
+    {
+      "case": "still_accept_explicit_empty_guide_list",
+      "passed": true
+    },
+    {
+      "case": "still_reject_explicit_null_guides",
+      "passed": true,
+      "rejected": "Expected reviewed H3 keyframes []"
+    },
+    {
+      "case": "still_reject_first_frame_guide",
+      "passed": true,
+      "rejected": "Expected reviewed H3 keyframes []"
+    },
+    {
+      "case": "old_profile_reject_no_guides_star1280",
+      "passed": true,
+      "rejected": "Expected reviewed H3 keyframes [0]"
+    },
+    {
+      "case": "old_profile_reject_no_guides_pose1280",
+      "passed": true,
+      "rejected": "Expected reviewed H3 keyframes [0]"
+    },
+    {
+      "case": "old_profile_reject_no_guides_legacy640",
+      "passed": true,
+      "rejected": "Expected reviewed H3 keyframes [0, 119]"
+    },
+    {
+      "case": "still_source_reject_length_1",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "still_source_reject_length_4",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "still_source_reject_length_6",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "still_source_reject_length_22",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "still_source_reject_width_640",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "still_source_reject_height_768",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "still_payload_reject_unreviewed_size",
+      "passed": true,
+      "rejected": "Unsupported H3 video profile; expected 124 frames or reviewed 1280x736/56, 22, or 5 pose"
+    },
+    {
+      "case": "still_payload_reject_22_audio",
+      "passed": true,
+      "rejected": "Audio shape disagrees with the approved H3 video profile"
+    },
+    {
+      "case": "still_source_reject_guide_connection",
+      "passed": true,
+      "rejected": "Unexpected or cyclic guide chain"
+    },
+    {
+      "case": "still_load_wrapper_reject_source4_with_recomputed_sha",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "still_save_wrapper_reject_source4",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "still_rejected_save_produced_no_bundle",
+      "passed": true
+    },
+    {
+      "case": "main124_explicit_native720_profile",
+      "passed": true
+    },
+    {
+      "case": "main_source_reject_length_120",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "main_source_reject_length_119",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "main_source_reject_length_125",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "main_source_reject_length_56",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "main_source_reject_width_640",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "main_source_reject_height_720",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "main_payload_reject_short_audio",
+      "passed": true,
+      "rejected": "Audio shape disagrees with the approved H3 video profile"
+    },
+    {
+      "case": "main_payload_reject_cropped720_latent",
+      "passed": true,
+      "rejected": "H3 dimensions must be positive multiples of 32 pixels"
+    },
+    {
+      "case": "main_payload_reject_missing_close",
+      "passed": true,
+      "rejected": "Expected reviewed H3 keyframes [0, 119]"
+    },
+    {
+      "case": "main_payload_reject_missing_open",
+      "passed": true,
+      "rejected": "Expected reviewed H3 keyframes [0, 119]"
+    },
+    {
+      "case": "main_payload_reject_swapped",
+      "passed": true,
+      "rejected": "Expected reviewed H3 keyframes [0, 119]"
+    },
+    {
+      "case": "main_payload_reject_wrong_last",
+      "passed": true,
+      "rejected": "Expected reviewed H3 keyframes [0, 119]"
+    },
+    {
+      "case": "main_payload_reject_old_small_guide",
+      "passed": true,
+      "rejected": "Guide latent shape mismatch"
+    },
+    {
+      "case": "main_source_reject_summary_video_shape",
+      "passed": true,
+      "rejected": "H3 source summary shapes/guides disagree with its declared canvas and frame count"
+    },
+    {
+      "case": "main_source_reject_summary_audio_shape",
+      "passed": true,
+      "rejected": "H3 source summary shapes/guides disagree with its declared canvas and frame count"
+    },
+    {
+      "case": "main_source_reject_summary_keyframes",
+      "passed": true,
+      "rejected": "H3 source summary shapes/guides disagree with its declared canvas and frame count"
+    },
+    {
+      "case": "main_source_reject_matching_wrong_width_but_native_payload_shape",
+      "passed": true,
+      "rejected": "H3 source summary shapes/guides disagree with its declared canvas and frame count"
+    },
+    {
+      "case": "main_source_reject_bypassed_closing_guide",
+      "passed": true,
+      "rejected": "Source guide chain disagrees with H3 payload keyframes"
+    },
+    {
+      "case": "main_load_wrapper_reject_source120_with_recomputed_sha",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "main_save_wrapper_reject_source120",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "main_rejected_save_produced_no_bundle",
+      "passed": true
+    }
+  ],
+  "check_count": 99,
+  "fixtures": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\staged-b\\pose-cache-cpu-20261128-224147-646546\\synthetic-output",
+  "actual_models_loaded": false,
+  "service_started": false,
+  "gpu_calls": false,
+  "job_submitted": false,
+  "profile56": {
+    "width": 1280,
+    "height": 736,
+    "frames": 56,
+    "duration_seconds": 2.3333333333333335,
+    "video": [
+      1,
+      24,
+      17,
+      46,
+      80
+    ],
+    "audio": [
+      1,
+      32,
+      2,
+      93
+    ],
+    "guide_frames": [
+      0
+    ]
+  },
+  "profile22": {
+    "width": 1280,
+    "height": 736,
+    "frames": 22,
+    "duration_seconds": 0.9166666666666666,
+    "video": [
+      1,
+      24,
+      7,
+      46,
+      80
+    ],
+    "audio": [
+      1,
+      32,
+      2,
+      37
+    ],
+    "guide_frames": [
+      0
+    ]
+  },
+  "profile5": {
+    "width": 1280,
+    "height": 736,
+    "frames": 5,
+    "duration_seconds": 0.20833333333333334,
+    "video": [
+      1,
+      24,
+      2,
+      46,
+      80
+    ],
+    "audio": [
+      1,
+      32,
+      2,
+      8
+    ],
+    "guide_frames": []
+  },
+  "profile_main124": {
+    "width": 1280,
+    "height": 736,
+    "frames": 124,
+    "duration_seconds": 5.166666666666667,
+    "video": [
+      1,
+      24,
+      37,
+      46,
+      80
+    ],
+    "audio": [
+      1,
+      32,
+      2,
+      207
+    ],
+    "guide_frames": [
+      0,
+      119
+    ]
+  },
+  "legacy124": "Prior positive 32-multiple spatial contract and [0,119] guides retained",
+  "real_pose_graph_checked": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-pose-c\\encode.api.json",
+  "pose22_graph_mode": "real_source_graph",
+  "real_pose22_graph_checked": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-shuriken-d\\encode.api.json",
+  "pose5_graph_mode": "real_source_graph",
+  "real_pose5_graph_checked": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-shuriken-e\\encode.api.json",
+  "main124_graph_mode": "real_source_graph",
+  "real_main124_graph_checked": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\encode.api.json",
+  "source_files": {
+    "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\custom_nodes\\clarity_h3_cache\\cache_format.py": "9a303efa22c5f0ccb31570b177f54d065f14a0609106262422d8079a939b4b70",
+    "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\custom_nodes\\clarity_h3_cache\\__init__.py": "f3e7f34a19a3c471cb5ff527c668cb6c8f150f7f4c3e17c3e82bf713a6ddb48f",
+    "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\staged-b\\audit_pose_cache_cpu.py": "f4732fb72544789db3f229fcd425bf9ded448bf2363221fe02f2c69d08bb0085",
+    "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-pose-c\\encode.api.json": "f79ea7708cf990c8ae2ea781053cad2a0cc54bdd3609a7a8feed44346c25dbb8",
+    "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-shuriken-d\\encode.api.json": "4cb725804b515e174b485eff1871a989bb3b690bc8399d6f4365c02e086ff7d3",
+    "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-shuriken-e\\encode.api.json": "dd4daa898c87e57a4c6ef50a6d54393f02feaf421a17dd67406e53871dca6c6e",
+    "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\encode.api.json": "c57e53a8f4f393881a3693d577696595de89aab3e7024948d6ec6f7e03984603"
+  }
+}

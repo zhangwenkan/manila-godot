@@ -1,0 +1,15 @@
+DRAFT ONLY. New complete opening image; not generated and not yet approved as a video guide.
+
+Use the clean Kage character reference for identity and the established original costume. Preserve his stylized 3D proportions, brown eyes, dark hood and mask, straps and sheathed back sword. Do not use the rejected local C24 motion frame as a pose, hand or scene-layout template.
+
+A coherent moonlit Japanese rooftop scene with pink cherry blossoms, one distant tower, one moon and restrained warm lantern light. Build a real action path: roof A in the left foreground with room for two short running steps, a readable open-air gap, and a distinct roof B on the right. The two roofs share an architectural style but have different ridge outlines and lantern placement. Keep the movement path open. All architecture must occupy one consistent perspective.
+
+Kage is preparing to move toward screen right in a three-quarter side view, half-standing in a loaded athletic stance rather than the deep low landing pose reserved for the ending. Both boots bear weight on the tiles, feet staggered, knees bent and torso leaning forward slightly. Avoid a rigid upright stance. Keep the full hood, sheathed hilt and boots within the delivery safe area.
+
+The near hand is slightly separated from the belt and torso and visibly holds one palm-sized flat steel throwing star. Show a clean hand silhouette and a credible finger-to-object contact. Angle the star enough to read its radial silhouette. It has no handle or long blade. The far hand balances the body. Clear hands, grounded feet and credible posture matter more than a dramatic pose. No motion blur in this opening still.
+
+Retain the existing character's material and lighting style. No duplicate ninja, mirrored roof copies, extra moons, ambiguous fused fingers, giant weapon or text. This is a complete newly generated frame, not a local retouch of the rejected hand.
+
+Target delivery framing: 16:9. Native H3 video path currently 1280x736 with an eventual central 1280x720 crop. Do not claim the new reference image exists until generated and visually inspected.
+
+Scene continuity rule for the subsequent film: environmental motion supports the character. Select only restrained wind/petal responses and natural camera parallax needed for the shot. Do not require every cloud, light and tree to move. Buildings remain solid and spatially coherent; one moon and one distant tower persist with continuous occlusion. No ghost architecture, mirrored duplicates or disappearing/reappearing scenery.

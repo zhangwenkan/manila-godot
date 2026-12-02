@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://8x6r3y24v27c"
 path.s3tc="res://.godot/imported/coast_Ref_D19_WovenWall_Normal.png-c7119bcbdc178a7b3f0f7078f35cf21c.s3tc.ctex"
+path.etc2="res://.godot/imported/coast_Ref_D19_WovenWall_Normal.png-c7119bcbdc178a7b3f0f7078f35cf21c.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/coast_Ref_D19_WovenWall_Normal.png"
-dest_files=["res://.godot/imported/coast_Ref_D19_WovenWall_Normal.png-c7119bcbdc178a7b3f0f7078f35cf21c.s3tc.ctex"]
+dest_files=["res://.godot/imported/coast_Ref_D19_WovenWall_Normal.png-c7119bcbdc178a7b3f0f7078f35cf21c.s3tc.ctex", "res://.godot/imported/coast_Ref_D19_WovenWall_Normal.png-c7119bcbdc178a7b3f0f7078f35cf21c.etc2.ctex"]
 
 [params]
 

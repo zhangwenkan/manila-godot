@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://wax1f65jyrqs"
 path.s3tc="res://.godot/imported/cargo_nutmeg_Ref_Deck_Color.png-c5c646c80b2d956ca7e1f3d1df2d036c.s3tc.ctex"
+path.etc2="res://.godot/imported/cargo_nutmeg_Ref_Deck_Color.png-c5c646c80b2d956ca7e1f3d1df2d036c.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/cargo_nutmeg_Ref_Deck_Color.png"
-dest_files=["res://.godot/imported/cargo_nutmeg_Ref_Deck_Color.png-c5c646c80b2d956ca7e1f3d1df2d036c.s3tc.ctex"]
+dest_files=["res://.godot/imported/cargo_nutmeg_Ref_Deck_Color.png-c5c646c80b2d956ca7e1f3d1df2d036c.s3tc.ctex", "res://.godot/imported/cargo_nutmeg_Ref_Deck_Color.png-c5c646c80b2d956ca7e1f3d1df2d036c.etc2.ctex"]
 
 [params]
 

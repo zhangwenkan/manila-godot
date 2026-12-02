@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://c2515blp5enwp"
 path.s3tc="res://.godot/imported/shipyard_combined_W15_DarkBearingTimber_albedo.png-cb6bff0f23e0418a930a0cb58b67c12c.s3tc.ctex"
+path.etc2="res://.godot/imported/shipyard_combined_W15_DarkBearingTimber_albedo.png-cb6bff0f23e0418a930a0cb58b67c12c.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/coast/shipyard_combined_W15_DarkBearingTimber_albedo.png"
-dest_files=["res://.godot/imported/shipyard_combined_W15_DarkBearingTimber_albedo.png-cb6bff0f23e0418a930a0cb58b67c12c.s3tc.ctex"]
+dest_files=["res://.godot/imported/shipyard_combined_W15_DarkBearingTimber_albedo.png-cb6bff0f23e0418a930a0cb58b67c12c.s3tc.ctex", "res://.godot/imported/shipyard_combined_W15_DarkBearingTimber_albedo.png-cb6bff0f23e0418a930a0cb58b67c12c.etc2.ctex"]
 
 [params]
 

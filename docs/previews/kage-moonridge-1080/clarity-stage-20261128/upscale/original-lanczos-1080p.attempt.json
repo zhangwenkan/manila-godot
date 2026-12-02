@@ -1,0 +1,1539 @@
+{
+  "state": "success",
+  "source": "original",
+  "route": "lanczos",
+  "model": null,
+  "source_path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge\\Kage-月下越脊.mp4",
+  "input_frames": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\input\\original",
+  "input_dimensions": [
+    640,
+    480
+  ],
+  "content_dimensions": [
+    1440,
+    1080
+  ],
+  "canvas_dimensions": [
+    1920,
+    1080
+  ],
+  "black_sidebars_each_pixels": 240,
+  "source_sha256_before": {
+    "original": "b39db75fa9660bdd4bbfbfba62866853361c49db632cfa9b9a8c2379eea9d2e9",
+    "pi": "015fb73c51249da234f2ed72f9fb27faf9ced9020f0200b6c37e68bd0cc7c898"
+  },
+  "command": [
+    "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\python_embeded\\Lib\\site-packages\\imageio_ffmpeg\\binaries\\ffmpeg-win-x86_64-v9.0.2.exe",
+    "-hide_banner",
+    "-nostdin",
+    "-n",
+    "-loglevel",
+    "warning",
+    "-xerror",
+    "-framerate",
+    "24",
+    "-start_number",
+    "0",
+    "-i",
+    "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\input\\original\\%04d.png",
+    "-i",
+    "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge\\Kage-月下越脊.mp4",
+    "-map",
+    "0:v:0",
+    "-map",
+    "1:a:0",
+    "-vf",
+    "scale=1440:1080:flags=lanczos,pad=1920:1080:240:0:color=black,setsar=1",
+    "-c:v",
+    "libx264",
+    "-preset",
+    "slow",
+    "-crf",
+    "16",
+    "-pix_fmt",
+    "yuv420p",
+    "-threads",
+    "2",
+    "-c:a",
+    "copy",
+    "-map_metadata",
+    "-1",
+    "-movflags",
+    "+faststart",
+    "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\upscale\\original-lanczos-1080p.partial.mp4"
+  ],
+  "software_encoder": "libx264",
+  "crf": 16,
+  "preset": "slow",
+  "audio_mode": "stream copy",
+  "limitations": [
+    "1080p is the export canvas, not proof of newly recovered real detail.",
+    "There is no high-resolution ground truth: no score is used as a quality verdict.",
+    "Technical validation does not establish freedom from flicker or visual artifacts.",
+    "The original 4:3 image occupies 1440x1080 with 240px black bars on each side.",
+    "Audio is stream-copied in full; container duration can include source audio padding."
+  ],
+  "output": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\upscale\\original-lanczos-1080p.mp4",
+  "output_sha256": "95f46b9a109ff4c752fbfaaeab375b15c1761bddbdb783cf4b6b6bd816a7c99a",
+  "output_bytes": 5668846,
+  "video": {
+    "full_video_decode_passed": true,
+    "frames": 120,
+    "fps": "24",
+    "size": [
+      1920,
+      1080
+    ],
+    "stream_duration_seconds": 5.0,
+    "container_duration_seconds": 5.0,
+    "pts_first_seconds": "0",
+    "pts_last_seconds": "119/24",
+    "pts_step_seconds": "1/24",
+    "pts_uniform_and_monotonic": true
+  },
+  "audio": {
+    "signature": {
+      "codec": "aac",
+      "sample_rate": 48000,
+      "channels": 2,
+      "layout": "stereo",
+      "extradata_sha256": "b3108813350006ef07740046fab14af9c374938867d16db02fe1a8baa5e72f10"
+    },
+    "packet_count": 236,
+    "packet_payload_sha256": "d9b2b6ee35e8aa1449e6471983b353a7b8efd6a2fc52a3d98080e65053447b2d",
+    "packets": [
+      {
+        "pts": "-8/375",
+        "dts": "-8/375",
+        "duration": "8/375",
+        "bytes": 400
+      },
+      {
+        "pts": "0",
+        "dts": "0",
+        "duration": "8/375",
+        "bytes": 497
+      },
+      {
+        "pts": "8/375",
+        "dts": "8/375",
+        "duration": "8/375",
+        "bytes": 457
+      },
+      {
+        "pts": "16/375",
+        "dts": "16/375",
+        "duration": "8/375",
+        "bytes": 508
+      },
+      {
+        "pts": "8/125",
+        "dts": "8/125",
+        "duration": "8/375",
+        "bytes": 510
+      },
+      {
+        "pts": "32/375",
+        "dts": "32/375",
+        "duration": "8/375",
+        "bytes": 503
+      },
+      {
+        "pts": "8/75",
+        "dts": "8/75",
+        "duration": "8/375",
+        "bytes": 686
+      },
+      {
+        "pts": "16/125",
+        "dts": "16/125",
+        "duration": "8/375",
+        "bytes": 435
+      },
+      {
+        "pts": "56/375",
+        "dts": "56/375",
+        "duration": "8/375",
+        "bytes": 632
+      },
+      {
+        "pts": "64/375",
+        "dts": "64/375",
+        "duration": "8/375",
+        "bytes": 367
+      },
+      {
+        "pts": "24/125",
+        "dts": "24/125",
+        "duration": "8/375",
+        "bytes": 463
+      },
+      {
+        "pts": "16/75",
+        "dts": "16/75",
+        "duration": "8/375",
+        "bytes": 532
+      },
+      {
+        "pts": "88/375",
+        "dts": "88/375",
+        "duration": "8/375",
+        "bytes": 468
+      },
+      {
+        "pts": "32/125",
+        "dts": "32/125",
+        "duration": "8/375",
+        "bytes": 560
+      },
+      {
+        "pts": "104/375",
+        "dts": "104/375",
+        "duration": "8/375",
+        "bytes": 488
+      },
+      {
+        "pts": "112/375",
+        "dts": "112/375",
+        "duration": "8/375",
+        "bytes": 515
+      },
+      {
+        "pts": "8/25",
+        "dts": "8/25",
+        "duration": "8/375",
+        "bytes": 508
+      },
+      {
+        "pts": "128/375",
+        "dts": "128/375",
+        "duration": "8/375",
+        "bytes": 520
+      },
+      {
+        "pts": "136/375",
+        "dts": "136/375",
+        "duration": "8/375",
+        "bytes": 442
+      },
+      {
+        "pts": "48/125",
+        "dts": "48/125",
+        "duration": "8/375",
+        "bytes": 556
+      },
+      {
+        "pts": "152/375",
+        "dts": "152/375",
+        "duration": "8/375",
+        "bytes": 493
+      },
+      {
+        "pts": "32/75",
+        "dts": "32/75",
+        "duration": "8/375",
+        "bytes": 569
+      },
+      {
+        "pts": "56/125",
+        "dts": "56/125",
+        "duration": "8/375",
+        "bytes": 547
+      },
+      {
+        "pts": "176/375",
+        "dts": "176/375",
+        "duration": "8/375",
+        "bytes": 480
+      },
+      {
+        "pts": "184/375",
+        "dts": "184/375",
+        "duration": "8/375",
+        "bytes": 513
+      },
+      {
+        "pts": "64/125",
+        "dts": "64/125",
+        "duration": "8/375",
+        "bytes": 501
+      },
+      {
+        "pts": "8/15",
+        "dts": "8/15",
+        "duration": "8/375",
+        "bytes": 573
+      },
+      {
+        "pts": "208/375",
+        "dts": "208/375",
+        "duration": "8/375",
+        "bytes": 425
+      },
+      {
+        "pts": "72/125",
+        "dts": "72/125",
+        "duration": "8/375",
+        "bytes": 601
+      },
+      {
+        "pts": "224/375",
+        "dts": "224/375",
+        "duration": "8/375",
+        "bytes": 331
+      },
+      {
+        "pts": "232/375",
+        "dts": "232/375",
+        "duration": "8/375",
+        "bytes": 670
+      },
+      {
+        "pts": "16/25",
+        "dts": "16/25",
+        "duration": "8/375",
+        "bytes": 458
+      },
+      {
+        "pts": "248/375",
+        "dts": "248/375",
+        "duration": "8/375",
+        "bytes": 601
+      },
+      {
+        "pts": "256/375",
+        "dts": "256/375",
+        "duration": "8/375",
+        "bytes": 439
+      },
+      {
+        "pts": "88/125",
+        "dts": "88/125",
+        "duration": "8/375",
+        "bytes": 550
+      },
+      {
+        "pts": "272/375",
+        "dts": "272/375",
+        "duration": "8/375",
+        "bytes": 459
+      },
+      {
+        "pts": "56/75",
+        "dts": "56/75",
+        "duration": "8/375",
+        "bytes": 586
+      },
+      {
+        "pts": "96/125",
+        "dts": "96/125",
+        "duration": "8/375",
+        "bytes": 318
+      },
+      {
+        "pts": "296/375",
+        "dts": "296/375",
+        "duration": "8/375",
+        "bytes": 655
+      },
+      {
+        "pts": "304/375",
+        "dts": "304/375",
+        "duration": "8/375",
+        "bytes": 511
+      },
+      {
+        "pts": "104/125",
+        "dts": "104/125",
+        "duration": "8/375",
+        "bytes": 447
+      },
+      {
+        "pts": "64/75",
+        "dts": "64/75",
+        "duration": "8/375",
+        "bytes": 591
+      },
+      {
+        "pts": "328/375",
+        "dts": "328/375",
+        "duration": "8/375",
+        "bytes": 560
+      },
+      {
+        "pts": "112/125",
+        "dts": "112/125",
+        "duration": "8/375",
+        "bytes": 505
+      },
+      {
+        "pts": "344/375",
+        "dts": "344/375",
+        "duration": "8/375",
+        "bytes": 500
+      },
+      {
+        "pts": "352/375",
+        "dts": "352/375",
+        "duration": "8/375",
+        "bytes": 443
+      },
+      {
+        "pts": "24/25",
+        "dts": "24/25",
+        "duration": "8/375",
+        "bytes": 614
+      },
+      {
+        "pts": "368/375",
+        "dts": "368/375",
+        "duration": "8/375",
+        "bytes": 489
+      },
+      {
+        "pts": "376/375",
+        "dts": "376/375",
+        "duration": "8/375",
+        "bytes": 506
+      },
+      {
+        "pts": "128/125",
+        "dts": "128/125",
+        "duration": "8/375",
+        "bytes": 443
+      },
+      {
+        "pts": "392/375",
+        "dts": "392/375",
+        "duration": "8/375",
+        "bytes": 568
+      },
+      {
+        "pts": "16/15",
+        "dts": "16/15",
+        "duration": "8/375",
+        "bytes": 541
+      },
+      {
+        "pts": "136/125",
+        "dts": "136/125",
+        "duration": "8/375",
+        "bytes": 506
+      },
+      {
+        "pts": "416/375",
+        "dts": "416/375",
+        "duration": "8/375",
+        "bytes": 462
+      },
+      {
+        "pts": "424/375",
+        "dts": "424/375",
+        "duration": "8/375",
+        "bytes": 523
+      },
+      {
+        "pts": "144/125",
+        "dts": "144/125",
+        "duration": "8/375",
+        "bytes": 504
+      },
+      {
+        "pts": "88/75",
+        "dts": "88/75",
+        "duration": "8/375",
+        "bytes": 520
+      },
+      {
+        "pts": "448/375",
+        "dts": "448/375",
+        "duration": "8/375",
+        "bytes": 487
+      },
+      {
+        "pts": "152/125",
+        "dts": "152/125",
+        "duration": "8/375",
+        "bytes": 564
+      },
+      {
+        "pts": "464/375",
+        "dts": "464/375",
+        "duration": "8/375",
+        "bytes": 500
+      },
+      {
+        "pts": "472/375",
+        "dts": "472/375",
+        "duration": "8/375",
+        "bytes": 467
+      },
+      {
+        "pts": "32/25",
+        "dts": "32/25",
+        "duration": "8/375",
+        "bytes": 486
+      },
+      {
+        "pts": "488/375",
+        "dts": "488/375",
+        "duration": "8/375",
+        "bytes": 534
+      },
+      {
+        "pts": "496/375",
+        "dts": "496/375",
+        "duration": "8/375",
+        "bytes": 499
+      },
+      {
+        "pts": "168/125",
+        "dts": "168/125",
+        "duration": "8/375",
+        "bytes": 502
+      },
+      {
+        "pts": "512/375",
+        "dts": "512/375",
+        "duration": "8/375",
+        "bytes": 543
+      },
+      {
+        "pts": "104/75",
+        "dts": "104/75",
+        "duration": "8/375",
+        "bytes": 524
+      },
+      {
+        "pts": "176/125",
+        "dts": "176/125",
+        "duration": "8/375",
+        "bytes": 512
+      },
+      {
+        "pts": "536/375",
+        "dts": "536/375",
+        "duration": "8/375",
+        "bytes": 489
+      },
+      {
+        "pts": "544/375",
+        "dts": "544/375",
+        "duration": "8/375",
+        "bytes": 503
+      },
+      {
+        "pts": "184/125",
+        "dts": "184/125",
+        "duration": "8/375",
+        "bytes": 493
+      },
+      {
+        "pts": "112/75",
+        "dts": "112/75",
+        "duration": "8/375",
+        "bytes": 516
+      },
+      {
+        "pts": "568/375",
+        "dts": "568/375",
+        "duration": "8/375",
+        "bytes": 566
+      },
+      {
+        "pts": "192/125",
+        "dts": "192/125",
+        "duration": "8/375",
+        "bytes": 485
+      },
+      {
+        "pts": "584/375",
+        "dts": "584/375",
+        "duration": "8/375",
+        "bytes": 495
+      },
+      {
+        "pts": "592/375",
+        "dts": "592/375",
+        "duration": "8/375",
+        "bytes": 499
+      },
+      {
+        "pts": "8/5",
+        "dts": "8/5",
+        "duration": "8/375",
+        "bytes": 488
+      },
+      {
+        "pts": "608/375",
+        "dts": "608/375",
+        "duration": "8/375",
+        "bytes": 526
+      },
+      {
+        "pts": "616/375",
+        "dts": "616/375",
+        "duration": "8/375",
+        "bytes": 538
+      },
+      {
+        "pts": "208/125",
+        "dts": "208/125",
+        "duration": "8/375",
+        "bytes": 517
+      },
+      {
+        "pts": "632/375",
+        "dts": "632/375",
+        "duration": "8/375",
+        "bytes": 479
+      },
+      {
+        "pts": "128/75",
+        "dts": "128/75",
+        "duration": "8/375",
+        "bytes": 504
+      },
+      {
+        "pts": "216/125",
+        "dts": "216/125",
+        "duration": "8/375",
+        "bytes": 493
+      },
+      {
+        "pts": "656/375",
+        "dts": "656/375",
+        "duration": "8/375",
+        "bytes": 497
+      },
+      {
+        "pts": "664/375",
+        "dts": "664/375",
+        "duration": "8/375",
+        "bytes": 484
+      },
+      {
+        "pts": "224/125",
+        "dts": "224/125",
+        "duration": "8/375",
+        "bytes": 490
+      },
+      {
+        "pts": "136/75",
+        "dts": "136/75",
+        "duration": "8/375",
+        "bytes": 502
+      },
+      {
+        "pts": "688/375",
+        "dts": "688/375",
+        "duration": "8/375",
+        "bytes": 502
+      },
+      {
+        "pts": "232/125",
+        "dts": "232/125",
+        "duration": "8/375",
+        "bytes": 573
+      },
+      {
+        "pts": "704/375",
+        "dts": "704/375",
+        "duration": "8/375",
+        "bytes": 483
+      },
+      {
+        "pts": "712/375",
+        "dts": "712/375",
+        "duration": "8/375",
+        "bytes": 491
+      },
+      {
+        "pts": "48/25",
+        "dts": "48/25",
+        "duration": "8/375",
+        "bytes": 534
+      },
+      {
+        "pts": "728/375",
+        "dts": "728/375",
+        "duration": "8/375",
+        "bytes": 474
+      },
+      {
+        "pts": "736/375",
+        "dts": "736/375",
+        "duration": "8/375",
+        "bytes": 571
+      },
+      {
+        "pts": "248/125",
+        "dts": "248/125",
+        "duration": "8/375",
+        "bytes": 476
+      },
+      {
+        "pts": "752/375",
+        "dts": "752/375",
+        "duration": "8/375",
+        "bytes": 536
+      },
+      {
+        "pts": "152/75",
+        "dts": "152/75",
+        "duration": "8/375",
+        "bytes": 479
+      },
+      {
+        "pts": "256/125",
+        "dts": "256/125",
+        "duration": "8/375",
+        "bytes": 544
+      },
+      {
+        "pts": "776/375",
+        "dts": "776/375",
+        "duration": "8/375",
+        "bytes": 489
+      },
+      {
+        "pts": "784/375",
+        "dts": "784/375",
+        "duration": "8/375",
+        "bytes": 560
+      },
+      {
+        "pts": "264/125",
+        "dts": "264/125",
+        "duration": "8/375",
+        "bytes": 456
+      },
+      {
+        "pts": "32/15",
+        "dts": "32/15",
+        "duration": "8/375",
+        "bytes": 594
+      },
+      {
+        "pts": "808/375",
+        "dts": "808/375",
+        "duration": "8/375",
+        "bytes": 488
+      },
+      {
+        "pts": "272/125",
+        "dts": "272/125",
+        "duration": "8/375",
+        "bytes": 544
+      },
+      {
+        "pts": "824/375",
+        "dts": "824/375",
+        "duration": "8/375",
+        "bytes": 469
+      },
+      {
+        "pts": "832/375",
+        "dts": "832/375",
+        "duration": "8/375",
+        "bytes": 489
+      },
+      {
+        "pts": "56/25",
+        "dts": "56/25",
+        "duration": "8/375",
+        "bytes": 573
+      },
+      {
+        "pts": "848/375",
+        "dts": "848/375",
+        "duration": "8/375",
+        "bytes": 443
+      },
+      {
+        "pts": "856/375",
+        "dts": "856/375",
+        "duration": "8/375",
+        "bytes": 550
+      },
+      {
+        "pts": "288/125",
+        "dts": "288/125",
+        "duration": "8/375",
+        "bytes": 468
+      },
+      {
+        "pts": "872/375",
+        "dts": "872/375",
+        "duration": "8/375",
+        "bytes": 600
+      },
+      {
+        "pts": "176/75",
+        "dts": "176/75",
+        "duration": "8/375",
+        "bytes": 460
+      },
+      {
+        "pts": "296/125",
+        "dts": "296/125",
+        "duration": "8/375",
+        "bytes": 509
+      },
+      {
+        "pts": "896/375",
+        "dts": "896/375",
+        "duration": "8/375",
+        "bytes": 526
+      },
+      {
+        "pts": "904/375",
+        "dts": "904/375",
+        "duration": "8/375",
+        "bytes": 560
+      },
+      {
+        "pts": "304/125",
+        "dts": "304/125",
+        "duration": "8/375",
+        "bytes": 721
+      },
+      {
+        "pts": "184/75",
+        "dts": "184/75",
+        "duration": "8/375",
+        "bytes": 448
+      },
+      {
+        "pts": "928/375",
+        "dts": "928/375",
+        "duration": "8/375",
+        "bytes": 397
+      },
+      {
+        "pts": "312/125",
+        "dts": "312/125",
+        "duration": "8/375",
+        "bytes": 479
+      },
+      {
+        "pts": "944/375",
+        "dts": "944/375",
+        "duration": "8/375",
+        "bytes": 523
+      },
+      {
+        "pts": "952/375",
+        "dts": "952/375",
+        "duration": "8/375",
+        "bytes": 546
+      },
+      {
+        "pts": "64/25",
+        "dts": "64/25",
+        "duration": "8/375",
+        "bytes": 520
+      },
+      {
+        "pts": "968/375",
+        "dts": "968/375",
+        "duration": "8/375",
+        "bytes": 588
+      },
+      {
+        "pts": "976/375",
+        "dts": "976/375",
+        "duration": "8/375",
+        "bytes": 562
+      },
+      {
+        "pts": "328/125",
+        "dts": "328/125",
+        "duration": "8/375",
+        "bytes": 451
+      },
+      {
+        "pts": "992/375",
+        "dts": "992/375",
+        "duration": "8/375",
+        "bytes": 529
+      },
+      {
+        "pts": "8/3",
+        "dts": "8/3",
+        "duration": "8/375",
+        "bytes": 442
+      },
+      {
+        "pts": "336/125",
+        "dts": "336/125",
+        "duration": "8/375",
+        "bytes": 556
+      },
+      {
+        "pts": "1016/375",
+        "dts": "1016/375",
+        "duration": "8/375",
+        "bytes": 544
+      },
+      {
+        "pts": "1024/375",
+        "dts": "1024/375",
+        "duration": "8/375",
+        "bytes": 494
+      },
+      {
+        "pts": "344/125",
+        "dts": "344/125",
+        "duration": "8/375",
+        "bytes": 547
+      },
+      {
+        "pts": "208/75",
+        "dts": "208/75",
+        "duration": "8/375",
+        "bytes": 416
+      },
+      {
+        "pts": "1048/375",
+        "dts": "1048/375",
+        "duration": "8/375",
+        "bytes": 548
+      },
+      {
+        "pts": "352/125",
+        "dts": "352/125",
+        "duration": "8/375",
+        "bytes": 472
+      },
+      {
+        "pts": "1064/375",
+        "dts": "1064/375",
+        "duration": "8/375",
+        "bytes": 557
+      },
+      {
+        "pts": "1072/375",
+        "dts": "1072/375",
+        "duration": "8/375",
+        "bytes": 444
+      },
+      {
+        "pts": "72/25",
+        "dts": "72/25",
+        "duration": "8/375",
+        "bytes": 543
+      },
+      {
+        "pts": "1088/375",
+        "dts": "1088/375",
+        "duration": "8/375",
+        "bytes": 550
+      },
+      {
+        "pts": "1096/375",
+        "dts": "1096/375",
+        "duration": "8/375",
+        "bytes": 499
+      },
+      {
+        "pts": "368/125",
+        "dts": "368/125",
+        "duration": "8/375",
+        "bytes": 438
+      },
+      {
+        "pts": "1112/375",
+        "dts": "1112/375",
+        "duration": "8/375",
+        "bytes": 607
+      },
+      {
+        "pts": "224/75",
+        "dts": "224/75",
+        "duration": "8/375",
+        "bytes": 477
+      },
+      {
+        "pts": "376/125",
+        "dts": "376/125",
+        "duration": "8/375",
+        "bytes": 444
+      },
+      {
+        "pts": "1136/375",
+        "dts": "1136/375",
+        "duration": "8/375",
+        "bytes": 603
+      },
+      {
+        "pts": "1144/375",
+        "dts": "1144/375",
+        "duration": "8/375",
+        "bytes": 569
+      },
+      {
+        "pts": "384/125",
+        "dts": "384/125",
+        "duration": "8/375",
+        "bytes": 533
+      },
+      {
+        "pts": "232/75",
+        "dts": "232/75",
+        "duration": "8/375",
+        "bytes": 438
+      },
+      {
+        "pts": "1168/375",
+        "dts": "1168/375",
+        "duration": "8/375",
+        "bytes": 569
+      },
+      {
+        "pts": "392/125",
+        "dts": "392/125",
+        "duration": "8/375",
+        "bytes": 594
+      },
+      {
+        "pts": "1184/375",
+        "dts": "1184/375",
+        "duration": "8/375",
+        "bytes": 430
+      },
+      {
+        "pts": "1192/375",
+        "dts": "1192/375",
+        "duration": "8/375",
+        "bytes": 445
+      },
+      {
+        "pts": "16/5",
+        "dts": "16/5",
+        "duration": "8/375",
+        "bytes": 459
+      },
+      {
+        "pts": "1208/375",
+        "dts": "1208/375",
+        "duration": "8/375",
+        "bytes": 474
+      },
+      {
+        "pts": "1216/375",
+        "dts": "1216/375",
+        "duration": "8/375",
+        "bytes": 596
+      },
+      {
+        "pts": "408/125",
+        "dts": "408/125",
+        "duration": "8/375",
+        "bytes": 636
+      },
+      {
+        "pts": "1232/375",
+        "dts": "1232/375",
+        "duration": "8/375",
+        "bytes": 355
+      },
+      {
+        "pts": "248/75",
+        "dts": "248/75",
+        "duration": "8/375",
+        "bytes": 449
+      },
+      {
+        "pts": "416/125",
+        "dts": "416/125",
+        "duration": "8/375",
+        "bytes": 529
+      },
+      {
+        "pts": "1256/375",
+        "dts": "1256/375",
+        "duration": "8/375",
+        "bytes": 514
+      },
+      {
+        "pts": "1264/375",
+        "dts": "1264/375",
+        "duration": "8/375",
+        "bytes": 437
+      },
+      {
+        "pts": "424/125",
+        "dts": "424/125",
+        "duration": "8/375",
+        "bytes": 606
+      },
+      {
+        "pts": "256/75",
+        "dts": "256/75",
+        "duration": "8/375",
+        "bytes": 431
+      },
+      {
+        "pts": "1288/375",
+        "dts": "1288/375",
+        "duration": "8/375",
+        "bytes": 595
+      },
+      {
+        "pts": "432/125",
+        "dts": "432/125",
+        "duration": "8/375",
+        "bytes": 478
+      },
+      {
+        "pts": "1304/375",
+        "dts": "1304/375",
+        "duration": "8/375",
+        "bytes": 513
+      },
+      {
+        "pts": "1312/375",
+        "dts": "1312/375",
+        "duration": "8/375",
+        "bytes": 523
+      },
+      {
+        "pts": "88/25",
+        "dts": "88/25",
+        "duration": "8/375",
+        "bytes": 504
+      },
+      {
+        "pts": "1328/375",
+        "dts": "1328/375",
+        "duration": "8/375",
+        "bytes": 425
+      },
+      {
+        "pts": "1336/375",
+        "dts": "1336/375",
+        "duration": "8/375",
+        "bytes": 601
+      },
+      {
+        "pts": "448/125",
+        "dts": "448/125",
+        "duration": "8/375",
+        "bytes": 508
+      },
+      {
+        "pts": "1352/375",
+        "dts": "1352/375",
+        "duration": "8/375",
+        "bytes": 555
+      },
+      {
+        "pts": "272/75",
+        "dts": "272/75",
+        "duration": "8/375",
+        "bytes": 480
+      },
+      {
+        "pts": "456/125",
+        "dts": "456/125",
+        "duration": "8/375",
+        "bytes": 634
+      },
+      {
+        "pts": "1376/375",
+        "dts": "1376/375",
+        "duration": "8/375",
+        "bytes": 460
+      },
+      {
+        "pts": "1384/375",
+        "dts": "1384/375",
+        "duration": "8/375",
+        "bytes": 485
+      },
+      {
+        "pts": "464/125",
+        "dts": "464/125",
+        "duration": "8/375",
+        "bytes": 475
+      },
+      {
+        "pts": "56/15",
+        "dts": "56/15",
+        "duration": "8/375",
+        "bytes": 462
+      },
+      {
+        "pts": "1408/375",
+        "dts": "1408/375",
+        "duration": "8/375",
+        "bytes": 545
+      },
+      {
+        "pts": "472/125",
+        "dts": "472/125",
+        "duration": "8/375",
+        "bytes": 513
+      },
+      {
+        "pts": "1424/375",
+        "dts": "1424/375",
+        "duration": "8/375",
+        "bytes": 510
+      },
+      {
+        "pts": "1432/375",
+        "dts": "1432/375",
+        "duration": "8/375",
+        "bytes": 473
+      },
+      {
+        "pts": "96/25",
+        "dts": "96/25",
+        "duration": "8/375",
+        "bytes": 488
+      },
+      {
+        "pts": "1448/375",
+        "dts": "1448/375",
+        "duration": "8/375",
+        "bytes": 442
+      },
+      {
+        "pts": "1456/375",
+        "dts": "1456/375",
+        "duration": "8/375",
+        "bytes": 468
+      },
+      {
+        "pts": "488/125",
+        "dts": "488/125",
+        "duration": "8/375",
+        "bytes": 584
+      },
+      {
+        "pts": "1472/375",
+        "dts": "1472/375",
+        "duration": "8/375",
+        "bytes": 445
+      },
+      {
+        "pts": "296/75",
+        "dts": "296/75",
+        "duration": "8/375",
+        "bytes": 600
+      },
+      {
+        "pts": "496/125",
+        "dts": "496/125",
+        "duration": "8/375",
+        "bytes": 481
+      },
+      {
+        "pts": "1496/375",
+        "dts": "1496/375",
+        "duration": "8/375",
+        "bytes": 481
+      },
+      {
+        "pts": "1504/375",
+        "dts": "1504/375",
+        "duration": "8/375",
+        "bytes": 556
+      },
+      {
+        "pts": "504/125",
+        "dts": "504/125",
+        "duration": "8/375",
+        "bytes": 487
+      },
+      {
+        "pts": "304/75",
+        "dts": "304/75",
+        "duration": "8/375",
+        "bytes": 481
+      },
+      {
+        "pts": "1528/375",
+        "dts": "1528/375",
+        "duration": "8/375",
+        "bytes": 613
+      },
+      {
+        "pts": "512/125",
+        "dts": "512/125",
+        "duration": "8/375",
+        "bytes": 560
+      },
+      {
+        "pts": "1544/375",
+        "dts": "1544/375",
+        "duration": "8/375",
+        "bytes": 436
+      },
+      {
+        "pts": "1552/375",
+        "dts": "1552/375",
+        "duration": "8/375",
+        "bytes": 622
+      },
+      {
+        "pts": "104/25",
+        "dts": "104/25",
+        "duration": "8/375",
+        "bytes": 447
+      },
+      {
+        "pts": "1568/375",
+        "dts": "1568/375",
+        "duration": "8/375",
+        "bytes": 506
+      },
+      {
+        "pts": "1576/375",
+        "dts": "1576/375",
+        "duration": "8/375",
+        "bytes": 473
+      },
+      {
+        "pts": "528/125",
+        "dts": "528/125",
+        "duration": "8/375",
+        "bytes": 548
+      },
+      {
+        "pts": "1592/375",
+        "dts": "1592/375",
+        "duration": "8/375",
+        "bytes": 432
+      },
+      {
+        "pts": "64/15",
+        "dts": "64/15",
+        "duration": "8/375",
+        "bytes": 594
+      },
+      {
+        "pts": "536/125",
+        "dts": "536/125",
+        "duration": "8/375",
+        "bytes": 474
+      },
+      {
+        "pts": "1616/375",
+        "dts": "1616/375",
+        "duration": "8/375",
+        "bytes": 510
+      },
+      {
+        "pts": "1624/375",
+        "dts": "1624/375",
+        "duration": "8/375",
+        "bytes": 492
+      },
+      {
+        "pts": "544/125",
+        "dts": "544/125",
+        "duration": "8/375",
+        "bytes": 532
+      },
+      {
+        "pts": "328/75",
+        "dts": "328/75",
+        "duration": "8/375",
+        "bytes": 525
+      },
+      {
+        "pts": "1648/375",
+        "dts": "1648/375",
+        "duration": "8/375",
+        "bytes": 499
+      },
+      {
+        "pts": "552/125",
+        "dts": "552/125",
+        "duration": "8/375",
+        "bytes": 484
+      },
+      {
+        "pts": "1664/375",
+        "dts": "1664/375",
+        "duration": "8/375",
+        "bytes": 541
+      },
+      {
+        "pts": "1672/375",
+        "dts": "1672/375",
+        "duration": "8/375",
+        "bytes": 491
+      },
+      {
+        "pts": "112/25",
+        "dts": "112/25",
+        "duration": "8/375",
+        "bytes": 520
+      },
+      {
+        "pts": "1688/375",
+        "dts": "1688/375",
+        "duration": "8/375",
+        "bytes": 538
+      },
+      {
+        "pts": "1696/375",
+        "dts": "1696/375",
+        "duration": "8/375",
+        "bytes": 516
+      },
+      {
+        "pts": "568/125",
+        "dts": "568/125",
+        "duration": "8/375",
+        "bytes": 493
+      },
+      {
+        "pts": "1712/375",
+        "dts": "1712/375",
+        "duration": "8/375",
+        "bytes": 591
+      },
+      {
+        "pts": "344/75",
+        "dts": "344/75",
+        "duration": "8/375",
+        "bytes": 448
+      },
+      {
+        "pts": "576/125",
+        "dts": "576/125",
+        "duration": "8/375",
+        "bytes": 546
+      },
+      {
+        "pts": "1736/375",
+        "dts": "1736/375",
+        "duration": "8/375",
+        "bytes": 457
+      },
+      {
+        "pts": "1744/375",
+        "dts": "1744/375",
+        "duration": "8/375",
+        "bytes": 530
+      },
+      {
+        "pts": "584/125",
+        "dts": "584/125",
+        "duration": "8/375",
+        "bytes": 484
+      },
+      {
+        "pts": "352/75",
+        "dts": "352/75",
+        "duration": "8/375",
+        "bytes": 523
+      },
+      {
+        "pts": "1768/375",
+        "dts": "1768/375",
+        "duration": "8/375",
+        "bytes": 478
+      },
+      {
+        "pts": "592/125",
+        "dts": "592/125",
+        "duration": "8/375",
+        "bytes": 561
+      },
+      {
+        "pts": "1784/375",
+        "dts": "1784/375",
+        "duration": "8/375",
+        "bytes": 486
+      },
+      {
+        "pts": "1792/375",
+        "dts": "1792/375",
+        "duration": "8/375",
+        "bytes": 517
+      },
+      {
+        "pts": "24/5",
+        "dts": "24/5",
+        "duration": "8/375",
+        "bytes": 573
+      },
+      {
+        "pts": "1808/375",
+        "dts": "1808/375",
+        "duration": "8/375",
+        "bytes": 427
+      },
+      {
+        "pts": "1816/375",
+        "dts": "1816/375",
+        "duration": "8/375",
+        "bytes": 564
+      },
+      {
+        "pts": "608/125",
+        "dts": "608/125",
+        "duration": "8/375",
+        "bytes": 462
+      },
+      {
+        "pts": "1832/375",
+        "dts": "1832/375",
+        "duration": "8/375",
+        "bytes": 531
+      },
+      {
+        "pts": "368/75",
+        "dts": "368/75",
+        "duration": "8/375",
+        "bytes": 536
+      },
+      {
+        "pts": "616/125",
+        "dts": "616/125",
+        "duration": "8/375",
+        "bytes": 454
+      },
+      {
+        "pts": "1856/375",
+        "dts": "1856/375",
+        "duration": "8/375",
+        "bytes": 622
+      },
+      {
+        "pts": "1864/375",
+        "dts": "1864/375",
+        "duration": "8/375",
+        "bytes": 436
+      },
+      {
+        "pts": "624/125",
+        "dts": "624/125",
+        "duration": "1/125",
+        "bytes": 358
+      }
+    ],
+    "decoded_frames": 235,
+    "decoded_samples_per_channel": 240000
+  },
+  "audio_verification": {
+    "stream_copy_verified": true,
+    "codec_parameters_identical": true,
+    "ordered_encoded_packet_payloads_identical": true,
+    "packet_timestamps_durations_identical": true,
+    "decoded_sample_count_identical": true
+  },
+  "source_sha256_after": {
+    "original": "b39db75fa9660bdd4bbfbfba62866853361c49db632cfa9b9a8c2379eea9d2e9",
+    "pi": "015fb73c51249da234f2ed72f9fb27faf9ced9020f0200b6c37e68bd0cc7c898"
+  },
+  "source_hashes_unchanged": true,
+  "elapsed_seconds": 15.791,
+  "visual_review": "pending: view at normal speed and compare identical display sizes"
+}

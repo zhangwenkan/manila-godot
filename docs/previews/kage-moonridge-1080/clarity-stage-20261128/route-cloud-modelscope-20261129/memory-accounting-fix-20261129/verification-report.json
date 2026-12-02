@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-29",
+  "local_cpu_only": true,
+  "memory_accounting_tests_passed": 15,
+  "existing_runner_regression_tests_passed": 20,
+  "delivery_tests_passed": 6,
+  "total_tests_passed": 41,
+  "protected_ast_equal_to_original": ["resource_gate", "sample_graph", "decode_graph", "graph_live_check", "Runner.submit", "Runner.sample", "Runner.decode", "Runner.monitor", "Runner.export"],
+  "delivery": {
+    "file": "fix_cloud_memory.py",
+    "bytes": 32888,
+    "sha256": "d033f56e4776cebf8554f206f704ed21e7d470fd732eaaa666beb3385c97fdad",
+    "original_preflight_sha256": "238f52e5261ac4614d8878cbef1dcec6a729655794b7c13a13364d4eac981859",
+    "patched_preflight_sha256": "4a77585ce45aa526a26295e16de8ec0dba2afbd5226b42c1d10a14b662e7c0d9",
+    "original_runner_sha256": "aa2f342d24b7832764bceed027b8960f6fbb6c8951153b00de6a634f9442c7c2",
+    "patched_runner_sha256": "cf9a7546065ea5f338a632542f67a861b73e2f2c91fade24f558fb948a3191d4"
+  },
+  "original_deploy_package_modified": false,
+  "original_zip_modified": false,
+  "cloud_update_applied": false,
+  "gpu_generation_performed": false
+}

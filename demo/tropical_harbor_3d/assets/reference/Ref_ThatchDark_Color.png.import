@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dnrxgwxggobv7"
 path.s3tc="res://.godot/imported/Ref_ThatchDark_Color.png-9c5d7e13608ec13a2deac0339af4d073.s3tc.ctex"
+path.etc2="res://.godot/imported/Ref_ThatchDark_Color.png-9c5d7e13608ec13a2deac0339af4d073.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/Ref_ThatchDark_Color.png"
-dest_files=["res://.godot/imported/Ref_ThatchDark_Color.png-9c5d7e13608ec13a2deac0339af4d073.s3tc.ctex"]
+dest_files=["res://.godot/imported/Ref_ThatchDark_Color.png-9c5d7e13608ec13a2deac0339af4d073.s3tc.ctex", "res://.godot/imported/Ref_ThatchDark_Color.png-9c5d7e13608ec13a2deac0339af4d073.etc2.ctex"]
 
 [params]
 

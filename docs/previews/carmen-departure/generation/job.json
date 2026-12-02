@@ -1,0 +1,16 @@
+{
+  "state": "success",
+  "prefix": "Carmen_Departure_20261127_Take_B",
+  "prompt_id": "8da33b94-c924-4203-9944-63044b802c03",
+  "seed": 11272948,
+  "source_sha256": "6b695563141c025dd31aeb5aca591e9125c7515d3a2add3e4a114d9528f9d20c",
+  "request_sha256": "ade06194af71b2e06ea3e61f330188092c6eb2fb21dcd6aefd2a3e559ca91abc",
+  "inputs": {
+    "opening": "049615adfe68489987dcbf536cadcc3bb07b42568afe7ef27e2d79d89d209b41",
+    "identity": "578375a7c511a223a7439c6ae6f32cea7f70badcd241b04671b6f0a63d7f0992",
+    "closing": "8a9ac7e553433b2b2e6d1d6237822f375e3c3ae2dbdf258cbddc51a5ed225368"
+  },
+  "submitted": "2026-11-27T22:47:37+08:00",
+  "log_offset": 100411,
+  "finished": "2026-11-27T23:32:17+08:00"
+}

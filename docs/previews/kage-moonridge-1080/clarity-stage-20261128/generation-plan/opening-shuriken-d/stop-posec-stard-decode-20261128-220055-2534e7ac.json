@@ -1,0 +1,38 @@
+{
+  "time": "2026-11-28T22:03:27+08:00",
+  "stage": "posec-stard-decode",
+  "session": "20261128-220055-2534e7ac",
+  "pid": 8324,
+  "process_created": 1795874455.1235912,
+  "resources_before": {
+    "available_ram_gib": 20.04,
+    "commit_headroom_gib": 47.18,
+    "disk_free_gib": {
+      "C:/": 41.641,
+      "D:/": 13.187,
+      "E:/": 41.716,
+      "F:\\": 12.003
+    },
+    "workspace_free_gib": 12.003
+  },
+  "queue_before": {
+    "queue_running": [],
+    "queue_pending": []
+  },
+  "method": "Windows TerminateProcess after empty-queue verification; not graceful shutdown",
+  "automatic_restart": false,
+  "finished": "2026-11-28T22:03:31+08:00",
+  "pid_absent": true,
+  "listener_closed": true,
+  "resources_after": {
+    "available_ram_gib": 23.435,
+    "commit_headroom_gib": 51.448,
+    "disk_free_gib": {
+      "C:/": 41.641,
+      "D:/": 13.187,
+      "E:/": 41.716,
+      "F:\\": 12.003
+    },
+    "workspace_free_gib": 12.003
+  }
+}

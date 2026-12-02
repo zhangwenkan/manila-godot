@@ -1,0 +1,173 @@
+{
+  "prompt_id": "63bb44dc-c27a-40dd-a8ea-71e35f595479",
+  "candidate_sha256": "d5021387585a3755291c25348726276836d0f52140764c1b1e70b96e79e3931f",
+  "native_output_root": "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\output",
+  "local_work_folder": "F:\\马尼拉godot\\manila-godot\\.godot\\lakan-deal\\take-b",
+  "source_chain": {
+    "opening_source": {
+      "prompt_id": "668d8b5f-150d-4c05-ab49-26c91b07e6cc",
+      "path": "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\output\\Lakan_Deal_20261128_Take_A\\frame_00021_.png",
+      "sha256": "00601e415189272feb5d4a04d6e6ea242dcd93489c6378f1d6f50d20328adfc5",
+      "frame_index_zero_based": 20,
+      "timestamp_seconds": 0.8333333333333334,
+      "selection": "Natural open eyes, near-frontal head turned slightly left, both hands in pockets, buyer hand waiting at picture left."
+    },
+    "closing_source": {
+      "prompt_id": "668d8b5f-150d-4c05-ab49-26c91b07e6cc",
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\lakan-deal\\take-a\\ending.png",
+      "sha256": "15e9cca0e23d0bff0b59e2fe2ed6ac1ebbac7cb5c2014a3b5cd727f8e4751286",
+      "frame_index_zero_based": 119,
+      "candidate_sha256": "ae3a1607084b2cb135f950ca4917c0da73753c9abc393705d46c76e140d35cc4",
+      "prior_correction_report": "F:\\马尼拉godot\\manila-godot\\.godot\\lakan-deal\\take-a\\ending-refinement.json",
+      "prior_correction_report_sha256": "94a3fd1d443c047c51e1728aedfbb2ca049b03647b1bc0ee7d88f9d112af486f",
+      "user_feedback": "用户认为该末帧可以，要求更换首帧并从生成前约束发缘与场景运动。"
+    }
+  },
+  "files": {
+    "Lakan-一握成交.mp4": "d5021387585a3755291c25348726276836d0f52140764c1b1e70b96e79e3931f",
+    "source.png": "b43c58b4e865803f0df2fda2601f6c3507f25de3ac1333238ccc30ca95f7fd32",
+    "storyboard.jpg": "38e2fd52d47e1ef35b15987f282e3f9d8518f43e3865b07f3a3e75f7bac54cd7",
+    "review.jpg": "a31ff302f306d20dd0f44a1b53ba95debe974e26b41525b5b85c292a542c841d",
+    "focus-compare.jpg": "9b6010bee708770f10552ab5e99a425c7d21ea203efce15f11aab7f5e4147210",
+    "last-second.jpg": "9ff28d355b3076058cd4d60096917527662e275a5c6087e3608ef0e4a0084cea",
+    "ending-compare.jpg": "239640f2ee8fdff0abeb4d2cda00c6e0a4481bea1a59084d8b038181a7e785ab",
+    "ending.png": "d9e42680463eafab33d22f1061fc7c0c72e75d320ef724ce9ec647475cb62f58",
+    "generation/review/environment-crane.jpg": "daed32ebb881a9240a8acd60bfcb7460621a7471d319242672e50629fef68a92",
+    "generation/review/environment-hair-detail.jpg": "3678962d61ea7837d971cb487d35f9450d29fdafc4f4a97570d940dae9f3d75e",
+    "generation/review/environment-opening-ending.jpg": "1bd5a13a5fbc3947ae90f5e12718d508c8bef25b9a19623be6558aed4afd9a12",
+    "generation/review/environment-overview.jpg": "4b5a12b94a5a2ab13362d0a1bda59554d5bdf4ebe3d19271038f5969081cfa55",
+    "generation/review/environment-ship.jpg": "3a104bd5fdc7af5ea929203ebb1324b46ecccb14b35918bd06b9bdb9d8b03886",
+    "generation/review/environment-water.jpg": "6df0e62709cde6a9f2656a130ee53c12afe17070363df2b10be7b628791c866a",
+    "generation/review/hand-review.jpg": "f80659f4fe746f12c01eaf5ad4daa7e3fe058ddcdf9731832ae62129d33b90a4",
+    "generation/source.json": "d015634759b7bd321588e93b0d402339cee58b08ec5f2a992e2c370aba9292c4",
+    "generation/reference-pair.jpg": "7fc89fbb3b9c7c8621e28635d10d1a3982b929dbd1ba71763cff8ad9a11f13fc",
+    "generation/job.json": "26e6b9704aa4757ee70f10f9f07173fa164e953c1a83db6a92a3b6274fc4f1a5",
+    "generation/receipt.json": "1e67988b22a9fe2644ecec715b1505e392bbbd3c64b5d891e0ec9c9bf233dd23",
+    "generation/history.json": "d88d91876e0dc31855e35ab5662c2671c9db19a2df5878ffa6029d44e736773c",
+    "generation/verification.json": "7b782e26304f415500c184441f7dfc2f4afa0c3d64d9e116cdeeab1f2c67f830",
+    "generation/visual-review.json": "dd2c41373f3b3352ce9f63156ddc7c1ea8f0727d0b5ddb6043baede0cc8758d4",
+    "generation/direction.txt": "7b7a970986cad86402ffe9ecfaca57d8e50f8cab45b5a27a9c5f6de43abdf6c0",
+    "generation/request.json": "c859307baca57c7d0197e3001d9aef799dca470c6632ef6c5988acb3f1808141",
+    "generation/opening.png": "00601e415189272feb5d4a04d6e6ea242dcd93489c6378f1d6f50d20328adfc5",
+    "generation/identity.png": "7ee3d1b96d2a1939999f4ff2d7aec304ff921a5a8ed207a49105b166de35048a",
+    "generation/closing.png": "15e9cca0e23d0bff0b59e2fe2ed6ac1ebbac7cb5c2014a3b5cd727f8e4751286",
+    "generation/prompt.txt": "7b7a970986cad86402ffe9ecfaca57d8e50f8cab45b5a27a9c5f6de43abdf6c0",
+    "generation/audio-review.json": "f91d56cc9f8b11c18276b7c6f7aabc17ed9e4a7bbd76552cc08622e8be07447c",
+    "render-status.json": "a6da1794b5c7015c132a06e50ac1c14f2c3c40b33fca3ca458b31bcb21c5f172",
+    "接续.md": "e2f35c486d69512829e69f1077859a8249db992d7a23ca574ee351b0c62af32f"
+  },
+  "copied_sources": {
+    "Lakan-一握成交.mp4": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\lakan-deal\\take-b\\candidate.mp4",
+      "sha256": "d5021387585a3755291c25348726276836d0f52140764c1b1e70b96e79e3931f"
+    },
+    "source.png": {
+      "source": "C:\\Users\\derwyn king\\Downloads\\264d1a34-0b06-4882-a25b-ad4f427b1c85.png",
+      "sha256": "b43c58b4e865803f0df2fda2601f6c3507f25de3ac1333238ccc30ca95f7fd32"
+    },
+    "storyboard.jpg": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\lakan-deal\\take-b\\storyboard.jpg",
+      "sha256": "38e2fd52d47e1ef35b15987f282e3f9d8518f43e3865b07f3a3e75f7bac54cd7"
+    },
+    "review.jpg": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\lakan-deal\\take-b\\review.jpg",
+      "sha256": "a31ff302f306d20dd0f44a1b53ba95debe974e26b41525b5b85c292a542c841d"
+    },
+    "focus-compare.jpg": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\lakan-deal\\take-b\\focus-compare.jpg",
+      "sha256": "9b6010bee708770f10552ab5e99a425c7d21ea203efce15f11aab7f5e4147210"
+    },
+    "last-second.jpg": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\lakan-deal\\take-b\\last-second.jpg",
+      "sha256": "9ff28d355b3076058cd4d60096917527662e275a5c6087e3608ef0e4a0084cea"
+    },
+    "ending-compare.jpg": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\lakan-deal\\take-b\\ending-compare.jpg",
+      "sha256": "239640f2ee8fdff0abeb4d2cda00c6e0a4481bea1a59084d8b038181a7e785ab"
+    },
+    "ending.png": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\lakan-deal\\take-b\\ending.png",
+      "sha256": "d9e42680463eafab33d22f1061fc7c0c72e75d320ef724ce9ec647475cb62f58"
+    },
+    "generation/review/environment-crane.jpg": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\lakan-deal\\take-b\\environment-crane.jpg",
+      "sha256": "daed32ebb881a9240a8acd60bfcb7460621a7471d319242672e50629fef68a92"
+    },
+    "generation/review/environment-hair-detail.jpg": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\lakan-deal\\take-b\\environment-hair-detail.jpg",
+      "sha256": "3678962d61ea7837d971cb487d35f9450d29fdafc4f4a97570d940dae9f3d75e"
+    },
+    "generation/review/environment-opening-ending.jpg": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\lakan-deal\\take-b\\environment-opening-ending.jpg",
+      "sha256": "1bd5a13a5fbc3947ae90f5e12718d508c8bef25b9a19623be6558aed4afd9a12"
+    },
+    "generation/review/environment-overview.jpg": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\lakan-deal\\take-b\\environment-overview.jpg",
+      "sha256": "4b5a12b94a5a2ab13362d0a1bda59554d5bdf4ebe3d19271038f5969081cfa55"
+    },
+    "generation/review/environment-ship.jpg": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\lakan-deal\\take-b\\environment-ship.jpg",
+      "sha256": "3a104bd5fdc7af5ea929203ebb1324b46ecccb14b35918bd06b9bdb9d8b03886"
+    },
+    "generation/review/environment-water.jpg": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\lakan-deal\\take-b\\environment-water.jpg",
+      "sha256": "6df0e62709cde6a9f2656a130ee53c12afe17070363df2b10be7b628791c866a"
+    },
+    "generation/review/hand-review.jpg": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\lakan-deal\\take-b\\hand-review.jpg",
+      "sha256": "f80659f4fe746f12c01eaf5ad4daa7e3fe058ddcdf9731832ae62129d33b90a4"
+    },
+    "generation/source.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\lakan-deal\\take-b\\source.json",
+      "sha256": "d015634759b7bd321588e93b0d402339cee58b08ec5f2a992e2c370aba9292c4"
+    },
+    "generation/reference-pair.jpg": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\lakan-deal\\take-b\\reference-pair.jpg",
+      "sha256": "7fc89fbb3b9c7c8621e28635d10d1a3982b929dbd1ba71763cff8ad9a11f13fc"
+    },
+    "generation/job.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\lakan-deal\\take-b\\job.json",
+      "sha256": "26e6b9704aa4757ee70f10f9f07173fa164e953c1a83db6a92a3b6274fc4f1a5"
+    },
+    "generation/receipt.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\lakan-deal\\take-b\\receipt.json",
+      "sha256": "1e67988b22a9fe2644ecec715b1505e392bbbd3c64b5d891e0ec9c9bf233dd23"
+    },
+    "generation/history.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\lakan-deal\\take-b\\history.json",
+      "sha256": "d88d91876e0dc31855e35ab5662c2671c9db19a2df5878ffa6029d44e736773c"
+    },
+    "generation/verification.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\lakan-deal\\take-b\\verification.json",
+      "sha256": "7b782e26304f415500c184441f7dfc2f4afa0c3d64d9e116cdeeab1f2c67f830"
+    },
+    "generation/visual-review.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\lakan-deal\\take-b\\visual-review.json",
+      "sha256": "dd2c41373f3b3352ce9f63156ddc7c1ea8f0727d0b5ddb6043baede0cc8758d4"
+    },
+    "generation/direction.txt": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\lakan-deal\\take-b\\direction.txt",
+      "sha256": "7b7a970986cad86402ffe9ecfaca57d8e50f8cab45b5a27a9c5f6de43abdf6c0"
+    },
+    "generation/request.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\lakan-deal\\take-b\\request.json",
+      "sha256": "c859307baca57c7d0197e3001d9aef799dca470c6632ef6c5988acb3f1808141"
+    },
+    "generation/opening.png": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\lakan-deal\\take-b\\opening.png",
+      "sha256": "00601e415189272feb5d4a04d6e6ea242dcd93489c6378f1d6f50d20328adfc5"
+    },
+    "generation/identity.png": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\lakan-deal\\take-b\\identity.png",
+      "sha256": "7ee3d1b96d2a1939999f4ff2d7aec304ff921a5a8ed207a49105b166de35048a"
+    },
+    "generation/closing.png": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\lakan-deal\\take-b\\closing.png",
+      "sha256": "15e9cca0e23d0bff0b59e2fe2ed6ac1ebbac7cb5c2014a3b5cd727f8e4751286"
+    },
+    "generation/audio-review.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\lakan-deal\\take-b\\audio-review.json",
+      "sha256": "f91d56cc9f8b11c18276b7c6f7aabc17ed9e4a7bbd76552cc08622e8be07447c"
+    }
+  }
+}

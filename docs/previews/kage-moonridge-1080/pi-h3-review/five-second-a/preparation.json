@@ -1,0 +1,29 @@
+{
+  "prepared": "2026-11-28T14:40:37.761193+08:00",
+  "purpose": "Local compatibility test; not final 1080p delivery",
+  "size": [
+    512,
+    288
+  ],
+  "frames": 124,
+  "steps": 4,
+  "plates": {
+    "opening": {
+      "source": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\generation\\opening.png",
+      "source_sha256": "bdf0d55316b543feb80d6ad8e9b7fc0d135ffd45e7226f49d9559fd89a112c3c",
+      "file": "pi_h3_opening_512x288.png",
+      "sha256": "0ffe252a8b7de6808c23ce863d3268ced67f7e08b8521d40c3cde2ad4404b291"
+    },
+    "closing": {
+      "source": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\generation\\closing.png",
+      "source_sha256": "937d7f2e9201e1e26123b07697d10e7c595e3d217b97ba2e540cc9e850294a7f",
+      "file": "pi_h3_closing_512x288.png",
+      "sha256": "e744c6384ca4afd6aa0e3754f217e96ed154e3ac7d75c7e96b2e132803b94c51"
+    }
+  },
+  "attention": "dense pytorch SDPA",
+  "text_encoder": "existing Qwen3-VL 4B INT8 + ClipProj; differs from author 32B example",
+  "segmentation": false,
+  "dwd": true,
+  "original_runtime_modified": false
+}

@@ -1,0 +1,490 @@
+{
+  "time": "2026-11-29T00:41:04+08:00",
+  "state": "interrupted_no_video_no_retry",
+  "prompt_id": "1f8b7f36-8c5e-4fa4-a5d1-35677daa16bf",
+  "completed_steps": 4,
+  "total_steps": 8,
+  "elapsed_log": "01:51:56",
+  "resource_guard": {
+    "event": "resource_guard",
+    "action": "targeted_interrupt",
+    "prompt_id": "1f8b7f36-8c5e-4fa4-a5d1-35677daa16bf",
+    "sustained_low_counts": {
+      "available_ram_below_threshold": 3
+    },
+    "sample_interval_seconds": 5,
+    "thresholds_gib": {
+      "ram": 1,
+      "commit": 2,
+      "workspace_disk": 2
+    },
+    "observed": {
+      "available_ram_gib": 0.255,
+      "commit_headroom_gib": 22.478,
+      "disk_free_gib": {
+        "C:/": 41.249,
+        "D:/": 13.183,
+        "E:/": 41.716,
+        "F:\\": 11.733
+      },
+      "workspace_free_gib": 11.733
+    },
+    "time": "2026-11-29T00:38:57+08:00"
+  },
+  "last_running_samples": [
+    {
+      "time": "2026-11-29T00:36:00+08:00",
+      "ram_gib": 6.252,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 29.476
+    },
+    {
+      "time": "2026-11-29T00:36:05+08:00",
+      "ram_gib": 5.829,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 29.027
+    },
+    {
+      "time": "2026-11-29T00:36:10+08:00",
+      "ram_gib": 5.571,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 28.757
+    },
+    {
+      "time": "2026-11-29T00:36:15+08:00",
+      "ram_gib": 4.874,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 28.029
+    },
+    {
+      "time": "2026-11-29T00:36:20+08:00",
+      "ram_gib": 4.609,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 27.726
+    },
+    {
+      "time": "2026-11-29T00:36:25+08:00",
+      "ram_gib": 4.437,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 27.516
+    },
+    {
+      "time": "2026-11-29T00:36:30+08:00",
+      "ram_gib": 4.011,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 27.022
+    },
+    {
+      "time": "2026-11-29T00:36:36+08:00",
+      "ram_gib": 3.524,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 26.509
+    },
+    {
+      "time": "2026-11-29T00:36:41+08:00",
+      "ram_gib": 3.266,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 26.128
+    },
+    {
+      "time": "2026-11-29T00:36:46+08:00",
+      "ram_gib": 3.209,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 26.078
+    },
+    {
+      "time": "2026-11-29T00:36:51+08:00",
+      "ram_gib": 3.19,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 26.063
+    },
+    {
+      "time": "2026-11-29T00:36:56+08:00",
+      "ram_gib": 3.248,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 26.214
+    },
+    {
+      "time": "2026-11-29T00:37:01+08:00",
+      "ram_gib": 3.258,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 26.297
+    },
+    {
+      "time": "2026-11-29T00:37:06+08:00",
+      "ram_gib": 3.334,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 26.399
+    },
+    {
+      "time": "2026-11-29T00:37:11+08:00",
+      "ram_gib": 3.349,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 26.42
+    },
+    {
+      "time": "2026-11-29T00:37:16+08:00",
+      "ram_gib": 3.341,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 26.419
+    },
+    {
+      "time": "2026-11-29T00:37:21+08:00",
+      "ram_gib": 3.381,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 26.462
+    },
+    {
+      "time": "2026-11-29T00:37:26+08:00",
+      "ram_gib": 3.38,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 26.413
+    },
+    {
+      "time": "2026-11-29T00:37:31+08:00",
+      "ram_gib": 3.352,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 26.366
+    },
+    {
+      "time": "2026-11-29T00:37:36+08:00",
+      "ram_gib": 3.322,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 26.319
+    },
+    {
+      "time": "2026-11-29T00:37:41+08:00",
+      "ram_gib": 3.362,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 26.374
+    },
+    {
+      "time": "2026-11-29T00:37:46+08:00",
+      "ram_gib": 3.304,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 26.323
+    },
+    {
+      "time": "2026-11-29T00:37:51+08:00",
+      "ram_gib": 3.302,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 26.318
+    },
+    {
+      "time": "2026-11-29T00:37:56+08:00",
+      "ram_gib": 3.336,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 26.354
+    },
+    {
+      "time": "2026-11-29T00:38:01+08:00",
+      "ram_gib": 3.276,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 26.333
+    },
+    {
+      "time": "2026-11-29T00:38:06+08:00",
+      "ram_gib": 2.718,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 25.658
+    },
+    {
+      "time": "2026-11-29T00:38:11+08:00",
+      "ram_gib": 2.404,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 25.345
+    },
+    {
+      "time": "2026-11-29T00:38:16+08:00",
+      "ram_gib": 1.667,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 24.913
+    },
+    {
+      "time": "2026-11-29T00:38:21+08:00",
+      "ram_gib": 1.239,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 24.674
+    },
+    {
+      "time": "2026-11-29T00:38:26+08:00",
+      "ram_gib": 1.676,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 24.662
+    },
+    {
+      "time": "2026-11-29T00:38:31+08:00",
+      "ram_gib": 1.464,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 24.447
+    },
+    {
+      "time": "2026-11-29T00:38:36+08:00",
+      "ram_gib": 1.224,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 24.173
+    },
+    {
+      "time": "2026-11-29T00:38:41+08:00",
+      "ram_gib": 1.09,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 24.048
+    },
+    {
+      "time": "2026-11-29T00:38:47+08:00",
+      "ram_gib": 0.693,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 23.55
+    },
+    {
+      "time": "2026-11-29T00:38:52+08:00",
+      "ram_gib": 0.384,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 22.97
+    },
+    {
+      "time": "2026-11-29T00:38:57+08:00",
+      "ram_gib": 0.255,
+      "process_rss_gib": 15.571,
+      "commit_headroom_gib": 22.478
+    },
+    {
+      "time": "2026-11-29T00:39:02+08:00",
+      "ram_gib": 0.322,
+      "process_rss_gib": 15.321,
+      "commit_headroom_gib": 22.349
+    }
+  ],
+  "output_nodes": [],
+  "execution_errors": [],
+  "interrupt_confirmed": true,
+  "runtime_pid_absent": true,
+  "port8191_closed": true,
+  "resources_now": {
+    "available_ram_gib": 19.999,
+    "commit_headroom_gib": 46.585,
+    "disk_free_gib": {
+      "C:/": 41.228,
+      "D:/": 13.182,
+      "E:/": 41.716,
+      "F:\\": 11.733
+    },
+    "workspace_free_gib": 11.733
+  },
+  "other_apps_snapshot": [
+    {
+      "pid": 452,
+      "name": "chrome.exe",
+      "created_epoch": 1795883776.2526376,
+      "rss_gib": 0.055
+    },
+    {
+      "pid": 4676,
+      "name": "chrome.exe",
+      "created_epoch": 1795883789.96403,
+      "rss_gib": 0.08
+    },
+    {
+      "pid": 5992,
+      "name": "chrome.exe",
+      "created_epoch": 1795883780.2022276,
+      "rss_gib": 0.093
+    },
+    {
+      "pid": 6496,
+      "name": "chrome.exe",
+      "created_epoch": 1795883775.7624664,
+      "rss_gib": 0.215
+    },
+    {
+      "pid": 6948,
+      "name": "chrome.exe",
+      "created_epoch": 1795883786.553028,
+      "rss_gib": 0.257
+    },
+    {
+      "pid": 7144,
+      "name": "msedge.exe",
+      "created_epoch": 1795879420.1920753,
+      "rss_gib": 0.246
+    },
+    {
+      "pid": 7396,
+      "name": "chrome.exe",
+      "created_epoch": 1795883763.6607525,
+      "rss_gib": 0.284
+    },
+    {
+      "pid": 8584,
+      "name": "chrome.exe",
+      "created_epoch": 1795884063.0005631,
+      "rss_gib": 0.038
+    },
+    {
+      "pid": 14440,
+      "name": "chrome.exe",
+      "created_epoch": 1795883765.1989787,
+      "rss_gib": 0.055
+    },
+    {
+      "pid": 14472,
+      "name": "chrome.exe",
+      "created_epoch": 1795883779.797506,
+      "rss_gib": 0.119
+    },
+    {
+      "pid": 16304,
+      "name": "msedge.exe",
+      "created_epoch": 1795879420.9929354,
+      "rss_gib": 0.053
+    },
+    {
+      "pid": 17032,
+      "name": "chrome.exe",
+      "created_epoch": 1795883780.5018404,
+      "rss_gib": 0.24
+    },
+    {
+      "pid": 20780,
+      "name": "chrome.exe",
+      "created_epoch": 1795883765.1141632,
+      "rss_gib": 0.022
+    },
+    {
+      "pid": 20844,
+      "name": "chrome.exe",
+      "created_epoch": 1795883765.5581274,
+      "rss_gib": 0.714
+    },
+    {
+      "pid": 21012,
+      "name": "msedge.exe",
+      "created_epoch": 1795879420.9757805,
+      "rss_gib": 0.083
+    },
+    {
+      "pid": 21132,
+      "name": "chrome.exe",
+      "created_epoch": 1795883789.964022,
+      "rss_gib": 0.021
+    },
+    {
+      "pid": 21508,
+      "name": "msedge.exe",
+      "created_epoch": 1795879421.2265077,
+      "rss_gib": 0.065
+    },
+    {
+      "pid": 21920,
+      "name": "chrome.exe",
+      "created_epoch": 1795883765.202276,
+      "rss_gib": 0.168
+    },
+    {
+      "pid": 22148,
+      "name": "chrome.exe",
+      "created_epoch": 1795883783.0228882,
+      "rss_gib": 0.121
+    },
+    {
+      "pid": 23660,
+      "name": "chrome.exe",
+      "created_epoch": 1795883765.042629,
+      "rss_gib": 0.056
+    },
+    {
+      "pid": 26776,
+      "name": "chrome.exe",
+      "created_epoch": 1795883764.9303925,
+      "rss_gib": 0.455
+    },
+    {
+      "pid": 27152,
+      "name": "chrome.exe",
+      "created_epoch": 1795883765.1997044,
+      "rss_gib": 0.073
+    },
+    {
+      "pid": 27184,
+      "name": "chrome.exe",
+      "created_epoch": 1795883780.191326,
+      "rss_gib": 0.075
+    },
+    {
+      "pid": 27208,
+      "name": "chrome.exe",
+      "created_epoch": 1795883763.998592,
+      "rss_gib": 0.016
+    },
+    {
+      "pid": 27340,
+      "name": "msedge.exe",
+      "created_epoch": 1795879420.41473,
+      "rss_gib": 0.019
+    },
+    {
+      "pid": 28088,
+      "name": "chrome.exe",
+      "created_epoch": 1795883769.52994,
+      "rss_gib": 0.052
+    },
+    {
+      "pid": 28328,
+      "name": "msedge.exe",
+      "created_epoch": 1795879480.9611444,
+      "rss_gib": 0.026
+    },
+    {
+      "pid": 28560,
+      "name": "chrome.exe",
+      "created_epoch": 1795883779.7732089,
+      "rss_gib": 0.168
+    },
+    {
+      "pid": 28664,
+      "name": "msedge.exe",
+      "created_epoch": 1795879421.1275637,
+      "rss_gib": 0.021
+    },
+    {
+      "pid": 28900,
+      "name": "chrome.exe",
+      "created_epoch": 1795883765.2005262,
+      "rss_gib": 0.046
+    },
+    {
+      "pid": 29052,
+      "name": "chrome.exe",
+      "created_epoch": 1795883780.3710656,
+      "rss_gib": 0.213
+    },
+    {
+      "pid": 30128,
+      "name": "chrome.exe",
+      "created_epoch": 1795883794.9815104,
+      "rss_gib": 0.026
+    },
+    {
+      "pid": 30144,
+      "name": "chrome.exe",
+      "created_epoch": 1795883804.60298,
+      "rss_gib": 0.029
+    },
+    {
+      "pid": 30320,
+      "name": "chrome.exe",
+      "created_epoch": 1795883793.38386,
+      "rss_gib": 0.172
+    },
+    {
+      "pid": 30424,
+      "name": "chrome.exe",
+      "created_epoch": 1795883796.5654557,
+      "rss_gib": 0.091
+    }
+  ],
+  "conclusion": "Available RAM declined while service RSS stayed about15.57GiB; newly running Godot and browsers observed. Timing supports concurrent load as contributor, but snapshot cannot prove sole cause or account for shared GPU/driver allocations.",
+  "retry": "not submitted; active other apps untouched",
+  "decode_submitted": false,
+  "game_media_modified": false
+}

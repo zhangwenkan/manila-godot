@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-29",
+  "source": "user read prompt_id from cloud run/jobs/sample/job.json",
+  "stage": "sample",
+  "prompt_id": "474ceaad-a4eb-4153-9217-0e881aa9caed",
+  "cloud_job_record_exists": true,
+  "current_service_state": "success",
+  "current_state_source": "user returned compact read-only history_graph result for saved job",
+  "reported_available_ram_gib_estimate": 12.42,
+  "reported_vram_free_gib": 21.99,
+  "technical_success_verified": false,
+  "cloud_memory_patch_application_receipt_received": false,
+  "monitor_output_reported_by_user": "too verbose; first UUID scrolled out of view",
+  "next": "Wait for original monitor to finish, then run finish_cloud_compact.py: validates recorded sample/audit, single decode, guarded monitor and successful-only export. Cloud decode/export not yet confirmed.",
+  "finish_helper": {
+    "local_path": "C:/Users/DERWYN~1/AppData/Local/Temp/finish_cloud_compact.py",
+    "bytes": 2585,
+    "sha256": "2dde9439db7f8da2acd66e466c15daac9b85da89a25a07e089338eb8df3504ed",
+    "cpu_tests_passed": 6,
+    "output_frequency": "state change or every 60 seconds; resource checks still every 5 seconds",
+    "full_log": "/mnt/workspace/kage-h3-cloud/run/logs/finish-<time_ns>.jsonl"
+  }
+}

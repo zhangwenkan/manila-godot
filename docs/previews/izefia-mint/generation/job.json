@@ -1,0 +1,16 @@
+{
+  "state": "success",
+  "prefix": "Izefia_MintRefrain_3436f6_C",
+  "prompt_id": "d796101f-44c3-4443-b8a2-754dd358dd1f",
+  "source_sha256": "3436f6c745b4d72ae977f307ca2a74e41665b06fe67a4991beb4438c522fd629",
+  "seed": 11272719,
+  "request_sha256": "0c4ba832d2c0fdf5338aa88d45b9ba3e4a3de1a9d437a85e37e37c85ac3b76e3",
+  "inputs": {
+    "opening": "892c13b61ca50f45719d6c1f17c78e16cc2b8e7dabc868dc93b596750c5831b6",
+    "identity": "84cb0b88ee1872dd01510def0a1210ea648a24bc7babd6df41b98fa6974880c4",
+    "closing": "40053933c0c2ed241e483656420424d5784e1c698c8d5a9cc41c751bbe5aae45",
+    "instrument": "97a13b54895dbd310d95c9699797cd012395423905a9c22388c0f8226192f4ad"
+  },
+  "submitted": "2026-11-27T16:44:21+08:00",
+  "finished": "2026-11-27T17:31:31+08:00"
+}

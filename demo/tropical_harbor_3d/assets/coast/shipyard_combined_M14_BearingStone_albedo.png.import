@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://c76ycp6ifb474"
 path.s3tc="res://.godot/imported/shipyard_combined_M14_BearingStone_albedo.png-026123a006941046e1f4abbc09f111db.s3tc.ctex"
+path.etc2="res://.godot/imported/shipyard_combined_M14_BearingStone_albedo.png-026123a006941046e1f4abbc09f111db.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/coast/shipyard_combined_M14_BearingStone_albedo.png"
-dest_files=["res://.godot/imported/shipyard_combined_M14_BearingStone_albedo.png-026123a006941046e1f4abbc09f111db.s3tc.ctex"]
+dest_files=["res://.godot/imported/shipyard_combined_M14_BearingStone_albedo.png-026123a006941046e1f4abbc09f111db.s3tc.ctex", "res://.godot/imported/shipyard_combined_M14_BearingStone_albedo.png-026123a006941046e1f4abbc09f111db.etc2.ctex"]
 
 [params]
 

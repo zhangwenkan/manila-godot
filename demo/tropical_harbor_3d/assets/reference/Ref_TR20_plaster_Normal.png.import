@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://b6310f6gst0u2"
 path.s3tc="res://.godot/imported/Ref_TR20_plaster_Normal.png-604b646507fd132c7fddcd92fdbf343e.s3tc.ctex"
+path.etc2="res://.godot/imported/Ref_TR20_plaster_Normal.png-604b646507fd132c7fddcd92fdbf343e.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/Ref_TR20_plaster_Normal.png"
-dest_files=["res://.godot/imported/Ref_TR20_plaster_Normal.png-604b646507fd132c7fddcd92fdbf343e.s3tc.ctex"]
+dest_files=["res://.godot/imported/Ref_TR20_plaster_Normal.png-604b646507fd132c7fddcd92fdbf343e.s3tc.ctex", "res://.godot/imported/Ref_TR20_plaster_Normal.png-604b646507fd132c7fddcd92fdbf343e.etc2.ctex"]
 
 [params]
 

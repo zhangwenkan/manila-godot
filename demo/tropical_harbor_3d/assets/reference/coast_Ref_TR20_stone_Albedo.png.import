@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dr0g45c0c077l"
 path.s3tc="res://.godot/imported/coast_Ref_TR20_stone_Albedo.png-b9c8cc20c5e1e973bf9f2220aafe09eb.s3tc.ctex"
+path.etc2="res://.godot/imported/coast_Ref_TR20_stone_Albedo.png-b9c8cc20c5e1e973bf9f2220aafe09eb.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/coast_Ref_TR20_stone_Albedo.png"
-dest_files=["res://.godot/imported/coast_Ref_TR20_stone_Albedo.png-b9c8cc20c5e1e973bf9f2220aafe09eb.s3tc.ctex"]
+dest_files=["res://.godot/imported/coast_Ref_TR20_stone_Albedo.png-b9c8cc20c5e1e973bf9f2220aafe09eb.s3tc.ctex", "res://.godot/imported/coast_Ref_TR20_stone_Albedo.png-b9c8cc20c5e1e973bf9f2220aafe09eb.etc2.ctex"]
 
 [params]
 

@@ -1,0 +1,22 @@
+[
+  {
+    "Url": "https://modelscope.cn/models/Comfy-Org/MiniMax-H3/resolve/28f23183b0ec49739a0c01184f04384e5470042e/vae/minimax_h3_video_vae_int8_convrot.safetensors",
+    "Status": 200,
+    "ContentLength": null,
+    "ContentType": null,
+    "ETag": null,
+    "FinalHost": "modelscope.cn",
+    "Method": "HEAD",
+    "BodyDownloaded": false
+  },
+  {
+    "Url": "https://modelscope.cn/models/Comfy-Org/MiniMax-H3/resolve/dcdcca14e93e72d8cba0b6312771cf0779e85cc1/vae/minimax_h3_audio_vae_fp32.safetensors",
+    "Status": 200,
+    "ContentLength": null,
+    "ContentType": null,
+    "ETag": null,
+    "FinalHost": "modelscope.cn",
+    "Method": "HEAD",
+    "BodyDownloaded": false
+  }
+]

@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://om73tm78mbn8"
 path.bptc="res://.godot/imported/fleet_boat_mcp_SP13_BoatTimberV2_orm.png-0b39ae4f1e5fd4d6dc132e35e10e7665.bptc.ctex"
+path.astc="res://.godot/imported/fleet_boat_mcp_SP13_BoatTimberV2_orm.png-0b39ae4f1e5fd4d6dc132e35e10e7665.astc.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/fleet_boat_mcp_SP13_BoatTimberV2_orm.png"
-dest_files=["res://.godot/imported/fleet_boat_mcp_SP13_BoatTimberV2_orm.png-0b39ae4f1e5fd4d6dc132e35e10e7665.bptc.ctex"]
+dest_files=["res://.godot/imported/fleet_boat_mcp_SP13_BoatTimberV2_orm.png-0b39ae4f1e5fd4d6dc132e35e10e7665.bptc.ctex", "res://.godot/imported/fleet_boat_mcp_SP13_BoatTimberV2_orm.png-0b39ae4f1e5fd4d6dc132e35e10e7665.astc.ctex"]
 
 [params]
 

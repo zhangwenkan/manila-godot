@@ -1,0 +1,300 @@
+{
+  "state": "provisionally_accepted_and_integrated",
+  "character": "Carmen",
+  "title": "示意启航",
+  "reference_theme": "#D8A9B6",
+  "prompt_id": "8da33b94-c924-4203-9944-63044b802c03",
+  "model": "MiniMax H3 Turbo Q4_K_M",
+  "source_sha256": "6b695563141c025dd31aeb5aca591e9125c7515d3a2add3e4a114d9528f9d20c",
+  "request_sha256": "ade06194af71b2e06ea3e61f330188092c6eb2fb21dcd6aefd2a3e559ca91abc",
+  "seed": 11272948,
+  "submitted": "2026-11-27T22:47:37+08:00",
+  "finished": "2026-11-27T23:32:17+08:00",
+  "native_frames": 124,
+  "delivered_native_frame_numbers": [
+    1,
+    120
+  ],
+  "native_clip_sha256": "875c46faf0a1154bef025eca999340180e84485e0edcb88208f8221da8a469d0",
+  "native_audio_sha256": "8285fdcdd5fe41d4c88a0e4bf6ee15a25ae033c3ff51afb8a0af0a75191e62dd",
+  "file": "Carmen-示意启航.mp4",
+  "sha256": "21d24eb8587b509effcbd02bfc0974f155315c5ca22eb5c3382b534513cb041c",
+  "frames": 120,
+  "fps": 24,
+  "width": 640,
+  "height": 480,
+  "duration_seconds": 5,
+  "video_codec": "H264",
+  "pixel_format": "yuv420p",
+  "color_matrix": "BT709",
+  "audio_codec": "AAC",
+  "audio_hz": 48000,
+  "audio_channels": 2,
+  "audio_processing": "Fixed gain on the first five seconds of native audio, measured with FFmpeg loudnorm input statistics",
+  "audio_gain_method": "min(target LUFS minus measured LUFS, peak ceiling minus measured true peak), then reduce fixed gain if AAC encoding exceeds the ceiling",
+  "target_integrated_lufs": -21.0,
+  "peak_limit_dbtp": -1.5,
+  "requested_gain_db": -4.01,
+  "applied_gain_db": -4.01,
+  "peak_limited": false,
+  "native_audio_first_five_seconds": {
+    "integrated_lufs": -16.99,
+    "true_peak_dbtp": 0.0,
+    "loudness_range_lu": 5.3,
+    "gate_threshold_lufs": -27.43
+  },
+  "encoded_audio_first_five_seconds": {
+    "integrated_lufs": -21.02,
+    "true_peak_dbtp": -4.04,
+    "loudness_range_lu": 5.3,
+    "gate_threshold_lufs": -31.46
+  },
+  "reference_audio_first_five_seconds": {
+    "Jack": {
+      "file": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\jack-manila-sunset\\Jack-夕阳街口.mp4",
+      "sha256": "58dd57f5badcd5dc0c7e5375e48fb6491b43ac42083e3bbe2fba7882d650c182",
+      "integrated_lufs": -20.31,
+      "true_peak_dbtp": -5.1,
+      "loudness_range_lu": 1.1,
+      "gate_threshold_lufs": -30.31
+    },
+    "Kage": {
+      "file": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge\\Kage-月下越脊.mp4",
+      "sha256": "b39db75fa9660bdd4bbfbfba62866853361c49db632cfa9b9a8c2379eea9d2e9",
+      "integrated_lufs": -20.97,
+      "true_peak_dbtp": -2.32,
+      "loudness_range_lu": 2.5,
+      "gate_threshold_lufs": -34.85
+    }
+  },
+  "encoding_attempts": [
+    {
+      "applied_gain_db": -4.01,
+      "integrated_lufs": -21.02,
+      "true_peak_dbtp": -4.04,
+      "loudness_range_lu": 5.3,
+      "gate_threshold_lufs": -31.46
+    }
+  ],
+  "full_video_and_audio_decode_passed": true,
+  "video_and_audio_timestamp_checks_passed": true,
+  "ending_equals_decoded_final_frame": true,
+  "review_artifacts": {
+    "storyboard.jpg": "4ab35296fcb51bab7066a2fab0adac59700f3a201c582198cead89e51c89e625",
+    "review.jpg": "05c9e66c9f3253064739c774af9046cab055a4c6052be7c7eceb4ba4a2b8d0f6",
+    "focus-compare.jpg": "1a6757dfb487c1b0858241b68df612811e77bc76fb919934d165561d1e419c32",
+    "last-second.jpg": "a2d228c272d4bdad7770df5d8ea8f8261fbe54945148d5ed1202439aabd57278",
+    "ending-compare.jpg": "d4c8c4ff124cbc2e60325dc479258329e7abde27fd57047ac58033e3ceed6fe0",
+    "ending.png": "cdaf65d5c0646c76027477c085b610f1faf0ba9e17a5004a6f45e058ee4455ab"
+  },
+  "review_sample_frame_indices": [
+    0,
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24,
+    27,
+    30,
+    33,
+    36,
+    39,
+    42,
+    45,
+    48,
+    51,
+    54,
+    57,
+    60,
+    63,
+    66,
+    69,
+    72,
+    75,
+    78,
+    81,
+    84,
+    87,
+    90,
+    93,
+    96,
+    99,
+    102,
+    105,
+    108,
+    111,
+    114,
+    117
+  ],
+  "focus_comparison_frame_indices": [
+    62,
+    68,
+    72,
+    80,
+    119
+  ],
+  "structural_verification": "passed",
+  "visual_review": {
+    "status": "ready_for_user_review",
+    "visual_acceptance": "pending",
+    "character": "Carmen",
+    "take": "take-b",
+    "prompt_id": "8da33b94-c924-4203-9944-63044b802c03",
+    "sha256": "21d24eb8587b509effcbd02bfc0974f155315c5ca22eb5c3382b534513cb041c",
+    "reviewed_at": "2026-11-27T23:46:19+08:00",
+    "scope": "按用户最新要求保留原半身，解除倚靠、身体移动并回眸，呈现五秒预览。",
+    "method": "主代理及独立审查代理复看原图、起镜、每三帧分镜、九张原尺寸动作帧、最后一秒取样和实际解码末帧，并对照 Jack/Kage 第62/68/72/80/119帧。",
+    "normal_speed_playback_reviewed": false,
+    "auditory_review": "pending",
+    "perceptual_audio_visual_sync_reviewed": false,
+    "observations": [
+      "约0.75–1.25秒，靠箱右臂下放、躯干直起并离开箱边，箱子逐渐退至画面左下。",
+      "红外套、金色肩章、耳环、红吊坠和腰带在抽帧中连续可辨，未发现明显肢体崩坏。",
+      "约3.5秒开始回眸，3.8–4.4秒由街景收近并渐虚至藕粉，晚于Jack/Kage的收镜节奏。",
+      "末帧人物处于画右，眼神微向画左，保留克制微笑与眼内高光。",
+      "末秒取样未见独立点头，左下钩形卷发及内孔可见，虚化后孔内背景与外侧背景相接。",
+      "旗布外形与发束在时序取样中有变化，尚未通过连续播放确认所有环境元素的自然运动。"
+    ],
+    "limitations": [
+      "1.5–3.5秒主要为轻微身体摆动和构图变化，步行跟拍感偏弱，脚步不在画内。",
+      "约3.75秒右肘再次向外屈起，4秒前臂进入画底，收向肖像时仍有一次额外摆姿。",
+      "白色衬衫领褶存在形态漂移，起镜不规则层叠褶在直立后变为较规整的深V，收镜时又变为较大的卷折。",
+      "手随动作出画，抽帧不能完整验证全部手指运动。",
+      "卷发外侧少数末梢细而毛糙，原图到生成肖像的局部轮廓仍有简化，未声称完全无误伤。",
+      "尚未完成正常速度连续观看、实际听音或声画感知同步审查。"
+    ],
+    "additional_review_artifacts": {
+      "motion-detail.jpg": "6358a2b0fcb9e593d9f0e4483e30da687b95acf1bb0589da8f37dc1c32a67947"
+    },
+    "decision": "生成结果达到可供用户判断的半身动作预览状态，用户视觉验收待定。",
+    "historical_stage": "review_snapshot_before_user_feedback"
+  },
+  "auditory_review": "pending",
+  "perceptual_audio_visual_sync_reviewed": false,
+  "visual_acceptance": "provisionally_accepted_with_remaining_issues",
+  "decoded_audio_frames": 235,
+  "decoded_audio_samples_per_channel": 240000,
+  "audio_program_samples_per_channel": 240000,
+  "aac_trailing_padding_samples": 0,
+  "audio_rms": 0.081287,
+  "audio_peak": 0.628361,
+  "source_image": "source.png",
+  "source_record": "generation/source.json",
+  "portrait_source": {
+    "portrait_prompt_id": "8f9e3011-02cf-4c01-aa4b-80ef4c5d121f",
+    "frame_index_zero_based": 16,
+    "native_frame": "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\output\\Carmen_Departure_20261127_Portrait_A\\frame_00017_.png",
+    "native_frame_sha256": "c3e0425cbe612bdde549d17100433fee103229e20c885423d4b34e4b51dc5efd",
+    "local_frame": ".godot/carmen-departure/portrait-a/frame-16.png",
+    "local_frame_sha256": "ffce72351b9ff35ab2bc016a7e1aa3503e2c437d2d67cd7482532ff68320ebd7",
+    "native_local_pixels_equal": true,
+    "accepted_expression": "用户偏好A16轻微画左侧目与自然克制微笑。",
+    "refinement_method": "Eleven manually localized scenery regions, closed-form alpha blending in a 2-pixel outer transition band, protected curl ridges and lower-hook core, defocused original-scene replacement, and a 12-pixel transition restricted to definite exterior pink background",
+    "refinement_provenance": "All preserved hair comes directly from selected A16. The prior hair-alternative candidate mistakenly treated the real lower hook as scenery. V2 restored the original hook. This v3 starts again from A16, adds the reviewed residual background triangles, and separately edits the cavity and exterior background. No hair pixels were copied from the opening or source image.",
+    "refinement_artifacts": [
+      {
+        "path": ".godot/carmen-departure/hair-alternative-v3/allowed-edit-mask.png",
+        "package_name": "allowed-edit-mask.png",
+        "sha256": "ed4b283e2bd4c75704b61d77fce06aa14035d76fb83ed4df6a20aef1fdafc82a"
+      },
+      {
+        "path": ".godot/carmen-departure/hair-alternative-v3/background-replacement-alpha.png",
+        "package_name": "background-replacement-alpha.png",
+        "sha256": "84f97ed5b3d12cf0a5832fd72c9c5c7b8787823bbdca34676e2eda4af2225440"
+      },
+      {
+        "path": ".godot/carmen-departure/hair-alternative-v3/before-after-1280.png",
+        "package_name": "before-after-1280.png",
+        "sha256": "e50687aae149ec4b1df09bbd2878f2c2252d6c7c210a62542a2b2fadcae6a34a"
+      },
+      {
+        "path": ".godot/carmen-departure/hair-alternative-v3/clean-portrait.png",
+        "package_name": "clean-portrait.png",
+        "sha256": "fec6d6ac6cd65b54d5633f70ddc446d11f1e9ae92d0c140e141ed07df869ea92"
+      },
+      {
+        "path": ".godot/carmen-departure/hair-alternative-v3/closing-candidate.png",
+        "package_name": "closing-candidate.png",
+        "sha256": "8a9ac7e553433b2b2e6d1d6237822f375e3c3ae2dbdf258cbddc51a5ed225368"
+      },
+      {
+        "path": ".godot/carmen-departure/hair-alternative-v3/curl-detail-1280.png",
+        "package_name": "curl-detail-1280.png",
+        "sha256": "1aa05d29118ad76c7bb64c2f2a5365a4e1dba74c2321101ff8ef9de387d32717"
+      },
+      {
+        "path": ".godot/carmen-departure/hair-alternative-v3/protected-strands.png",
+        "package_name": "protected-strands.png",
+        "sha256": "29ff66684af073bb6174f0044ee2301ed98cd584ebf03348f7d49c9130daa539"
+      },
+      {
+        "path": ".godot/carmen-departure/hair-alternative-v3/refinement.json",
+        "package_name": "refinement.json",
+        "sha256": "df78953afd26f1468cd5ed8401a3fa34e929f0a720a418afa4352f9c35587de1"
+      },
+      {
+        "path": ".godot/carmen-departure/refine_hair_alternative.py",
+        "package_name": "refine_hair_alternative.py",
+        "sha256": "59ff5ed0e78823bf1abc43e097b4f901fbaee762ef4690a36a425177e8fc4d9a"
+      }
+    ],
+    "crop": [
+      60,
+      0,
+      580,
+      390
+    ],
+    "resize": [
+      640,
+      480
+    ],
+    "resampling": "Pillow Lanczos",
+    "composition_decision": "Widened from the earlier [96,0,576,360] crop to include the restored lower curl and more scene space at picture left.",
+    "closing_guide_frame_indices": [
+      119
+    ],
+    "all_guide_frame_indices": [
+      0,
+      119
+    ],
+    "closing_sha256": "8a9ac7e553433b2b2e6d1d6237822f375e3c3ae2dbdf258cbddc51a5ed225368",
+    "visual_review": "Selected after full-size and enlarged review; lower curl restored, independent review found no new cuts. Original A16 soft edges and warm rim light remain."
+  },
+  "auditory_review_record": {
+    "status": "pending",
+    "sha256": "21d24eb8587b509effcbd02bfc0974f155315c5ca22eb5c3382b534513cb041c",
+    "actual_listening_reviewed": false,
+    "perceptual_audio_visual_sync_reviewed": false,
+    "technical_audio_checks_passed": true,
+    "note": "已核对完整音频解码、时长、采样数与电平，实际听音待完成。"
+  },
+  "status_history": [
+    {
+      "state": "ready_for_user_review",
+      "visual_acceptance": "pending",
+      "superseded_at": "2026-11-27T23:59:54+08:00",
+      "reason": "用户已反馈当前版本暂用并要求继续下一角色。"
+    }
+  ],
+  "user_decision": {
+    "status": "provisionally_accepted_with_remaining_issues",
+    "recorded_at": "2026-11-27T23:59:54+08:00",
+    "user_feedback_excerpt": "还行吧，先这样吧，虽然细节还有不少问题",
+    "scope": "当前Carmen短片暂用并接入选角界面，保留现有视觉限制。",
+    "sha256": "21d24eb8587b509effcbd02bfc0974f155315c5ca22eb5c3382b534513cb041c"
+  },
+  "game_integration": {
+    "file": "game-integration.json",
+    "sha256": "1fc5fa7891967e38a7b33c5f273555de6deb1bc587a25fcd4d61aa0c3202464e",
+    "checks_passed": 59,
+    "runtime_files": {
+      "character_preview/cinematic/media/carmen_intro.ogv": "635845ea401b14c7e2b4ce07b68795be0d6ece3fcdc9a6e6265387ebce12da8d",
+      "character_preview/cinematic/media/carmen_end.webp": "b1fa2f7e95ec3f15cbadd071c8cfe30f6613c9c602adba7d1a469491db8ffc03",
+      "character_preview/cinematic/media/carmen_end.webp.import": "f2ae18cc02ab7498567430ef373f796c127668d1bd50b4ef3032ee9be8a94e84",
+      "character_preview/cinematic/character_select.gd": "d467c536f484c733cf46f5b209edb9b41455e8c550e877e46ccb229d89f15672"
+    }
+  }
+}

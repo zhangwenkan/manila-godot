@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dlvy8a7igjki6"
 path.s3tc="res://.godot/imported/Ref_D19_Deck_Albedo.png-849ab2593a15fbe411cb2fe2cb0d0d53.s3tc.ctex"
+path.etc2="res://.godot/imported/Ref_D19_Deck_Albedo.png-849ab2593a15fbe411cb2fe2cb0d0d53.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/Ref_D19_Deck_Albedo.png"
-dest_files=["res://.godot/imported/Ref_D19_Deck_Albedo.png-849ab2593a15fbe411cb2fe2cb0d0d53.s3tc.ctex"]
+dest_files=["res://.godot/imported/Ref_D19_Deck_Albedo.png-849ab2593a15fbe411cb2fe2cb0d0d53.s3tc.ctex", "res://.godot/imported/Ref_D19_Deck_Albedo.png-849ab2593a15fbe411cb2fe2cb0d0d53.etc2.ctex"]
 
 [params]
 

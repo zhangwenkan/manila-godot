@@ -6,7 +6,8 @@ const CARGO := {
     "silk": {"label": "丝绸", "glyph": "绸", "color": Color("6eaaca"), "costs": [3, 4, 5]},
     "jade": {"label": "玉石", "glyph": "玉", "color": Color("76b89a"), "costs": [3, 4, 5, 5]}
 }
-const PLAYER_COLORS := [Color("d67558"), Color("5b91c0"), Color("d4b758")]
+const CHARACTER_IDS := ["Jack", "Carmen", "Lakan Bautista", "Li Yunlong", "Izefia", "Kage"]
+const PLAYER_COLORS := [Color("d67558"), Color("5b91c0"), Color("d4b758"), Color("81b991"), Color("ac8cc4")]
 const LAYOUT = preload("res://demo/tropical_harbor_3d/environment/harbor_layout.gd")
 const ROUTE = preload("res://demo/tropical_harbor_3d/fleet/harbor_route.gd")
 const LANES := LAYOUT.LANES
@@ -22,9 +23,28 @@ var next_berth := 0
 var scenic_routes := false
 
 
-func _init() -> void:
-    for i in 3:
-        players.append({"player_id": i, "character_id": "", "cash": 30, "available": 4})
+func _init(player_count: int = 4) -> void:
+    player_count = clampi(player_count, 3, 5)
+    for i in player_count:
+        players.append({"player_id": i, "character_id": CHARACTER_IDS[i], "cash": 30,
+            "available": _crew_per_player(player_count)})
+
+
+func _crew_per_player(player_count: int) -> int:
+    return 4 if player_count == 3 else 3
+
+
+func assign_character(player_id: int, character_id: String) -> void:
+    if player_id < 0 or player_id >= players.size() or character_id not in CHARACTER_IDS:
+        return
+    var seat := players[player_id]
+    if seat.character_id == character_id:
+        return
+    for other in players:
+        if other.character_id == character_id:
+            other.character_id = seat.character_id
+            break
+    seat.character_id = character_id
 
 
 func start_voyage(cargos: Array, starts: Array) -> String:
@@ -47,7 +67,7 @@ func start_voyage(cargos: Array, starts: Array) -> String:
     current_player = 0
     voyage += 1
     for player in players:
-        player.available = 4
+        player.available = _crew_per_player(players.size())
     for i in 3:
         var slots: Array[Dictionary] = []
         for index in CARGO[cargos[i]].costs.size():

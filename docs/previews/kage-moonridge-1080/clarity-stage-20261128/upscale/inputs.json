@@ -1,0 +1,22 @@
+{
+  "original": {
+    "source": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge\\Kage-月下越脊.mp4",
+    "sha256": "b39db75fa9660bdd4bbfbfba62866853361c49db632cfa9b9a8c2379eea9d2e9",
+    "frames": 120,
+    "fps": 24,
+    "size": [
+      640,
+      480
+    ]
+  },
+  "pi": {
+    "source": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\pi-h3-review\\five-second-a\\preview.mp4",
+    "sha256": "015fb73c51249da234f2ed72f9fb27faf9ced9020f0200b6c37e68bd0cc7c898",
+    "frames": 120,
+    "fps": 24,
+    "size": [
+      512,
+      288
+    ]
+  }
+}

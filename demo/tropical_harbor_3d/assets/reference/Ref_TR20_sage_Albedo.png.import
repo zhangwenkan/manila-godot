@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://gi4a808okm1w"
 path.s3tc="res://.godot/imported/Ref_TR20_sage_Albedo.png-71c737a48ef5ca92908d9ee358760ef9.s3tc.ctex"
+path.etc2="res://.godot/imported/Ref_TR20_sage_Albedo.png-71c737a48ef5ca92908d9ee358760ef9.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/Ref_TR20_sage_Albedo.png"
-dest_files=["res://.godot/imported/Ref_TR20_sage_Albedo.png-71c737a48ef5ca92908d9ee358760ef9.s3tc.ctex"]
+dest_files=["res://.godot/imported/Ref_TR20_sage_Albedo.png-71c737a48ef5ca92908d9ee358760ef9.s3tc.ctex", "res://.godot/imported/Ref_TR20_sage_Albedo.png-71c737a48ef5ca92908d9ee358760ef9.etc2.ctex"]
 
 [params]
 

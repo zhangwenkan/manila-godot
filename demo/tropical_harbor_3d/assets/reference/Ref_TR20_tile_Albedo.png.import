@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bv6y1slyxmrkk"
 path.s3tc="res://.godot/imported/Ref_TR20_tile_Albedo.png-347a25c5226fa4a8b6633fc3ca051e09.s3tc.ctex"
+path.etc2="res://.godot/imported/Ref_TR20_tile_Albedo.png-347a25c5226fa4a8b6633fc3ca051e09.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/Ref_TR20_tile_Albedo.png"
-dest_files=["res://.godot/imported/Ref_TR20_tile_Albedo.png-347a25c5226fa4a8b6633fc3ca051e09.s3tc.ctex"]
+dest_files=["res://.godot/imported/Ref_TR20_tile_Albedo.png-347a25c5226fa4a8b6633fc3ca051e09.s3tc.ctex", "res://.godot/imported/Ref_TR20_tile_Albedo.png-347a25c5226fa4a8b6633fc3ca051e09.etc2.ctex"]
 
 [params]
 

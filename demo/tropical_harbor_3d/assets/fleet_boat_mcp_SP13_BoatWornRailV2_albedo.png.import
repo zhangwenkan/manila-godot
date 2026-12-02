@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dd2w25g6pflpv"
 path.bptc="res://.godot/imported/fleet_boat_mcp_SP13_BoatWornRailV2_albedo.png-2ecfd41d0db409a7b0f04cb0649035cd.bptc.ctex"
+path.astc="res://.godot/imported/fleet_boat_mcp_SP13_BoatWornRailV2_albedo.png-2ecfd41d0db409a7b0f04cb0649035cd.astc.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/fleet_boat_mcp_SP13_BoatWornRailV2_albedo.png"
-dest_files=["res://.godot/imported/fleet_boat_mcp_SP13_BoatWornRailV2_albedo.png-2ecfd41d0db409a7b0f04cb0649035cd.bptc.ctex"]
+dest_files=["res://.godot/imported/fleet_boat_mcp_SP13_BoatWornRailV2_albedo.png-2ecfd41d0db409a7b0f04cb0649035cd.bptc.ctex", "res://.godot/imported/fleet_boat_mcp_SP13_BoatWornRailV2_albedo.png-2ecfd41d0db409a7b0f04cb0649035cd.astc.ctex"]
 
 [params]
 

@@ -1,0 +1,309 @@
+{
+  "status": "cpu_regression_passed",
+  "synthetic_only": true,
+  "checks": [
+    {
+      "case": "legacy640_summary_source_consistency",
+      "passed": true,
+      "summary": {
+        "width": 640,
+        "height": 384,
+        "frames": 124,
+        "video_shape": [
+          1,
+          24,
+          37,
+          24,
+          40
+        ],
+        "audio_shape": [
+          1,
+          32,
+          2,
+          207
+        ],
+        "conditioning_entries": 1,
+        "conditioning_shapes": [
+          [
+            1,
+            4,
+            5120
+          ]
+        ],
+        "keyframes": [
+          0,
+          119
+        ]
+      }
+    },
+    {
+      "case": "legacy640_actual_wrapper_roundtrip_cpu_exact",
+      "passed": true
+    },
+    {
+      "case": "legacy640_metadata_and_payload_roundtrip_exact",
+      "passed": true
+    },
+    {
+      "case": "legacy768_summary_source_consistency",
+      "passed": true,
+      "summary": {
+        "width": 768,
+        "height": 448,
+        "frames": 124,
+        "video_shape": [
+          1,
+          24,
+          37,
+          28,
+          48
+        ],
+        "audio_shape": [
+          1,
+          32,
+          2,
+          207
+        ],
+        "conditioning_entries": 1,
+        "conditioning_shapes": [
+          [
+            1,
+            4,
+            5120
+          ]
+        ],
+        "keyframes": [
+          0,
+          119
+        ]
+      }
+    },
+    {
+      "case": "legacy768_actual_wrapper_roundtrip_cpu_exact",
+      "passed": true
+    },
+    {
+      "case": "legacy768_metadata_and_payload_roundtrip_exact",
+      "passed": true
+    },
+    {
+      "case": "pose1280_summary_source_consistency",
+      "passed": true,
+      "summary": {
+        "width": 1280,
+        "height": 736,
+        "frames": 56,
+        "video_shape": [
+          1,
+          24,
+          17,
+          46,
+          80
+        ],
+        "audio_shape": [
+          1,
+          32,
+          2,
+          93
+        ],
+        "conditioning_entries": 1,
+        "conditioning_shapes": [
+          [
+            1,
+            4,
+            5120
+          ]
+        ],
+        "keyframes": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "pose1280_actual_wrapper_roundtrip_cpu_exact",
+      "passed": true
+    },
+    {
+      "case": "pose1280_metadata_and_payload_roundtrip_exact",
+      "passed": true
+    },
+    {
+      "case": "source_reject_length_52",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "source_reject_length_55",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "source_reject_length_124",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "source_reject_width_640",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "source_reject_height_768",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "source_reject_wrong_guide_index",
+      "passed": true,
+      "rejected": "Source guide chain disagrees with H3 payload keyframes"
+    },
+    {
+      "case": "source_reject_bypassed_guide",
+      "passed": true,
+      "rejected": "Source guide chain disagrees with H3 payload keyframes"
+    },
+    {
+      "case": "source_reject_guide_cycle",
+      "passed": true,
+      "rejected": "Unexpected or cyclic guide chain"
+    },
+    {
+      "case": "source_reject_wrong_latent_port",
+      "passed": true,
+      "rejected": "Guide latent must come from the same H3 reference node"
+    },
+    {
+      "case": "source_reject_no_saver",
+      "passed": true,
+      "rejected": "Source graph must contain exactly one encoded-cache saver"
+    },
+    {
+      "case": "source_reject_ambiguous_saver",
+      "passed": true,
+      "rejected": "Source graph must contain exactly one encoded-cache saver"
+    },
+    {
+      "case": "source_reject_missing_prompt",
+      "passed": true,
+      "rejected": "Missing source encoding graph"
+    },
+    {
+      "case": "payload_reject_unreviewed_56_spatial_size",
+      "passed": true,
+      "rejected": "Unsupported H3 video profile; expected 124 frames or reviewed 1280x736/56 pose"
+    },
+    {
+      "case": "payload_reject_mixed_audio_profile",
+      "passed": true,
+      "rejected": "Audio shape disagrees with the approved H3 video profile"
+    },
+    {
+      "case": "payload_reject_unreviewed_temporal_length",
+      "passed": true,
+      "rejected": "Unsupported H3 video profile; expected 124 frames or reviewed 1280x736/56 pose"
+    },
+    {
+      "case": "payload_reject_pose_closing_guide",
+      "passed": true,
+      "rejected": "Expected reviewed H3 keyframes [0]"
+    },
+    {
+      "case": "payload_reject_non_dict_guide",
+      "passed": true,
+      "rejected": "Expected reviewed H3 keyframes [0]"
+    },
+    {
+      "case": "legacy_reject_missing_closing_guide",
+      "passed": true,
+      "rejected": "Expected reviewed H3 keyframes [0, 119]"
+    },
+    {
+      "case": "legacy_reject_silently_rounded_120",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "load_wrapper_reject_wrong_summary",
+      "passed": true,
+      "rejected": "H3 manifest summary disagrees with tensor payload"
+    },
+    {
+      "case": "load_wrapper_reject_bad_source_sha",
+      "passed": true,
+      "rejected": "Encoded source prompt SHA256 mismatch"
+    },
+    {
+      "case": "load_wrapper_reject_source52_with_recomputed_sha",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "load_wrapper_reject_missing_data_only_marker",
+      "passed": true,
+      "rejected": "Cache must declare data-only serialization"
+    },
+    {
+      "case": "save_wrapper_reject_source52",
+      "passed": true,
+      "rejected": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "case": "rejected_save_produced_no_bundle",
+      "passed": true
+    },
+    {
+      "case": "serializer_still_rejects_model_objects",
+      "passed": true,
+      "rejected": "Unsupported cache object builtins.object; model/hooks/unknown objects are never serialized"
+    },
+    {
+      "case": "serializer_still_rejects_nan",
+      "passed": true,
+      "rejected": "Tensor contains NaN or Infinity"
+    },
+    {
+      "case": "serializer_still_rejects_path_escape",
+      "passed": true,
+      "rejected": "Unsafe cache path or extension"
+    },
+    {
+      "case": "serializer_still_rejects_manifest_sha",
+      "passed": true,
+      "rejected": "Cache manifest SHA256 mismatch"
+    }
+  ],
+  "check_count": 38,
+  "fixtures": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\staged-b\\pose-cache-cpu-20261128-195432-932101\\synthetic-output",
+  "actual_models_loaded": false,
+  "service_started": false,
+  "gpu_calls": false,
+  "job_submitted": false,
+  "profile56": {
+    "width": 1280,
+    "height": 736,
+    "frames": 56,
+    "duration_seconds": 2.3333333333333335,
+    "video": [
+      1,
+      24,
+      17,
+      46,
+      80
+    ],
+    "audio": [
+      1,
+      32,
+      2,
+      93
+    ],
+    "guide_frames": [
+      0
+    ]
+  },
+  "legacy124": "Prior positive 32-multiple spatial contract and [0,119] guides retained",
+  "source_files": {
+    "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\custom_nodes\\clarity_h3_cache\\cache_format.py": "ea212a83155bfcd6510d11d3b76074deaf11ad4e5a540b9307de1b6eeab0fcae",
+    "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\custom_nodes\\clarity_h3_cache\\__init__.py": "f3e7f34a19a3c471cb5ff527c668cb6c8f150f7f4c3e17c3e82bf713a6ddb48f",
+    "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\staged-b\\audit_pose_cache_cpu.py": "945d6cef2fe0cf16c31e860e8c06f888490f45f8a321c6cd919d0a4413dcbd2b"
+  }
+}

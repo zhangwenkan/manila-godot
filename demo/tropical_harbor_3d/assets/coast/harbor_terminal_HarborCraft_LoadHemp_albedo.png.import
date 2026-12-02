@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://b85axb0mytmwt"
 path.s3tc="res://.godot/imported/harbor_terminal_HarborCraft_LoadHemp_albedo.png-b1a1a43023c8171bd59007e6c1062fc6.s3tc.ctex"
+path.etc2="res://.godot/imported/harbor_terminal_HarborCraft_LoadHemp_albedo.png-b1a1a43023c8171bd59007e6c1062fc6.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/coast/harbor_terminal_HarborCraft_LoadHemp_albedo.png"
-dest_files=["res://.godot/imported/harbor_terminal_HarborCraft_LoadHemp_albedo.png-b1a1a43023c8171bd59007e6c1062fc6.s3tc.ctex"]
+dest_files=["res://.godot/imported/harbor_terminal_HarborCraft_LoadHemp_albedo.png-b1a1a43023c8171bd59007e6c1062fc6.s3tc.ctex", "res://.godot/imported/harbor_terminal_HarborCraft_LoadHemp_albedo.png-b1a1a43023c8171bd59007e6c1062fc6.etc2.ctex"]
 
 [params]
 

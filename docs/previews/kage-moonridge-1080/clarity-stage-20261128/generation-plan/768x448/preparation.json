@@ -1,0 +1,87 @@
+{
+  "status": "prepared_unsubmitted",
+  "native": [
+    768,
+    448,
+    124,
+    24
+  ],
+  "delivery_before_superresolution": [
+    768,
+    432,
+    120,
+    24
+  ],
+  "delivery": [
+    1920,
+    1080,
+    120,
+    24
+  ],
+  "crop_xywh": [
+    0,
+    8,
+    768,
+    432
+  ],
+  "temporal_splices": 0,
+  "preserved_seed": 11270431,
+  "preserved_steps": 8,
+  "memory_feasibility": "untested; area comparison is not a memory guarantee",
+  "pixel_area_vs_old_640x480": 1.12,
+  "expected_latent_shapes": {
+    "video": [
+      1,
+      24,
+      37,
+      28,
+      48
+    ],
+    "audio": [
+      1,
+      32,
+      2,
+      207
+    ]
+  },
+  "model_and_sampler_checks": {
+    "node_count": 18,
+    "links_checked": 23,
+    "static_links_valid": true
+  },
+  "source_graph_sha256": "89b6b66b93d04619cd92e1368abd8bb1ed96e884107f7b25412fb74b2a8c322d",
+  "upload_map": {
+    "Kage_Clarity_20261128_768x448_A_opening.png": {
+      "local_path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\768x448\\Kage_Clarity_20261128_768x448_A_opening.png",
+      "sha256": "d7ca5fb2e1cad7e65f522635b76ae8c2366399037ca3f19c0ba4e63eb0dc5e83"
+    },
+    "Kage_Clarity_20261128_768x448_A_closing.png": {
+      "local_path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\768x448\\Kage_Clarity_20261128_768x448_A_closing.png",
+      "sha256": "57aaa154838fd588a4f69c9247999e70f335f3b3dc06d0abca0a78c714e60bb3"
+    },
+    "Kage_Clarity_20261128_768x448_A_identity.png": {
+      "local_path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\768x448\\Kage_Clarity_20261128_768x448_A_identity.png",
+      "sha256": "43236a54aef60a3b1f23412b06ef544e9174b456ae9726f544ebacce7f5a75d5"
+    }
+  },
+  "opening_original_crop_xyxy": [
+    0,
+    4,
+    1920,
+    1084
+  ],
+  "closing_original_crop_xyxy": [
+    440,
+    20,
+    1784,
+    776
+  ],
+  "reference_transform": "crop original pixels, Lanczos resize, edge-extension only in discarded top/bottom guard; no AI generation or sharpening",
+  "no_live_actions": [
+    "no service started",
+    "no prompt submitted",
+    "no model loaded or downloaded",
+    "no input-directory copy",
+    "no old reference overwritten"
+  ]
+}

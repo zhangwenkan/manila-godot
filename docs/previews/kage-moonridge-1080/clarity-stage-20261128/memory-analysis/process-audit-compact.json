@@ -1,0 +1,804 @@
+{
+  "time": "2026-11-28T19:18:17.690880+08:00",
+  "available_ram_gib": 22.122,
+  "process_count": 328,
+  "rss_note": "Name aggregates sum working sets and may double-count shared pages; these are not guaranteed reclaimable physical RAM. Command lines are omitted or truncated for browser children and inline inspectors.",
+  "aggregate_top": [
+    {
+      "name": "ChatGPT.exe",
+      "count": 11,
+      "rss_mib": 1598.79
+    },
+    {
+      "name": "svchost.exe",
+      "count": 89,
+      "rss_mib": 1478.54
+    },
+    {
+      "name": "chrome.exe",
+      "count": 12,
+      "rss_mib": 1100.84
+    },
+    {
+      "name": "codex.exe",
+      "count": 6,
+      "rss_mib": 606.08
+    },
+    {
+      "name": "msedgewebview2.exe",
+      "count": 14,
+      "rss_mib": 409.22
+    },
+    {
+      "name": "node.exe",
+      "count": 8,
+      "rss_mib": 364.81
+    },
+    {
+      "name": "explorer.exe",
+      "count": 1,
+      "rss_mib": 247.08
+    },
+    {
+      "name": "conhost.exe",
+      "count": 27,
+      "rss_mib": 188.41
+    },
+    {
+      "name": "SystemSettings.exe",
+      "count": 1,
+      "rss_mib": 183.01
+    },
+    {
+      "name": "msedge.exe",
+      "count": 7,
+      "rss_mib": 181.27
+    },
+    {
+      "name": "WebViewHost.exe",
+      "count": 5,
+      "rss_mib": 163.69
+    },
+    {
+      "name": "node_repl.exe",
+      "count": 10,
+      "rss_mib": 148.57
+    },
+    {
+      "name": "StartMenuExperienceHost.exe",
+      "count": 1,
+      "rss_mib": 128.68
+    },
+    {
+      "name": "(unknown)",
+      "count": 1,
+      "rss_mib": 109.3
+    },
+    {
+      "name": "ApplicationFrameHost.exe",
+      "count": 1,
+      "rss_mib": 108.67
+    },
+    {
+      "name": "python.exe",
+      "count": 6,
+      "rss_mib": 99.21
+    },
+    {
+      "name": "360tray.exe",
+      "count": 1,
+      "rss_mib": 97.82
+    },
+    {
+      "name": "pwsh.exe",
+      "count": 1,
+      "rss_mib": 88.17
+    },
+    {
+      "name": "RuntimeBroker.exe",
+      "count": 4,
+      "rss_mib": 86.84
+    },
+    {
+      "name": "webwallpaper32.exe",
+      "count": 5,
+      "rss_mib": 78.07
+    },
+    {
+      "name": "WmiPrvSE.exe",
+      "count": 4,
+      "rss_mib": 77.44
+    },
+    {
+      "name": "dwm.exe",
+      "count": 1,
+      "rss_mib": 76.55
+    },
+    {
+      "name": "CrossDeviceService.exe",
+      "count": 1,
+      "rss_mib": 65.48
+    },
+    {
+      "name": "codex-command-runner.exe",
+      "count": 5,
+      "rss_mib": 60.23
+    },
+    {
+      "name": "GCUService.exe",
+      "count": 1,
+      "rss_mib": 55.94
+    },
+    {
+      "name": "SOGOUSmartAssistant.exe",
+      "count": 3,
+      "rss_mib": 53.45
+    },
+    {
+      "name": "taskhostw.exe",
+      "count": 2,
+      "rss_mib": 51.06
+    },
+    {
+      "name": "codex-computer-use.exe",
+      "count": 1,
+      "rss_mib": 50.52
+    },
+    {
+      "name": "360rp.exe",
+      "count": 1,
+      "rss_mib": 45.32
+    },
+    {
+      "name": "SenaryAudioApp.exe",
+      "count": 1,
+      "rss_mib": 44.62
+    },
+    {
+      "name": "codex-computer-use-swift.exe",
+      "count": 1,
+      "rss_mib": 43.41
+    },
+    {
+      "name": "CrossDeviceResume.exe",
+      "count": 1,
+      "rss_mib": 43.08
+    },
+    {
+      "name": "sihost.exe",
+      "count": 1,
+      "rss_mib": 41.82
+    },
+    {
+      "name": "Rainmeter.exe",
+      "count": 1,
+      "rss_mib": 40.09
+    },
+    {
+      "name": "ShellHost.exe",
+      "count": 1,
+      "rss_mib": 39.88
+    },
+    {
+      "name": "vivoSyncService.exe",
+      "count": 1,
+      "rss_mib": 36.75
+    },
+    {
+      "name": "AlibabaProtect.exe",
+      "count": 1,
+      "rss_mib": 35.5
+    },
+    {
+      "name": "ZhuDongFangYu.exe",
+      "count": 1,
+      "rss_mib": 34.92
+    },
+    {
+      "name": "NahimicService.exe",
+      "count": 1,
+      "rss_mib": 34.5
+    },
+    {
+      "name": "lsass.exe",
+      "count": 1,
+      "rss_mib": 34.07
+    }
+  ],
+  "selected": [
+    {
+      "pid": 18980,
+      "ppid": 20856,
+      "name": "chrome.exe",
+      "rss_mib": 475.94,
+      "created": "2026-11-28T17:40:09.117691+08:00",
+      "exe": "D:\\Google\\Chrome\\Application\\chrome.exe",
+      "parent_name": "chrome.exe",
+      "cmdline_available": false,
+      "main_process": false,
+      "cmdline": null
+    },
+    {
+      "pid": 20856,
+      "ppid": 14872,
+      "name": "chrome.exe",
+      "rss_mib": 167.39,
+      "created": "2026-11-28T17:40:08.413288+08:00",
+      "exe": "D:\\Google\\Chrome\\Application\\chrome.exe",
+      "parent_name": "Nexus.exe",
+      "cmdline_available": true,
+      "main_process": true,
+      "cmdline": "D:\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "pid": 21392,
+      "ppid": 20856,
+      "name": "chrome.exe",
+      "rss_mib": 128.77,
+      "created": "2026-11-28T17:40:09.270206+08:00",
+      "exe": "D:\\Google\\Chrome\\Application\\chrome.exe",
+      "parent_name": "chrome.exe",
+      "cmdline_available": false,
+      "main_process": false,
+      "cmdline": null
+    },
+    {
+      "pid": 19688,
+      "ppid": 17476,
+      "name": "msedgewebview2.exe",
+      "rss_mib": 86.57,
+      "created": "2026-11-28T17:38:55.564970+08:00",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.45\\msedgewebview2.exe",
+      "parent_name": "msedgewebview2.exe",
+      "cmdline_available": false,
+      "main_process": false,
+      "cmdline": null
+    },
+    {
+      "pid": 21016,
+      "ppid": 20856,
+      "name": "chrome.exe",
+      "rss_mib": 79.09,
+      "created": "2026-11-28T17:40:09.266754+08:00",
+      "exe": "D:\\Google\\Chrome\\Application\\chrome.exe",
+      "parent_name": "chrome.exe",
+      "cmdline_available": false,
+      "main_process": false,
+      "cmdline": null
+    },
+    {
+      "pid": 16104,
+      "ppid": 7692,
+      "name": "msedge.exe",
+      "rss_mib": 71.02,
+      "created": "2026-11-28T17:38:39.193307+08:00",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "parent_name": "explorer.exe",
+      "cmdline_available": true,
+      "main_process": true,
+      "cmdline": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe --no-startup-window --win-session-start"
+    },
+    {
+      "pid": 21420,
+      "ppid": 20856,
+      "name": "chrome.exe",
+      "rss_mib": 59.85,
+      "created": "2026-11-28T17:40:09.265501+08:00",
+      "exe": "D:\\Google\\Chrome\\Application\\chrome.exe",
+      "parent_name": "chrome.exe",
+      "cmdline_available": false,
+      "main_process": false,
+      "cmdline": null
+    },
+    {
+      "pid": 8596,
+      "ppid": 464,
+      "name": "python.exe",
+      "rss_mib": 58.78,
+      "created": "2026-11-28T18:50:23.523728+08:00",
+      "exe": "C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\python\\python.exe",
+      "parent_name": "python.exe",
+      "cmdline_available": true,
+      "cmdline": "C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\python\\python.exe C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\mcp-for-blender.exe"
+    },
+    {
+      "pid": 20908,
+      "ppid": 20856,
+      "name": "chrome.exe",
+      "rss_mib": 54.34,
+      "created": "2026-11-28T17:40:09.167488+08:00",
+      "exe": "D:\\Google\\Chrome\\Application\\chrome.exe",
+      "parent_name": "chrome.exe",
+      "cmdline_available": true,
+      "main_process": false,
+      "cmdline": "[child args omitted]"
+    },
+    {
+      "pid": 11592,
+      "ppid": 11352,
+      "name": "msedgewebview2.exe",
+      "rss_mib": 45.94,
+      "created": "2026-11-28T17:38:24.126412+08:00",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.45\\msedgewebview2.exe",
+      "parent_name": "msedgewebview2.exe",
+      "cmdline_available": true,
+      "main_process": false,
+      "cmdline": "[child args omitted]"
+    },
+    {
+      "pid": 19968,
+      "ppid": 17476,
+      "name": "msedgewebview2.exe",
+      "rss_mib": 43.11,
+      "created": "2026-11-28T17:38:55.756512+08:00",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.45\\msedgewebview2.exe",
+      "parent_name": "msedgewebview2.exe",
+      "cmdline_available": false,
+      "main_process": false,
+      "cmdline": null
+    },
+    {
+      "pid": 17492,
+      "ppid": 7692,
+      "name": "Rainmeter.exe",
+      "rss_mib": 40.09,
+      "created": "2026-11-28T17:38:45.152076+08:00",
+      "exe": "C:\\Program Files\\Rainmeter\\Rainmeter.exe",
+      "parent_name": "explorer.exe",
+      "cmdline_available": true,
+      "cmdline": "C:\\Program Files\\Rainmeter\\Rainmeter.exe"
+    },
+    {
+      "pid": 19540,
+      "ppid": 17476,
+      "name": "msedgewebview2.exe",
+      "rss_mib": 39.43,
+      "created": "2026-11-28T17:38:55.487452+08:00",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.45\\msedgewebview2.exe",
+      "parent_name": "msedgewebview2.exe",
+      "cmdline_available": true,
+      "main_process": false,
+      "cmdline": "[child args omitted]"
+    },
+    {
+      "pid": 11352,
+      "ppid": 9556,
+      "name": "msedgewebview2.exe",
+      "rss_mib": 33.06,
+      "created": "2026-11-28T17:38:23.753375+08:00",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.45\\msedgewebview2.exe",
+      "parent_name": "SearchHost.exe",
+      "cmdline_available": true,
+      "main_process": true,
+      "cmdline": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.45\\msedgewebview2.exe --embedded-browser-webview=1 --webview-exe-name=SearchHost.exe --webview-exe-version=2609.12000.100.0 --user-data-dir=C:\\Users\\derwyn king\\AppData\\Local\\Packages\\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\\LocalState\\EBWebView --noerrdialogs --disable-features=msSmartScreenProtection --edge-webview-enable-mojo-ipcz --enable-features=msEdgeFluentOverlayScrollbar --user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; Cortana 1.18.9.23723; 10.0.0.0.26300.9974) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36 Edge/18.26300 IsWebView2/True (WebView2Version 158.0.4370.45) --lang=zh-Hans-CN --mojo-named-platform-channel-pipe=9556.11344.16584895916925896773 /pfhostedapp:46a1ed6f009e97690a9c7e56342ec94be0d1fd71"
+    },
+    {
+      "pid": 17476,
+      "ppid": 18756,
+      "name": "msedgewebview2.exe",
+      "rss_mib": 30.51,
+      "created": "2026-11-28T17:38:55.192265+08:00",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.45\\msedgewebview2.exe",
+      "parent_name": "MMReminder.exe",
+      "cmdline_available": true,
+      "main_process": true,
+      "cmdline": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.45\\msedgewebview2.exe --embedded-browser-webview=1 --webview-exe-name=MMReminder.exe --webview-exe-version=3.0.3.1021 --user-data-dir=C:\\Users\\derwyn king\\AppData\\Local\\YLH\\1215023543\\EBWebView --noerrdialogs --embedded-browser-webview-dpi-awareness=0 --allow-file-access-from-files --disable-web-security --mojo-named-platform-channel-pipe=18756.16864.12880822669329093961 /pfhostedapp:d314f984fa8618148d68ef1060fc9d0d0af4973b"
+    },
+    {
+      "pid": 23640,
+      "ppid": 20856,
+      "name": "chrome.exe",
+      "rss_mib": 30.36,
+      "created": "2026-11-28T19:06:32.851054+08:00",
+      "exe": "D:\\Google\\Chrome\\Application\\chrome.exe",
+      "parent_name": "chrome.exe",
+      "cmdline_available": false,
+      "main_process": false,
+      "cmdline": null
+    },
+    {
+      "pid": 15432,
+      "ppid": 16104,
+      "name": "msedge.exe",
+      "rss_mib": 27.22,
+      "created": "2026-11-28T17:38:39.515675+08:00",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "parent_name": "msedge.exe",
+      "cmdline_available": true,
+      "main_process": false,
+      "cmdline": "[child args omitted]"
+    },
+    {
+      "pid": 21480,
+      "ppid": 20856,
+      "name": "chrome.exe",
+      "rss_mib": 26.88,
+      "created": "2026-11-28T17:40:09.268223+08:00",
+      "exe": "D:\\Google\\Chrome\\Application\\chrome.exe",
+      "parent_name": "chrome.exe",
+      "cmdline_available": false,
+      "main_process": false,
+      "cmdline": null
+    },
+    {
+      "pid": 2384,
+      "ppid": 16104,
+      "name": "msedge.exe",
+      "rss_mib": 26.32,
+      "created": "2026-11-28T17:39:39.503797+08:00",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "parent_name": "msedge.exe",
+      "cmdline_available": true,
+      "main_process": false,
+      "cmdline": "[child args omitted]"
+    },
+    {
+      "pid": 23220,
+      "ppid": 20856,
+      "name": "chrome.exe",
+      "rss_mib": 25.3,
+      "created": "2026-11-28T17:40:12.958616+08:00",
+      "exe": "D:\\Google\\Chrome\\Application\\chrome.exe",
+      "parent_name": "chrome.exe",
+      "cmdline_available": false,
+      "main_process": false,
+      "cmdline": null
+    },
+    {
+      "pid": 19984,
+      "ppid": 17476,
+      "name": "msedgewebview2.exe",
+      "rss_mib": 24.36,
+      "created": "2026-11-28T17:38:55.760363+08:00",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.45\\msedgewebview2.exe",
+      "parent_name": "msedgewebview2.exe",
+      "cmdline_available": false,
+      "main_process": false,
+      "cmdline": null
+    },
+    {
+      "pid": 4516,
+      "ppid": 20856,
+      "name": "chrome.exe",
+      "rss_mib": 22.83,
+      "created": "2026-11-28T17:40:09.203339+08:00",
+      "exe": "D:\\Google\\Chrome\\Application\\chrome.exe",
+      "parent_name": "chrome.exe",
+      "cmdline_available": false,
+      "main_process": false,
+      "cmdline": null
+    },
+    {
+      "pid": 19572,
+      "ppid": 17476,
+      "name": "msedgewebview2.exe",
+      "rss_mib": 22.38,
+      "created": "2026-11-28T17:38:55.514278+08:00",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.45\\msedgewebview2.exe",
+      "parent_name": "msedgewebview2.exe",
+      "cmdline_available": false,
+      "main_process": false,
+      "cmdline": null
+    },
+    {
+      "pid": 13876,
+      "ppid": 16104,
+      "name": "msedge.exe",
+      "rss_mib": 21.82,
+      "created": "2026-11-28T17:38:39.629064+08:00",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "parent_name": "msedge.exe",
+      "cmdline_available": false,
+      "main_process": false,
+      "cmdline": null
+    },
+    {
+      "pid": 18756,
+      "ppid": 2828,
+      "name": "MMReminder.exe",
+      "rss_mib": 21.11,
+      "created": "2026-11-28T17:38:54.685567+08:00",
+      "exe": "D:\\360杀毒\\360safe\\mobilemgr\\MMReminder.exe",
+      "parent_name": "360MobileMgr.exe",
+      "cmdline_available": true,
+      "cmdline": "D:\\360杀毒\\360safe\\mobilemgr\\MMReminder.exe -popupad --act=pullad --from=MMGR"
+    },
+    {
+      "pid": 14544,
+      "ppid": 15072,
+      "name": "webwallpaper32.exe",
+      "rss_mib": 18.3,
+      "created": "2026-11-28T17:38:35.541435+08:00",
+      "exe": "D:\\Wallpaper Engine\\bin\\webwallpaper32.exe",
+      "parent_name": "webwallpaper32.exe",
+      "cmdline_available": true,
+      "cmdline": "D:\\Wallpaper Engine\\bin\\webwallpaper32.exe --type=renderer --log-severity=error --user-data-dir=C:\\Users\\derwyn king\\AppData\\Local\\CEF\\User Data --no-sandbox --autoplay-policy=no-user-gesture-required --disable-background-timer-throttling --disable-breakpad --disable-background-media-suspend --force-device-scale-factor=1 --log-file=D:\\Wallpaper Engine\\bin\\debug.log --lang=en-US --device-scale-factor=1 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=5 --launch-time-ticks=36805533 --mojo-platform-channel-handle=2948 --field-trial-handle=2304,i,2293383864410923101,14883216367343626752,131072 --disable-features=HardwareMediaKeyHandling,IsolateOrigins,RendererCodeIntegrityEnabled,WebContentsOcclusion,site-per-process /prefetch:1"
+    },
+    {
+      "pid": 13600,
+      "ppid": 4048,
+      "name": "python.exe",
+      "rss_mib": 17.98,
+      "created": "2026-11-28T18:19:00.758575+08:00",
+      "exe": "C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\python\\python.exe",
+      "parent_name": "python.exe",
+      "cmdline_available": true,
+      "cmdline": "C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\python\\python.exe C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\mcp-for-blender.exe"
+    },
+    {
+      "pid": 15232,
+      "ppid": 15072,
+      "name": "webwallpaper32.exe",
+      "rss_mib": 17.72,
+      "created": "2026-11-28T17:38:35.431921+08:00",
+      "exe": "D:\\Wallpaper Engine\\bin\\webwallpaper32.exe",
+      "parent_name": "webwallpaper32.exe",
+      "cmdline_available": true,
+      "cmdline": "D:\\Wallpaper Engine\\bin\\webwallpaper32.exe --type=gpu-process --no-sandbox --disable-breakpad --log-severity=error --lang=en-US --user-data-dir=C:\\Users\\derwyn king\\AppData\\Local\\CEF\\User Data --gpu-preferences=UAAAAAAAAADgACAYAAAAAAAAAAAAAAAAAABgAAAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEgAAAAAAAAASAAAAAAAAAAYAAAAAgAAABAAAAAAAAAAGAAAAAAAAAAQAAAAAAAAAAAAAAAOAAAAEAAAAAAAAAABAAAADgAAAAgAAAAAAAAACAAAAAAAAAA= --log-file=D:\\Wallpaper Engine\\bin\\debug.log --mojo-platform-channel-handle=2332 --field-trial-handle=2304,i,2293383864410923101,14883216367343626752,131072 --disable-features=HardwareMediaKeyHandling,IsolateOrigins,RendererCodeIntegrityEnabled,WebContentsOcclusion,site-per-process /prefetch:2"
+    },
+    {
+      "pid": 11652,
+      "ppid": 11352,
+      "name": "msedgewebview2.exe",
+      "rss_mib": 17.51,
+      "created": "2026-11-28T17:38:24.164268+08:00",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.45\\msedgewebview2.exe",
+      "parent_name": "msedgewebview2.exe",
+      "cmdline_available": false,
+      "main_process": false,
+      "cmdline": null
+    },
+    {
+      "pid": 15004,
+      "ppid": 7692,
+      "name": "wallpaper32.exe",
+      "rss_mib": 17.34,
+      "created": "2026-11-28T17:38:34.812615+08:00",
+      "exe": "D:\\Wallpaper Engine\\wallpaper32.exe",
+      "parent_name": "explorer.exe",
+      "cmdline_available": true,
+      "cmdline": "D:\\Wallpaper Engine\\wallpaper32.exe -silent"
+    },
+    {
+      "pid": 15408,
+      "ppid": 16104,
+      "name": "msedge.exe",
+      "rss_mib": 17.28,
+      "created": "2026-11-28T17:38:39.513214+08:00",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "parent_name": "msedge.exe",
+      "cmdline_available": false,
+      "main_process": false,
+      "cmdline": null
+    },
+    {
+      "pid": 20544,
+      "ppid": 20856,
+      "name": "chrome.exe",
+      "rss_mib": 16.48,
+      "created": "2026-11-28T17:40:08.591415+08:00",
+      "exe": "D:\\Google\\Chrome\\Application\\chrome.exe",
+      "parent_name": "chrome.exe",
+      "cmdline_available": true,
+      "main_process": false,
+      "cmdline": "[child args omitted]"
+    },
+    {
+      "pid": 15072,
+      "ppid": 15004,
+      "name": "webwallpaper32.exe",
+      "rss_mib": 15.71,
+      "created": "2026-11-28T17:38:34.994960+08:00",
+      "exe": "D:\\Wallpaper Engine\\bin\\webwallpaper32.exe",
+      "parent_name": "wallpaper32.exe",
+      "cmdline_available": true,
+      "cmdline": "webwallpaper32.exe -parentprocess 15004 -messagehandler WPEWebIpcHandler0 -parenthwnd 66870 -mainwelaunch -cacheId monitor0 -loglevel 1 -useLayeredWindow"
+    },
+    {
+      "pid": 22268,
+      "ppid": 22136,
+      "name": "xl_ext_chrome.exe",
+      "rss_mib": 15.66,
+      "created": "2026-11-28T17:40:09.801992+08:00",
+      "exe": "D:\\迅雷12绿色版\\Thunder\\Program\\xl_ext_chrome.exe",
+      "parent_name": "cmd.exe",
+      "cmdline_available": true,
+      "cmdline": "D:\\迅雷12绿色版\\Thunder\\Program\\xl_ext_chrome.exe chrome-extension://ncennffkjdiamlpmcbajkmaiiiddgioo/ --parent-window=0"
+    },
+    {
+      "pid": 19528,
+      "ppid": 17476,
+      "name": "msedgewebview2.exe",
+      "rss_mib": 15.46,
+      "created": "2026-11-28T17:38:55.483264+08:00",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.45\\msedgewebview2.exe",
+      "parent_name": "msedgewebview2.exe",
+      "cmdline_available": false,
+      "main_process": false,
+      "cmdline": null
+    },
+    {
+      "pid": 12068,
+      "ppid": 17476,
+      "name": "msedgewebview2.exe",
+      "rss_mib": 15.12,
+      "created": "2026-11-28T17:38:55.223161+08:00",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.45\\msedgewebview2.exe",
+      "parent_name": "msedgewebview2.exe",
+      "cmdline_available": true,
+      "main_process": false,
+      "cmdline": "[child args omitted]"
+    },
+    {
+      "pid": 11600,
+      "ppid": 11352,
+      "name": "msedgewebview2.exe",
+      "rss_mib": 14.72,
+      "created": "2026-11-28T17:38:24.127506+08:00",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.45\\msedgewebview2.exe",
+      "parent_name": "msedgewebview2.exe",
+      "cmdline_available": false,
+      "main_process": false,
+      "cmdline": null
+    },
+    {
+      "pid": 15300,
+      "ppid": 15072,
+      "name": "webwallpaper32.exe",
+      "rss_mib": 14.01,
+      "created": "2026-11-28T17:38:35.490592+08:00",
+      "exe": "D:\\Wallpaper Engine\\bin\\webwallpaper32.exe",
+      "parent_name": "webwallpaper32.exe",
+      "cmdline_available": true,
+      "cmdline": "D:\\Wallpaper Engine\\bin\\webwallpaper32.exe --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --no-sandbox --disable-test-root-certs --log-severity=error --lang=en-US --user-data-dir=C:\\Users\\derwyn king\\AppData\\Local\\CEF\\User Data --log-file=D:\\Wallpaper Engine\\bin\\debug.log --mojo-platform-channel-handle=2732 --field-trial-handle=2304,i,2293383864410923101,14883216367343626752,131072 --disable-features=HardwareMediaKeyHandling,IsolateOrigins,RendererCodeIntegrityEnabled,WebContentsOcclusion,site-per-process /prefetch:8"
+    },
+    {
+      "pid": 13816,
+      "ppid": 20856,
+      "name": "chrome.exe",
+      "rss_mib": 13.61,
+      "created": "2026-11-28T17:40:55.083770+08:00",
+      "exe": "D:\\Google\\Chrome\\Application\\chrome.exe",
+      "parent_name": "chrome.exe",
+      "cmdline_available": true,
+      "main_process": false,
+      "cmdline": "[child args omitted]"
+    },
+    {
+      "pid": 11380,
+      "ppid": 11352,
+      "name": "msedgewebview2.exe",
+      "rss_mib": 13.41,
+      "created": "2026-11-28T17:38:23.818103+08:00",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.45\\msedgewebview2.exe",
+      "parent_name": "msedgewebview2.exe",
+      "cmdline_available": true,
+      "main_process": false,
+      "cmdline": "[child args omitted]"
+    },
+    {
+      "pid": 15288,
+      "ppid": 15072,
+      "name": "webwallpaper32.exe",
+      "rss_mib": 12.33,
+      "created": "2026-11-28T17:38:35.487447+08:00",
+      "exe": "D:\\Wallpaper Engine\\bin\\webwallpaper32.exe",
+      "parent_name": "webwallpaper32.exe",
+      "cmdline_available": true,
+      "cmdline": "D:\\Wallpaper Engine\\bin\\webwallpaper32.exe --type=utility --utility-sub-type=storage.mojom.StorageService --lang=en-US --service-sandbox-type=utility --no-sandbox --disable-test-root-certs --log-severity=error --lang=en-US --user-data-dir=C:\\Users\\derwyn king\\AppData\\Local\\CEF\\User Data --log-file=D:\\Wallpaper Engine\\bin\\debug.log --mojo-platform-channel-handle=2672 --field-trial-handle=2304,i,2293383864410923101,14883216367343626752,131072 --disable-features=HardwareMediaKeyHandling,IsolateOrigins,RendererCodeIntegrityEnabled,WebContentsOcclusion,site-per-process /prefetch:8"
+    },
+    {
+      "pid": 24240,
+      "ppid": 22788,
+      "name": "python.exe",
+      "rss_mib": 12.05,
+      "created": "2026-11-28T17:41:09.262447+08:00",
+      "exe": "C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\python\\python.exe",
+      "parent_name": "python.exe",
+      "cmdline_available": true,
+      "cmdline": "C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\python\\python.exe C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\mcp-for-blender.exe"
+    },
+    {
+      "pid": 16160,
+      "ppid": 16104,
+      "name": "msedge.exe",
+      "rss_mib": 11.56,
+      "created": "2026-11-28T17:38:39.273481+08:00",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "parent_name": "msedge.exe",
+      "cmdline_available": true,
+      "main_process": false,
+      "cmdline": "[child args omitted]"
+    },
+    {
+      "pid": 11808,
+      "ppid": 11352,
+      "name": "msedgewebview2.exe",
+      "rss_mib": 7.64,
+      "created": "2026-11-28T17:38:24.234055+08:00",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.45\\msedgewebview2.exe",
+      "parent_name": "msedgewebview2.exe",
+      "cmdline_available": false,
+      "main_process": false,
+      "cmdline": null
+    },
+    {
+      "pid": 15516,
+      "ppid": 16104,
+      "name": "msedge.exe",
+      "rss_mib": 6.05,
+      "created": "2026-11-28T17:38:39.574848+08:00",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "parent_name": "msedge.exe",
+      "cmdline_available": false,
+      "main_process": false,
+      "cmdline": null
+    },
+    {
+      "pid": 2272,
+      "ppid": 15284,
+      "name": "mcp-for-blender.exe",
+      "rss_mib": 4.61,
+      "created": "2026-11-28T18:18:58.708022+08:00",
+      "exe": "C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\mcp-for-blender.exe",
+      "parent_name": "codex.exe",
+      "cmdline_available": true,
+      "cmdline": "C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\mcp-for-blender.exe"
+    },
+    {
+      "pid": 4048,
+      "ppid": 2272,
+      "name": "python.exe",
+      "rss_mib": 4.39,
+      "created": "2026-11-28T18:18:59.498320+08:00",
+      "exe": "C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\python.exe",
+      "parent_name": "mcp-for-blender.exe",
+      "cmdline_available": true,
+      "cmdline": "C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\python.exe C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\mcp-for-blender.exe"
+    },
+    {
+      "pid": 25848,
+      "ppid": 15284,
+      "name": "mcp-for-blender.exe",
+      "rss_mib": 3.85,
+      "created": "2026-11-28T18:50:22.159190+08:00",
+      "exe": "C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\mcp-for-blender.exe",
+      "parent_name": "codex.exe",
+      "cmdline_available": true,
+      "cmdline": "C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\mcp-for-blender.exe"
+    },
+    {
+      "pid": 464,
+      "ppid": 25848,
+      "name": "python.exe",
+      "rss_mib": 3.63,
+      "created": "2026-11-28T18:50:22.887058+08:00",
+      "exe": "C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\python.exe",
+      "parent_name": "mcp-for-blender.exe",
+      "cmdline_available": true,
+      "cmdline": "C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\python.exe C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\mcp-for-blender.exe"
+    },
+    {
+      "pid": 26604,
+      "ppid": 15284,
+      "name": "mcp-for-blender.exe",
+      "rss_mib": 2.8,
+      "created": "2026-11-28T17:41:00.464372+08:00",
+      "exe": "C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\mcp-for-blender.exe",
+      "parent_name": "codex.exe",
+      "cmdline_available": true,
+      "cmdline": "C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\mcp-for-blender.exe"
+    },
+    {
+      "pid": 22788,
+      "ppid": 26604,
+      "name": "python.exe",
+      "rss_mib": 2.38,
+      "created": "2026-11-28T17:41:08.556358+08:00",
+      "exe": "C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\python.exe",
+      "parent_name": "mcp-for-blender.exe",
+      "cmdline_available": true,
+      "cmdline": "C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\python.exe C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\mcp-for-blender.exe"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "checked_at": "2026-11-28T15:36:57.843171+08:00",
+  "ledger_updated": "2026-11-28T15:14:55.577322+08:00",
+  "base_partial_size": 20970379616,
+  "base_good_chunks": 64,
+  "base_bad_chunks": [],
+  "base_good_bytes": 4294967296,
+  "base_ledger_bytes": 4294967296,
+  "adapter_sha256": "a2fa1caae2cd4a12f85cc3eccd2a360fe9dabf430623d47deca619605e96ee6d",
+  "adapter_valid": true,
+  "files_modified": false,
+  "trials_submitted": false
+}

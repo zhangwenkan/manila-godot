@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://hak8wng0hobc"
 path.bptc="res://.godot/imported/harbor_terminal_HarborCraft_CraneIron_roughness.png-588b4ba1a9f948c6dfff9ca5493f7bec.bptc.ctex"
+path.astc="res://.godot/imported/harbor_terminal_HarborCraft_CraneIron_roughness.png-588b4ba1a9f948c6dfff9ca5493f7bec.astc.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/coast/harbor_terminal_HarborCraft_CraneIron_roughness.png"
-dest_files=["res://.godot/imported/harbor_terminal_HarborCraft_CraneIron_roughness.png-588b4ba1a9f948c6dfff9ca5493f7bec.bptc.ctex"]
+dest_files=["res://.godot/imported/harbor_terminal_HarborCraft_CraneIron_roughness.png-588b4ba1a9f948c6dfff9ca5493f7bec.bptc.ctex", "res://.godot/imported/harbor_terminal_HarborCraft_CraneIron_roughness.png-588b4ba1a9f948c6dfff9ca5493f7bec.astc.ctex"]
 
 [params]
 

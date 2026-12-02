@@ -1,0 +1,291 @@
+{
+  "before": {
+    "time": "2026-11-28T19:28:29.5546470+08:00",
+    "total_gib": 31.292,
+    "available_gib": 22.574,
+    "used_gib": 8.718,
+    "processes": [
+      {
+        "Name": "wallpaper32.exe",
+        "ProcessId": 15004,
+        "ParentProcessId": 7692,
+        "CreationDate": "2026-11-28T17:38:34.812614+08:00",
+        "ExecutablePath": "D:\\Wallpaper Engine\\wallpaper32.exe",
+        "CommandLine": "\"D:\\Wallpaper Engine\\wallpaper32.exe\" -silent",
+        "WorkingSetSize": 18186240
+      },
+      {
+        "Name": "webwallpaper32.exe",
+        "ProcessId": 15072,
+        "ParentProcessId": 15004,
+        "CreationDate": "2026-11-28T17:38:34.99496+08:00",
+        "ExecutablePath": "D:\\Wallpaper Engine\\bin\\webwallpaper32.exe",
+        "CommandLine": "webwallpaper32.exe -parentprocess 15004 -messagehandler WPEWebIpcHandler0 -parenthwnd 66870 -mainwelaunch -cacheId monitor0 -loglevel 1 -useLayeredWindow",
+        "WorkingSetSize": 18636800
+      },
+      {
+        "Name": "webwallpaper32.exe",
+        "ProcessId": 15232,
+        "ParentProcessId": 15072,
+        "CreationDate": "2026-11-28T17:38:35.431921+08:00",
+        "ExecutablePath": "D:\\Wallpaper Engine\\bin\\webwallpaper32.exe",
+        "CommandLine": "\"D:\\Wallpaper Engine\\bin\\webwallpaper32.exe\" --type=gpu-process --no-sandbox --disable-breakpad --log-severity=error --lang=en-US --user-data-dir=\"C:\\Users\\derwyn king\\AppData\\Local\\CEF\\User Data\" --gpu-preferences=UAAAAAAAAADgACAYAAAAAAAAAAAAAAAAAABgAAAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEgAAAAAAAAASAAAAAAAAAAYAAAAAgAAABAAAAAAAAAAGAAAAAAAAAAQAAAAAAAAAAAAAAAOAAAAEAAAAAAAAAABAAAADgAAAAgAAAAAAAAACAAAAAAAAAA= --log-file=\"D:\\Wallpaper Engine\\bin\\debug.log\" --mojo-platform-channel-handle=2332 --field-trial-handle=2304,i,2293383864410923101,14883216367343626752,131072 --disable-features=HardwareMediaKeyHandling,IsolateOrigins,RendererCodeIntegrityEnabled,WebContentsOcclusion,site-per-process /prefetch:2",
+        "WorkingSetSize": 21159936
+      },
+      {
+        "Name": "webwallpaper32.exe",
+        "ProcessId": 15288,
+        "ParentProcessId": 15072,
+        "CreationDate": "2026-11-28T17:38:35.487447+08:00",
+        "ExecutablePath": "D:\\Wallpaper Engine\\bin\\webwallpaper32.exe",
+        "CommandLine": "\"D:\\Wallpaper Engine\\bin\\webwallpaper32.exe\" --type=utility --utility-sub-type=storage.mojom.StorageService --lang=en-US --service-sandbox-type=utility --no-sandbox --disable-test-root-certs --log-severity=error --lang=en-US --user-data-dir=\"C:\\Users\\derwyn king\\AppData\\Local\\CEF\\User Data\" --log-file=\"D:\\Wallpaper Engine\\bin\\debug.log\" --mojo-platform-channel-handle=2672 --field-trial-handle=2304,i,2293383864410923101,14883216367343626752,131072 --disable-features=HardwareMediaKeyHandling,IsolateOrigins,RendererCodeIntegrityEnabled,WebContentsOcclusion,site-per-process /prefetch:8",
+        "WorkingSetSize": 12926976
+      },
+      {
+        "Name": "webwallpaper32.exe",
+        "ProcessId": 15300,
+        "ParentProcessId": 15072,
+        "CreationDate": "2026-11-28T17:38:35.490591+08:00",
+        "ExecutablePath": "D:\\Wallpaper Engine\\bin\\webwallpaper32.exe",
+        "CommandLine": "\"D:\\Wallpaper Engine\\bin\\webwallpaper32.exe\" --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --no-sandbox --disable-test-root-certs --log-severity=error --lang=en-US --user-data-dir=\"C:\\Users\\derwyn king\\AppData\\Local\\CEF\\User Data\" --log-file=\"D:\\Wallpaper Engine\\bin\\debug.log\" --mojo-platform-channel-handle=2732 --field-trial-handle=2304,i,2293383864410923101,14883216367343626752,131072 --disable-features=HardwareMediaKeyHandling,IsolateOrigins,RendererCodeIntegrityEnabled,WebContentsOcclusion,site-per-process /prefetch:8",
+        "WorkingSetSize": 14594048
+      },
+      {
+        "Name": "webwallpaper32.exe",
+        "ProcessId": 14544,
+        "ParentProcessId": 15072,
+        "CreationDate": "2026-11-28T17:38:35.541434+08:00",
+        "ExecutablePath": "D:\\Wallpaper Engine\\bin\\webwallpaper32.exe",
+        "CommandLine": "\"D:\\Wallpaper Engine\\bin\\webwallpaper32.exe\" --type=renderer --log-severity=error --user-data-dir=\"C:\\Users\\derwyn king\\AppData\\Local\\CEF\\User Data\" --no-sandbox --autoplay-policy=no-user-gesture-required --disable-background-timer-throttling --disable-breakpad --disable-background-media-suspend --force-device-scale-factor=1 --log-file=\"D:\\Wallpaper Engine\\bin\\debug.log\" --lang=en-US --device-scale-factor=1 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=5 --launch-time-ticks=36805533 --mojo-platform-channel-handle=2948 --field-trial-handle=2304,i,2293383864410923101,14883216367343626752,131072 --disable-features=HardwareMediaKeyHandling,IsolateOrigins,RendererCodeIntegrityEnabled,WebContentsOcclusion,site-per-process /prefetch:1",
+        "WorkingSetSize": 19189760
+      },
+      {
+        "Name": "msedge.exe",
+        "ProcessId": 16104,
+        "ParentProcessId": 7692,
+        "CreationDate": "2026-11-28T17:38:39.193306+08:00",
+        "ExecutablePath": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "CommandLine": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --no-startup-window --win-session-start",
+        "WorkingSetSize": 74473472
+      },
+      {
+        "Name": "msedge.exe",
+        "ProcessId": 16160,
+        "ParentProcessId": 16104,
+        "CreationDate": "2026-11-28T17:38:39.273481+08:00",
+        "ExecutablePath": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "CommandLine": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=crashpad-handler \"--user-data-dir=C:\\Users\\derwyn king\\AppData\\Local\\Microsoft\\Edge\\User Data\" /prefetch:4 --monitor-self-annotation=ptype=crashpad-handler --user-stream-region=704,65568 \"--database=C:\\Users\\derwyn king\\AppData\\Local\\Microsoft\\Edge\\User Data\\Crashpad\" \"--metrics-dir=C:\\Users\\derwyn king\\AppData\\Local\\Microsoft\\Edge\\User Data\" --annotation=IsOfficialBuild=1 --annotation=channel= --annotation=chromium-version=158.0.8127.89 \"--annotation=exe=C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --annotation=plat=Win64 --annotation=prod=Edge --annotation=ver=158.0.4370.45 --initial-client-data=0x2e4,0x2e8,0x2ec,0x2e0,0x2f4,0x7ffb24a04650,0x7ffb24a04660,0x7ffb24a04670",
+        "WorkingSetSize": 12124160
+      },
+      {
+        "Name": "msedge.exe",
+        "ProcessId": 15408,
+        "ParentProcessId": 16104,
+        "CreationDate": "2026-11-28T17:38:39.513213+08:00",
+        "ExecutablePath": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "CommandLine": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=gpu-process --gpu-recent-crash-count=0 --gpu-preferences=WAAAAAAAAABgAACBAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAAEAAAAAIAAAABAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --startup-read-main-dll --metrics-shmem-handle=2664,i,346499293371301365,13171964292621656092,262144 --field-trial-handle=2740,i,4165255345304431142,3792163449792199722,262144 --variations-seed-version --pseudonymization-salt-handle=2776,i,14012113326576272017,2518481185190764585,4 --trace-process-track-uuid=3190708988185955192 --mojo-platform-channel-handle=2764 /prefetch:2",
+        "WorkingSetSize": 18132992
+      },
+      {
+        "Name": "msedge.exe",
+        "ProcessId": 15432,
+        "ParentProcessId": 16104,
+        "CreationDate": "2026-11-28T17:38:39.515674+08:00",
+        "ExecutablePath": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "CommandLine": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=utility --utility-sub-type=network.mojom.NetworkService --lang=zh-CN --service-sandbox-type=none --startup-read-main-dll --metrics-shmem-handle=3036,i,10632086971394068617,7712147859632743181,524288 --field-trial-handle=2740,i,4165255345304431142,3792163449792199722,262144 --variations-seed-version --pseudonymization-salt-handle=2776,i,14012113326576272017,2518481185190764585,4 --trace-process-track-uuid=3190708989122997041 --mojo-platform-channel-handle=3040 /prefetch:11",
+        "WorkingSetSize": 28569600
+      },
+      {
+        "Name": "msedge.exe",
+        "ProcessId": 15516,
+        "ParentProcessId": 16104,
+        "CreationDate": "2026-11-28T17:38:39.574848+08:00",
+        "ExecutablePath": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "CommandLine": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=utility --utility-sub-type=storage.mojom.StorageService --lang=zh-CN --service-sandbox-type=service --startup-read-main-dll --metrics-shmem-handle=3516,i,12092165440887611143,17808235286911222472,524288 --field-trial-handle=2740,i,4165255345304431142,3792163449792199722,262144 --variations-seed-version --pseudonymization-salt-handle=2776,i,14012113326576272017,2518481185190764585,4 --trace-process-track-uuid=3190708990060038890 --mojo-platform-channel-handle=3536 /prefetch:13",
+        "WorkingSetSize": 6352896
+      },
+      {
+        "Name": "msedge.exe",
+        "ProcessId": 13876,
+        "ParentProcessId": 16104,
+        "CreationDate": "2026-11-28T17:38:39.629064+08:00",
+        "ExecutablePath": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "CommandLine": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=renderer --extension-process --renderer-sub-type=extension --pdf-upsell-enabled --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=2 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=5 --ssd-no-pressure-read-main-dll --launch-time-ticks=40891076 --metrics-shmem-handle=4528,i,12656421779205966754,13345522383900495662,1048576 --field-trial-handle=2740,i,4165255345304431142,3792163449792199722,262144 --variations-seed-version --pseudonymization-salt-handle=2776,i,14012113326576272017,2518481185190764585,4 --trace-process-track-uuid=3190708990997080739 --mojo-platform-channel-handle=4548 /prefetch:9",
+        "WorkingSetSize": 23252992
+      },
+      {
+        "Name": "Rainmeter.exe",
+        "ProcessId": 17492,
+        "ParentProcessId": 7692,
+        "CreationDate": "2026-11-28T17:38:45.152076+08:00",
+        "ExecutablePath": "C:\\Program Files\\Rainmeter\\Rainmeter.exe",
+        "CommandLine": "\"C:\\Program Files\\Rainmeter\\Rainmeter.exe\" ",
+        "WorkingSetSize": 45158400
+      },
+      {
+        "Name": "msedge.exe",
+        "ProcessId": 2384,
+        "ParentProcessId": 16104,
+        "CreationDate": "2026-11-28T17:39:39.503796+08:00",
+        "ExecutablePath": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "CommandLine": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=utility --utility-sub-type=compatibility_weboc.mojom.CompatibilityService --lang=zh-CN --service-sandbox-type=none --video-capture-use-gpu-memory-buffer --ssd-no-pressure-read-main-dll --metrics-shmem-handle=5800,i,7756597423637937159,13859964218566233166,524288 --field-trial-handle=2740,i,4165255345304431142,3792163449792199722,262144 --variations-seed-version --pseudonymization-salt-handle=2776,i,14012113326576272017,2518481185190764585,4 --trace-process-track-uuid=3190708994745248135 --mojo-platform-channel-handle=6276 /prefetch:14",
+        "WorkingSetSize": 27545600
+      },
+      {
+        "Name": "python.exe",
+        "ProcessId": 22788,
+        "ParentProcessId": 26604,
+        "CreationDate": "2026-11-28T17:41:08.556358+08:00",
+        "ExecutablePath": "C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\python.exe",
+        "CommandLine": "\"C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\python.exe\"  \"C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\mcp-for-blender.exe\" ",
+        "WorkingSetSize": 2490368
+      },
+      {
+        "Name": "python.exe",
+        "ProcessId": 24240,
+        "ParentProcessId": 22788,
+        "CreationDate": "2026-11-28T17:41:09.262446+08:00",
+        "ExecutablePath": "C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\python\\python.exe",
+        "CommandLine": "\"C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\python\\python.exe\" \"C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\mcp-for-blender.exe\" ",
+        "WorkingSetSize": 12632064
+      },
+      {
+        "Name": "python.exe",
+        "ProcessId": 4048,
+        "ParentProcessId": 2272,
+        "CreationDate": "2026-11-28T18:18:59.49832+08:00",
+        "ExecutablePath": "C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\python.exe",
+        "CommandLine": "\"C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\python.exe\"  \"C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\mcp-for-blender.exe\" ",
+        "WorkingSetSize": 4599808
+      },
+      {
+        "Name": "python.exe",
+        "ProcessId": 13600,
+        "ParentProcessId": 4048,
+        "CreationDate": "2026-11-28T18:19:00.758574+08:00",
+        "ExecutablePath": "C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\python\\python.exe",
+        "CommandLine": "\"C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\python\\python.exe\" \"C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\mcp-for-blender.exe\" ",
+        "WorkingSetSize": 18853888
+      },
+      {
+        "Name": "python.exe",
+        "ProcessId": 464,
+        "ParentProcessId": 25848,
+        "CreationDate": "2026-11-28T18:50:22.887058+08:00",
+        "ExecutablePath": "C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\python.exe",
+        "CommandLine": "\"C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\python.exe\"  \"C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\mcp-for-blender.exe\" ",
+        "WorkingSetSize": 3805184
+      },
+      {
+        "Name": "python.exe",
+        "ProcessId": 8596,
+        "ParentProcessId": 464,
+        "CreationDate": "2026-11-28T18:50:23.523727+08:00",
+        "ExecutablePath": "C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\python\\python.exe",
+        "CommandLine": "\"C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\python\\python.exe\" \"C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\mcp-for-blender.exe\" ",
+        "WorkingSetSize": 61636608
+      }
+    ],
+    "listeners": []
+  },
+  "actions": [
+    {
+      "app": "Rainmeter",
+      "method": "official !Quit",
+      "control_pid": 1568,
+      "control_finished": true
+    },
+    {
+      "app": "Wallpaper Engine",
+      "method": "official -control stop; main process may remain",
+      "control_pid": 10064,
+      "control_finished": true
+    },
+    {
+      "app": "Edge background",
+      "pid": 16104,
+      "creation": "2026-11-28T17:38:39.193306+08:00",
+      "method": "TerminateProcess; not graceful browser exit"
+    },
+    {
+      "app": "Edge background",
+      "pid": 16160,
+      "creation": "2026-11-28T17:38:39.273481+08:00",
+      "method": "TerminateProcess; not graceful browser exit"
+    }
+  ],
+  "after": {
+    "time": "2026-11-28T19:28:37.2868118+08:00",
+    "total_gib": 31.292,
+    "available_gib": 22.206,
+    "used_gib": 9.086,
+    "processes": [
+      {
+        "Name": "wallpaper32.exe",
+        "ProcessId": 15004,
+        "ParentProcessId": 7692,
+        "CreationDate": "2026-11-28T17:38:34.812614+08:00",
+        "ExecutablePath": "D:\\Wallpaper Engine\\wallpaper32.exe",
+        "CommandLine": "\"D:\\Wallpaper Engine\\wallpaper32.exe\" -silent",
+        "WorkingSetSize": 18124800
+      },
+      {
+        "Name": "python.exe",
+        "ProcessId": 22788,
+        "ParentProcessId": 26604,
+        "CreationDate": "2026-11-28T17:41:08.556358+08:00",
+        "ExecutablePath": "C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\python.exe",
+        "CommandLine": "\"C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\python.exe\"  \"C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\mcp-for-blender.exe\" ",
+        "WorkingSetSize": 2490368
+      },
+      {
+        "Name": "python.exe",
+        "ProcessId": 24240,
+        "ParentProcessId": 22788,
+        "CreationDate": "2026-11-28T17:41:09.262446+08:00",
+        "ExecutablePath": "C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\python\\python.exe",
+        "CommandLine": "\"C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\python\\python.exe\" \"C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\mcp-for-blender.exe\" ",
+        "WorkingSetSize": 12632064
+      },
+      {
+        "Name": "python.exe",
+        "ProcessId": 4048,
+        "ParentProcessId": 2272,
+        "CreationDate": "2026-11-28T18:18:59.49832+08:00",
+        "ExecutablePath": "C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\python.exe",
+        "CommandLine": "\"C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\python.exe\"  \"C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\mcp-for-blender.exe\" ",
+        "WorkingSetSize": 4599808
+      },
+      {
+        "Name": "python.exe",
+        "ProcessId": 13600,
+        "ParentProcessId": 4048,
+        "CreationDate": "2026-11-28T18:19:00.758574+08:00",
+        "ExecutablePath": "C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\python\\python.exe",
+        "CommandLine": "\"C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\python\\python.exe\" \"C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\mcp-for-blender.exe\" ",
+        "WorkingSetSize": 18853888
+      },
+      {
+        "Name": "python.exe",
+        "ProcessId": 464,
+        "ParentProcessId": 25848,
+        "CreationDate": "2026-11-28T18:50:22.887058+08:00",
+        "ExecutablePath": "C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\python.exe",
+        "CommandLine": "\"C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\python.exe\"  \"C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\mcp-for-blender.exe\" ",
+        "WorkingSetSize": 3805184
+      },
+      {
+        "Name": "python.exe",
+        "ProcessId": 8596,
+        "ParentProcessId": 464,
+        "CreationDate": "2026-11-28T18:50:23.523727+08:00",
+        "ExecutablePath": "C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\python\\python.exe",
+        "CommandLine": "\"C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\python\\python.exe\" \"C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\mcp-for-blender.exe\" ",
+        "WorkingSetSize": 61636608
+      }
+    ],
+    "listeners": []
+  },
+  "failure": null,
+  "new_generation_started": false
+}

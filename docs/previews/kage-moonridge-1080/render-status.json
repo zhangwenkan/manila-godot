@@ -1,0 +1,40 @@
+{
+  "state": "runtime_crashed_no_completed_video",
+  "prompt_id": "f4a90930-cbbe-4dfc-b256-747ac2735c05",
+  "submitted": "2026-11-28T07:11:32+08:00",
+  "native_dimensions": [
+    1920,
+    1088
+  ],
+  "delivery_dimensions": [
+    1920,
+    1080
+  ],
+  "native_frames": 124,
+  "delivery_frames": 120,
+  "fps": 24,
+  "delivery_seconds": 5,
+  "strategy": "One joint AV latent with three 56-frame windows, 22-frame overlaps, per-step pyramid fusion, FreeNoise off. No temporal splice.",
+  "seed": 11270431,
+  "outpaint_prompt_id": "630e45ce-1d42-43a3-b730-13579025732b",
+  "outpaint_selected_frame": 0,
+  "visual_acceptance": "Opening guide reviewed; no completed main video to review.",
+  "game_integration": "unchanged",
+  "previous_attempt": {
+    "prompt_id": "a4679b10-d8d7-4645-b76f-837d09508271",
+    "result": "torch.OutOfMemoryError before first completed sampling step; no outputs."
+  },
+  "runtime": "PID 13896 exited with Fatal Python error: Aborted in cast_to; no restart.",
+  "prior_windowed_attempt": {
+    "prompt_id": "8148dcfd-8635-48aa-bd53-5451247f2e2a",
+    "result": "Fatal Python error: Aborted in stream synchronization; service exited; no completed video."
+  },
+  "prior_c_attempt": {
+    "prompt_id": "59e8310d-7a44-4a96-8b10-eaf2a96f71c1",
+    "result": "Allocator OOM warning, then deliberate targeted interruption after 11m45s sampling with no complete step; execution_interrupted confirmed, no output. Not proven deadlock."
+  },
+  "checked_at": "2026-11-28T13:35:55.880314+08:00",
+  "failure_observed_at": "2026-11-28T07:48:17+08:00",
+  "completion_worker": "PID 33852 exited after service_unreachable; no duplicate worker.",
+  "current_attempt_result": "No completed sampling step or matching D output found; runtime cause undetermined."
+}

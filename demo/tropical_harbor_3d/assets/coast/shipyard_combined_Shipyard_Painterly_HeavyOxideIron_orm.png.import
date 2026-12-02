@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dxclqis47tvyr"
 path.s3tc="res://.godot/imported/shipyard_combined_Shipyard_Painterly_HeavyOxideIron_orm.png-34fb7fb0260d3c9ace14240d8eef78de.s3tc.ctex"
+path.etc2="res://.godot/imported/shipyard_combined_Shipyard_Painterly_HeavyOxideIron_orm.png-34fb7fb0260d3c9ace14240d8eef78de.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/coast/shipyard_combined_Shipyard_Painterly_HeavyOxideIron_orm.png"
-dest_files=["res://.godot/imported/shipyard_combined_Shipyard_Painterly_HeavyOxideIron_orm.png-34fb7fb0260d3c9ace14240d8eef78de.s3tc.ctex"]
+dest_files=["res://.godot/imported/shipyard_combined_Shipyard_Painterly_HeavyOxideIron_orm.png-34fb7fb0260d3c9ace14240d8eef78de.s3tc.ctex", "res://.godot/imported/shipyard_combined_Shipyard_Painterly_HeavyOxideIron_orm.png-34fb7fb0260d3c9ace14240d8eef78de.etc2.ctex"]
 
 [params]
 

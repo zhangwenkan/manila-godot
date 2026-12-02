@@ -1,0 +1,21 @@
+{
+  "prompt_id": "630e45ce-1d42-43a3-b730-13579025732b",
+  "usable_as_opening": true,
+  "selected_frame": 0,
+  "selected_sha256": "d9b668c8d1ae0815eb3beec4d4c374c84d8a255bde6d4c4ec5e25dcc1c62c936",
+  "selected_native_path": "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\output\\Kage_Moonridge_1080_20261128_Outpaint_A\\frame_00001_.png",
+  "dimensions": [
+    1920,
+    1088
+  ],
+  "visual_review": "Inspected frames 0, 2, 4. Original ninja identity, pose, planted fingers, boot contact, single moon and sword retained. Left blossom tree and right wooden building continue the scene; no obvious hard vertical joins in the reviewed wide frames. Suitable as a still opening; this 5-frame test is not used as a temporal segment.",
+  "protected_center_rgb_mae": 3.67020173453997,
+  "face_region_xyxy": [
+    940,
+    210,
+    1220,
+    470
+  ],
+  "face_rgb_mae": 3.950224358974359,
+  "measurement_limit": "Pixel differences quantify VAE reconstruction in the preserved area, not independent identity or perceptual validation."
+}

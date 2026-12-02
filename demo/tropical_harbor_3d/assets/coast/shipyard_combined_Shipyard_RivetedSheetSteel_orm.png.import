@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://c76o46bg2coqw"
 path.bptc="res://.godot/imported/shipyard_combined_Shipyard_RivetedSheetSteel_orm.png-a44206050001de7eff8dfe9f5dcd84e4.bptc.ctex"
+path.astc="res://.godot/imported/shipyard_combined_Shipyard_RivetedSheetSteel_orm.png-a44206050001de7eff8dfe9f5dcd84e4.astc.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/coast/shipyard_combined_Shipyard_RivetedSheetSteel_orm.png"
-dest_files=["res://.godot/imported/shipyard_combined_Shipyard_RivetedSheetSteel_orm.png-a44206050001de7eff8dfe9f5dcd84e4.bptc.ctex"]
+dest_files=["res://.godot/imported/shipyard_combined_Shipyard_RivetedSheetSteel_orm.png-a44206050001de7eff8dfe9f5dcd84e4.bptc.ctex", "res://.godot/imported/shipyard_combined_Shipyard_RivetedSheetSteel_orm.png-a44206050001de7eff8dfe9f5dcd84e4.astc.ctex"]
 
 [params]
 

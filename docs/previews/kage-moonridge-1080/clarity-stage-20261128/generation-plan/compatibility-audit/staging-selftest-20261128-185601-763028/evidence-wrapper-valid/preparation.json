@@ -1,0 +1,89 @@
+{
+  "status": "prepared_not_submitted",
+  "created": "2026-11-28T18:56:04+08:00",
+  "sample_prompt_id": "synthetic-cpu-staging-test",
+  "source_history": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\compatibility-audit\\staging-selftest-20261128-185601-763028\\wrapper-valid-history.json",
+  "source_history_sha256": "c12a766bc3edfcfbc2562f55b75f00912db07983752b62a72c86f8e2f8988a60",
+  "template": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\640x384\\decode-ordinary.TEMPLATE.api.json",
+  "template_sha256": "b33b6079d471860de22fda8f9b3cb857728428178d83b8ab5afa14091f99f87b",
+  "decode_graph": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\compatibility-audit\\staging-selftest-20261128-185601-763028\\evidence-wrapper-valid\\decode.api.json",
+  "decode_graph_sha256": "870ef94922bcd3987611d1c4ab9c43bd6272aa9f79f40dd8c049330913bb5bfe",
+  "runtime_input_root": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\compatibility-audit\\staging-selftest-20261128-185601-763028\\runtime\\input",
+  "runtime_output_root": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\compatibility-audit\\staging-selftest-20261128-185601-763028\\runtime\\output",
+  "latents": {
+    "video": {
+      "source_path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\compatibility-audit\\staging-selftest-20261128-185601-763028\\runtime\\output\\synthetic\\video.latent",
+      "sha256": "7642193692c8a0638a1f4617aa377c8e0c7236d4eda63a4435fe633717f1ac24",
+      "bytes": 3410144,
+      "shape": [
+        1,
+        24,
+        37,
+        24,
+        40
+      ],
+      "dtype": "torch.float32",
+      "all_finite": true,
+      "min": -0.5,
+      "max": 0.49951171875,
+      "format_marker_present": true,
+      "loadlatent_multiplier": 1.0,
+      "loadlatent_result_dtype": "torch.float32",
+      "history_locator": {
+        "filename": "video.latent",
+        "subfolder": "synthetic",
+        "type": "output"
+      },
+      "save_node": "202",
+      "input_filename": "Kage_Clarity_640x384_video_7642193692c8a063.latent",
+      "copy_status": "copied_and_hash_verified",
+      "input_path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\compatibility-audit\\staging-selftest-20261128-185601-763028\\runtime\\input\\Kage_Clarity_640x384_video_7642193692c8a063.latent",
+      "input_sha256": "7642193692c8a0638a1f4617aa377c8e0c7236d4eda63a4435fe633717f1ac24"
+    },
+    "audio": {
+      "source_path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\compatibility-audit\\staging-selftest-20261128-185601-763028\\runtime\\output\\synthetic\\audio.latent",
+      "sha256": "a6ca6c48de5c8035f95651585965fc57f97d3a919c27b7dd3309049f6a0977bb",
+      "bytes": 53208,
+      "shape": [
+        1,
+        32,
+        2,
+        207
+      ],
+      "dtype": "torch.float32",
+      "all_finite": true,
+      "min": -0.5,
+      "max": 0.49951171875,
+      "format_marker_present": true,
+      "loadlatent_multiplier": 1.0,
+      "loadlatent_result_dtype": "torch.float32",
+      "history_locator": {
+        "filename": "audio.latent",
+        "subfolder": "synthetic",
+        "type": "output"
+      },
+      "save_node": "203",
+      "input_filename": "Kage_Clarity_640x384_audio_a6ca6c48de5c8035.latent",
+      "copy_status": "copied_and_hash_verified",
+      "input_path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\compatibility-audit\\staging-selftest-20261128-185601-763028\\runtime\\input\\Kage_Clarity_640x384_audio_a6ca6c48de5c8035.latent",
+      "input_sha256": "a6ca6c48de5c8035f95651585965fc57f97d3a919c27b7dd3309049f6a0977bb"
+    }
+  },
+  "native": [
+    640,
+    384,
+    124,
+    24
+  ],
+  "delivery_crop_xywh": [
+    0,
+    12,
+    640,
+    360
+  ],
+  "delivery_frames": 120,
+  "sampler_models_unload": "NOT checked or performed here; parent workflow must unload and confirm memory before decode submission",
+  "no_gpu_or_service_actions": true,
+  "source_latents_preserved": true,
+  "next_action": "Parent verifies unloaded models/idle queue/resources and submits decode.api.json through comfy_lab.py; this script never calls port 8191."
+}

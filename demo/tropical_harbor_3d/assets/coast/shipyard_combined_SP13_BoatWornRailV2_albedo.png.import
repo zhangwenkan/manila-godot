@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://37xdsep2yerc"
 path.bptc="res://.godot/imported/shipyard_combined_SP13_BoatWornRailV2_albedo.png-de93f1d95567a19abc6f2ea05e825e8e.bptc.ctex"
+path.astc="res://.godot/imported/shipyard_combined_SP13_BoatWornRailV2_albedo.png-de93f1d95567a19abc6f2ea05e825e8e.astc.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/coast/shipyard_combined_SP13_BoatWornRailV2_albedo.png"
-dest_files=["res://.godot/imported/shipyard_combined_SP13_BoatWornRailV2_albedo.png-de93f1d95567a19abc6f2ea05e825e8e.bptc.ctex"]
+dest_files=["res://.godot/imported/shipyard_combined_SP13_BoatWornRailV2_albedo.png-de93f1d95567a19abc6f2ea05e825e8e.bptc.ctex", "res://.godot/imported/shipyard_combined_SP13_BoatWornRailV2_albedo.png-de93f1d95567a19abc6f2ea05e825e8e.astc.ctex"]
 
 [params]
 

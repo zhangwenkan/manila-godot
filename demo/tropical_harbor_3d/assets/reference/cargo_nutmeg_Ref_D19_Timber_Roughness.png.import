@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://btebxdw8pwkr"
 path.s3tc="res://.godot/imported/cargo_nutmeg_Ref_D19_Timber_Roughness.png-e7a0298f7b525a8894d9018e5c294d11.s3tc.ctex"
+path.etc2="res://.godot/imported/cargo_nutmeg_Ref_D19_Timber_Roughness.png-e7a0298f7b525a8894d9018e5c294d11.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/cargo_nutmeg_Ref_D19_Timber_Roughness.png"
-dest_files=["res://.godot/imported/cargo_nutmeg_Ref_D19_Timber_Roughness.png-e7a0298f7b525a8894d9018e5c294d11.s3tc.ctex"]
+dest_files=["res://.godot/imported/cargo_nutmeg_Ref_D19_Timber_Roughness.png-e7a0298f7b525a8894d9018e5c294d11.s3tc.ctex", "res://.godot/imported/cargo_nutmeg_Ref_D19_Timber_Roughness.png-e7a0298f7b525a8894d9018e5c294d11.etc2.ctex"]
 
 [params]
 

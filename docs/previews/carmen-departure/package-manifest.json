@@ -1,0 +1,238 @@
+{
+  "prompt_id": "8da33b94-c924-4203-9944-63044b802c03",
+  "candidate_sha256": "21d24eb8587b509effcbd02bfc0974f155315c5ca22eb5c3382b534513cb041c",
+  "native_output_root": "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\output",
+  "local_work_folder": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\take-b",
+  "files": {
+    "Carmen-示意启航.mp4": "21d24eb8587b509effcbd02bfc0974f155315c5ca22eb5c3382b534513cb041c",
+    "source.png": "6b695563141c025dd31aeb5aca591e9125c7515d3a2add3e4a114d9528f9d20c",
+    "storyboard.jpg": "4ab35296fcb51bab7066a2fab0adac59700f3a201c582198cead89e51c89e625",
+    "review.jpg": "05c9e66c9f3253064739c774af9046cab055a4c6052be7c7eceb4ba4a2b8d0f6",
+    "focus-compare.jpg": "1a6757dfb487c1b0858241b68df612811e77bc76fb919934d165561d1e419c32",
+    "last-second.jpg": "a2d228c272d4bdad7770df5d8ea8f8261fbe54945148d5ed1202439aabd57278",
+    "ending-compare.jpg": "d4c8c4ff124cbc2e60325dc479258329e7abde27fd57047ac58033e3ceed6fe0",
+    "ending.png": "cdaf65d5c0646c76027477c085b610f1faf0ba9e17a5004a6f45e058ee4455ab",
+    "generation/review/motion-detail.jpg": "6358a2b0fcb9e593d9f0e4483e30da687b95acf1bb0589da8f37dc1c32a67947",
+    "generation/source.json": "a01a549a35cd4b8ff109be5f7512bd3ef7669a280bc0e3b3f7a769157f8a9a04",
+    "generation/clean-reference.png": "fc2df5202e277bc6aee5cdfa5dc4632b8df509880cf3d0cc6c84a1f99904acc0",
+    "generation/source-cleanup-mask.png": "121664d6bdd55aaeb49ce1c56fd5f10296867ba7ff66d7b7913099be1ef33338",
+    "generation/job.json": "e1c6f618b0691226b712bb7e9e3cead3ceb2937381255d5e7f386fb268354322",
+    "generation/receipt.json": "6a5b873c39d10f77b27525b24c9948e13bb39c92521583943fd9d40bd5b7a96a",
+    "generation/history.json": "44046ff4a8a867b9623ed48a69c7a551ee525ea7bd508abfee17fc47b8103fbb",
+    "generation/verification.json": "5c546ed42e9a9c5d0f305b7cefcf925bb43f7a1070f82243756e664dd653605e",
+    "generation/visual-review.json": "4978e45a654a6d0c30f5e3b0f4ab72913fe0b7717c7e3d05eda9b1985749eb08",
+    "generation/direction.txt": "c45e689e359902943be0ff457257247a9e295027fd5ca1f634e84a508ed59ea2",
+    "generation/request.json": "ade06194af71b2e06ea3e61f330188092c6eb2fb21dcd6aefd2a3e559ca91abc",
+    "generation/opening.png": "049615adfe68489987dcbf536cadcc3bb07b42568afe7ef27e2d79d89d209b41",
+    "generation/identity.png": "578375a7c511a223a7439c6ae6f32cea7f70badcd241b04671b6f0a63d7f0992",
+    "generation/closing.png": "8a9ac7e553433b2b2e6d1d6237822f375e3c3ae2dbdf258cbddc51a5ed225368",
+    "generation/prompt.txt": "c45e689e359902943be0ff457257247a9e295027fd5ca1f634e84a508ed59ea2",
+    "generation/portrait-source.json": "21616088f1855f196cdc2642d8d79e30a0d6f1069f9f4345432092b7155cecdd",
+    "generation/hair-refinement/allowed-edit-mask.png": "ed4b283e2bd4c75704b61d77fce06aa14035d76fb83ed4df6a20aef1fdafc82a",
+    "generation/hair-refinement/background-replacement-alpha.png": "84f97ed5b3d12cf0a5832fd72c9c5c7b8787823bbdca34676e2eda4af2225440",
+    "generation/hair-refinement/before-after-1280.png": "e50687aae149ec4b1df09bbd2878f2c2252d6c7c210a62542a2b2fadcae6a34a",
+    "generation/hair-refinement/clean-portrait.png": "fec6d6ac6cd65b54d5633f70ddc446d11f1e9ae92d0c140e141ed07df869ea92",
+    "generation/hair-refinement/closing-candidate.png": "8a9ac7e553433b2b2e6d1d6237822f375e3c3ae2dbdf258cbddc51a5ed225368",
+    "generation/hair-refinement/curl-detail-1280.png": "1aa05d29118ad76c7bb64c2f2a5365a4e1dba74c2321101ff8ef9de387d32717",
+    "generation/hair-refinement/protected-strands.png": "29ff66684af073bb6174f0044ee2301ed98cd584ebf03348f7d49c9130daa539",
+    "generation/hair-refinement/refinement.json": "df78953afd26f1468cd5ed8401a3fa34e929f0a720a418afa4352f9c35587de1",
+    "generation/hair-refinement/refine_hair_alternative.py": "59ff5ed0e78823bf1abc43e097b4f901fbaee762ef4690a36a425177e8fc4d9a",
+    "generation/portrait-study/job.json": "471eefc99c3c11a7a58906fa72a7a2ac84db29b6553749d0d88baf77f54a866c",
+    "generation/portrait-study/receipt.json": "7adac78b3293da14a7390a55f6caf82a0e30c0aaaeb8cd9bb6efc39bfba11a33",
+    "generation/portrait-study/history.json": "b287e9e1476f7e0c3e35976f74f9e4146f76624b7aa4bcaee8b177eeb223f53d",
+    "generation/portrait-study/direction.txt": "3bbb12320e76d5e1ea01b59df4c6718b58e721b78fb13b2e884a5d6e51bbeb69",
+    "generation/portrait-study/request.json": "6a6c995a0423d2197bf4cc4abe81fe1c37a32faadbd0eb58c44d9db8da7a2e9e",
+    "generation/portrait-study/opening.png": "6cbbd5598633035523481b8d41a7633890f2df25b8e799bfc4079f6d05186e75",
+    "generation/portrait-study/identity.png": "578375a7c511a223a7439c6ae6f32cea7f70badcd241b04671b6f0a63d7f0992",
+    "generation/portrait-study/prompt.txt": "3bbb12320e76d5e1ea01b59df4c6718b58e721b78fb13b2e884a5d6e51bbeb69",
+    "generation/portrait-study/selected-native-frame.png": "c3e0425cbe612bdde549d17100433fee103229e20c885423d4b34e4b51dc5efd",
+    "generation/portrait-study/selected-local-frame.png": "ffce72351b9ff35ab2bc016a7e1aa3503e2c437d2d67cd7482532ff68320ebd7",
+    "generation/audio-review.json": "10914abd2bd2b01469a610d5c367b672e5e802b814f92b1a7a75604957f314db",
+    "render-status.json": "bd8ee2ca8515fa664799c1680ca10506ad9bf44be7b2df6ad3a425b455d8fe33",
+    "接续.md": "c63613076bbaa4531269c480de103f1e575b67f0fb2036dff713a07252da9bf9",
+    "game-integration.json": "1fc5fa7891967e38a7b33c5f273555de6deb1bc587a25fcd4d61aa0c3202464e"
+  },
+  "copied_sources": {
+    "Carmen-示意启航.mp4": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\take-b\\candidate.mp4",
+      "sha256": "21d24eb8587b509effcbd02bfc0974f155315c5ca22eb5c3382b534513cb041c"
+    },
+    "source.png": {
+      "source": "C:\\Users\\derwyn king\\Downloads\\eb628131-f7fa-4218-9525-4183256d1428.png",
+      "sha256": "6b695563141c025dd31aeb5aca591e9125c7515d3a2add3e4a114d9528f9d20c"
+    },
+    "storyboard.jpg": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\take-b\\storyboard.jpg",
+      "sha256": "4ab35296fcb51bab7066a2fab0adac59700f3a201c582198cead89e51c89e625"
+    },
+    "review.jpg": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\take-b\\review.jpg",
+      "sha256": "05c9e66c9f3253064739c774af9046cab055a4c6052be7c7eceb4ba4a2b8d0f6"
+    },
+    "focus-compare.jpg": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\take-b\\focus-compare.jpg",
+      "sha256": "1a6757dfb487c1b0858241b68df612811e77bc76fb919934d165561d1e419c32"
+    },
+    "last-second.jpg": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\take-b\\last-second.jpg",
+      "sha256": "a2d228c272d4bdad7770df5d8ea8f8261fbe54945148d5ed1202439aabd57278"
+    },
+    "ending-compare.jpg": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\take-b\\ending-compare.jpg",
+      "sha256": "d4c8c4ff124cbc2e60325dc479258329e7abde27fd57047ac58033e3ceed6fe0"
+    },
+    "ending.png": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\take-b\\ending.png",
+      "sha256": "cdaf65d5c0646c76027477c085b610f1faf0ba9e17a5004a6f45e058ee4455ab"
+    },
+    "generation/review/motion-detail.jpg": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\take-b\\motion-detail.jpg",
+      "sha256": "6358a2b0fcb9e593d9f0e4483e30da687b95acf1bb0589da8f37dc1c32a67947"
+    },
+    "generation/source.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\source.json",
+      "sha256": "a01a549a35cd4b8ff109be5f7512bd3ef7669a280bc0e3b3f7a769157f8a9a04"
+    },
+    "generation/clean-reference.png": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\clean-reference.png",
+      "sha256": "fc2df5202e277bc6aee5cdfa5dc4632b8df509880cf3d0cc6c84a1f99904acc0"
+    },
+    "generation/source-cleanup-mask.png": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\source-cleanup-mask.png",
+      "sha256": "121664d6bdd55aaeb49ce1c56fd5f10296867ba7ff66d7b7913099be1ef33338"
+    },
+    "generation/job.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\take-b\\job.json",
+      "sha256": "e1c6f618b0691226b712bb7e9e3cead3ceb2937381255d5e7f386fb268354322"
+    },
+    "generation/receipt.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\take-b\\receipt.json",
+      "sha256": "6a5b873c39d10f77b27525b24c9948e13bb39c92521583943fd9d40bd5b7a96a"
+    },
+    "generation/history.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\take-b\\history.json",
+      "sha256": "44046ff4a8a867b9623ed48a69c7a551ee525ea7bd508abfee17fc47b8103fbb"
+    },
+    "generation/verification.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\take-b\\verification.json",
+      "sha256": "5c546ed42e9a9c5d0f305b7cefcf925bb43f7a1070f82243756e664dd653605e"
+    },
+    "generation/visual-review.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\take-b\\visual-review.json",
+      "sha256": "4978e45a654a6d0c30f5e3b0f4ab72913fe0b7717c7e3d05eda9b1985749eb08"
+    },
+    "generation/direction.txt": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\take-b\\direction.txt",
+      "sha256": "c45e689e359902943be0ff457257247a9e295027fd5ca1f634e84a508ed59ea2"
+    },
+    "generation/request.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\take-b\\request.json",
+      "sha256": "ade06194af71b2e06ea3e61f330188092c6eb2fb21dcd6aefd2a3e559ca91abc"
+    },
+    "generation/opening.png": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\take-b\\opening.png",
+      "sha256": "049615adfe68489987dcbf536cadcc3bb07b42568afe7ef27e2d79d89d209b41"
+    },
+    "generation/identity.png": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\take-b\\identity.png",
+      "sha256": "578375a7c511a223a7439c6ae6f32cea7f70badcd241b04671b6f0a63d7f0992"
+    },
+    "generation/closing.png": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\take-b\\closing.png",
+      "sha256": "8a9ac7e553433b2b2e6d1d6237822f375e3c3ae2dbdf258cbddc51a5ed225368"
+    },
+    "generation/portrait-source.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\take-b\\portrait-source.json",
+      "sha256": "21616088f1855f196cdc2642d8d79e30a0d6f1069f9f4345432092b7155cecdd"
+    },
+    "generation/hair-refinement/allowed-edit-mask.png": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\hair-alternative-v3\\allowed-edit-mask.png",
+      "sha256": "ed4b283e2bd4c75704b61d77fce06aa14035d76fb83ed4df6a20aef1fdafc82a"
+    },
+    "generation/hair-refinement/background-replacement-alpha.png": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\hair-alternative-v3\\background-replacement-alpha.png",
+      "sha256": "84f97ed5b3d12cf0a5832fd72c9c5c7b8787823bbdca34676e2eda4af2225440"
+    },
+    "generation/hair-refinement/before-after-1280.png": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\hair-alternative-v3\\before-after-1280.png",
+      "sha256": "e50687aae149ec4b1df09bbd2878f2c2252d6c7c210a62542a2b2fadcae6a34a"
+    },
+    "generation/hair-refinement/clean-portrait.png": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\hair-alternative-v3\\clean-portrait.png",
+      "sha256": "fec6d6ac6cd65b54d5633f70ddc446d11f1e9ae92d0c140e141ed07df869ea92"
+    },
+    "generation/hair-refinement/closing-candidate.png": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\hair-alternative-v3\\closing-candidate.png",
+      "sha256": "8a9ac7e553433b2b2e6d1d6237822f375e3c3ae2dbdf258cbddc51a5ed225368"
+    },
+    "generation/hair-refinement/curl-detail-1280.png": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\hair-alternative-v3\\curl-detail-1280.png",
+      "sha256": "1aa05d29118ad76c7bb64c2f2a5365a4e1dba74c2321101ff8ef9de387d32717"
+    },
+    "generation/hair-refinement/protected-strands.png": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\hair-alternative-v3\\protected-strands.png",
+      "sha256": "29ff66684af073bb6174f0044ee2301ed98cd584ebf03348f7d49c9130daa539"
+    },
+    "generation/hair-refinement/refinement.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\hair-alternative-v3\\refinement.json",
+      "sha256": "df78953afd26f1468cd5ed8401a3fa34e929f0a720a418afa4352f9c35587de1"
+    },
+    "generation/hair-refinement/refine_hair_alternative.py": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\refine_hair_alternative.py",
+      "sha256": "59ff5ed0e78823bf1abc43e097b4f901fbaee762ef4690a36a425177e8fc4d9a"
+    },
+    "generation/portrait-study/job.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\portrait-a\\job.json",
+      "sha256": "471eefc99c3c11a7a58906fa72a7a2ac84db29b6553749d0d88baf77f54a866c"
+    },
+    "generation/portrait-study/receipt.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\portrait-a\\receipt.json",
+      "sha256": "7adac78b3293da14a7390a55f6caf82a0e30c0aaaeb8cd9bb6efc39bfba11a33"
+    },
+    "generation/portrait-study/history.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\portrait-a\\history.json",
+      "sha256": "b287e9e1476f7e0c3e35976f74f9e4146f76624b7aa4bcaee8b177eeb223f53d"
+    },
+    "generation/portrait-study/direction.txt": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\portrait-a\\direction.txt",
+      "sha256": "3bbb12320e76d5e1ea01b59df4c6718b58e721b78fb13b2e884a5d6e51bbeb69"
+    },
+    "generation/portrait-study/request.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\portrait-a\\request.json",
+      "sha256": "6a6c995a0423d2197bf4cc4abe81fe1c37a32faadbd0eb58c44d9db8da7a2e9e"
+    },
+    "generation/portrait-study/opening.png": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\portrait-a\\opening.png",
+      "sha256": "6cbbd5598633035523481b8d41a7633890f2df25b8e799bfc4079f6d05186e75"
+    },
+    "generation/portrait-study/identity.png": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\portrait-a\\identity.png",
+      "sha256": "578375a7c511a223a7439c6ae6f32cea7f70badcd241b04671b6f0a63d7f0992"
+    },
+    "generation/portrait-study/selected-native-frame.png": {
+      "source": "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\output\\Carmen_Departure_20261127_Portrait_A\\frame_00017_.png",
+      "sha256": "c3e0425cbe612bdde549d17100433fee103229e20c885423d4b34e4b51dc5efd"
+    },
+    "generation/portrait-study/selected-local-frame.png": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\portrait-a\\frame-16.png",
+      "sha256": "ffce72351b9ff35ab2bc016a7e1aa3503e2c437d2d67cd7482532ff68320ebd7"
+    },
+    "generation/audio-review.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\take-b\\audio-review.json",
+      "sha256": "10914abd2bd2b01469a610d5c367b672e5e802b814f92b1a7a75604957f314db"
+    }
+  },
+  "runtime_files": {
+    "character_preview/cinematic/media/carmen_intro.ogv": "635845ea401b14c7e2b4ce07b68795be0d6ece3fcdc9a6e6265387ebce12da8d",
+    "character_preview/cinematic/media/carmen_end.webp": "b1fa2f7e95ec3f15cbadd071c8cfe30f6613c9c602adba7d1a469491db8ffc03",
+    "character_preview/cinematic/media/carmen_end.webp.import": "f2ae18cc02ab7498567430ef373f796c127668d1bd50b4ef3032ee9be8a94e84",
+    "character_preview/cinematic/character_select.gd": "d467c536f484c733cf46f5b209edb9b41455e8c550e877e46ccb229d89f15672"
+  },
+  "user_decision": {
+    "status": "provisionally_accepted_with_remaining_issues",
+    "recorded_at": "2026-11-27T23:59:54+08:00",
+    "user_feedback_excerpt": "还行吧，先这样吧，虽然细节还有不少问题",
+    "scope": "当前Carmen短片暂用并接入选角界面，保留现有视觉限制。",
+    "sha256": "21d24eb8587b509effcbd02bfc0974f155315c5ca22eb5c3382b534513cb041c"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "updated": "2026-11-28T17:47:25.6225946+08:00",
+  "state": "five_second_a_success_preview_ready",
+  "service_pid": 21960,
+  "service_port": 8190,
+  "runtime_ready": true,
+  "smoke_prepared": true,
+  "five_second_prepared": true,
+  "trials_submitted": true,
+  "system_pagefile_modified": true,
+  "downloads": [
+    {
+      "file": "loras/pi_h3_4step_dwd_adapter_int8_convrot.safetensors",
+      "url": "https://huggingface.co/Lakonik/pi-H3/resolve/main/pi_h3_4step_dwd_adapter_int8_convrot.safetensors",
+      "size": 2192176240,
+      "sha256": "a2fa1caae2cd4a12f85cc3eccd2a360fe9dabf430623d47deca619605e96ee6d",
+      "path": "E:\\AI\\pi-h3-lab\\models\\loras\\pi_h3_4step_dwd_adapter_int8_convrot.safetensors",
+      "verified": true
+    },
+    {
+      "file": "diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+      "size": 20970379616,
+      "sha256": "e889202c41dafb67b10d67b97f0d8541508036a6090af23425a5c2615d03c47a",
+      "path": "E:\\AI\\pi-h3-lab\\models\\diffusion_models\\minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+      "verified": true
+    }
+  ],
+  "queue": {
+    "queue_running": [],
+    "queue_pending": []
+  },
+  "last_service_pid": 26700,
+  "runtime_installed": true,
+  "dependency_integrity_passed": true,
+  "queue_check": "empty before first submission",
+  "restart_evidence": "restart-1530/重启核对.md",
+  "download_process_running": false,
+  "download_workers_on_next_resume": 2,
+  "download_pid": 7620,
+  "download_log": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\pi-h3-review\\download-20261128-154218.log",
+  "download_exit_code": 0,
+  "active_trial": null,
+  "prompt_id": "44f2bb1a-6e2c-450d-8a72-6f89d4f03402",
+  "user_authorization": "2026-11-28: 那开始生视频，还是以忍者先试试",
+  "smoke_success": true,
+  "smoke_technical_pass": true,
+  "smoke_duration_seconds": 175.47,
+  "last_trial": "five-second-a",
+  "five_second_success": true,
+  "five_second_technical_pass": true,
+  "visual_status": "needs_revision_user_feedback_analysis_only",
+  "preview": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\pi-h3-review\\five-second-a\\preview.mp4",
+  "models_unload_requested": true,
+  "post_release_available_ram_gib": 19.37,
+  "post_release_process_rss_gib": 0.48,
+  "post_release_c_free_gib": 9.9,
+  "system_pagefile_status": "configured_pending_restart",
+  "system_pagefile_evidence": "pagefile-migration-20261128",
+  "quality_analysis": "quality-analysis/原因分析.md"
+}

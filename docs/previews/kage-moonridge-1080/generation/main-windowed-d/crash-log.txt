@@ -1,0 +1,187 @@
+[32m[INFO][0m setup plugin alembic.autogenerate.schemas
+[32m[INFO][0m setup plugin alembic.autogenerate.tables
+[32m[INFO][0m setup plugin alembic.autogenerate.types
+[32m[INFO][0m setup plugin alembic.autogenerate.constraints
+[32m[INFO][0m setup plugin alembic.autogenerate.defaults
+[32m[INFO][0m setup plugin alembic.autogenerate.comments
+[32m[INFO][0m setup plugin alembic.ext.checkconstraint_byname
+[1m[33m[WARNING][0m On windows we are currently forcing single GPU mode in ComfyUI due to a Nvidia related issue, if you want to disable this use: --cuda-device all
+[32m[INFO][0m Found comfy_kitchen backend eager: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'convrot_w4a4_linear', 'dequantize_convrot_w4a4_weight', 'dequantize_int8_convrot_weight', 'dequantize_int8_convrot_weight_dtype', 'dequantize_int8_embedding', 'dequantize_int8_simple', 'dequantize_int8_simple_dtype', 'dequantize_mxfp8', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'dequantize_w4a8_int8_weight', 'fp16_conv3d', 'fp16_conv3d_out', 'fp16_linear', 'gemv_awq_w4a16', 'group_norm_silu_pad3d', 'group_norm_silu_pad3d_out', 'group_norm_stats3d', 'int8_linear', 'int8_linear_modulated', 'int8_linear_rms_modulated', 'na3d', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'w4a8_int8_linear', 'w4a8_packed_linear']}
+[32m[INFO][0m Found comfy_kitchen backend hip: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'convrot_w4a4_linear', 'dequantize_convrot_w4a4_weight', 'dequantize_int8_convrot_weight_dtype', 'dequantize_int8_simple_dtype', 'dequantize_per_tensor_fp8', 'dequantize_w4a8_int8_weight', 'fp16_conv3d', 'fp16_conv3d_out', 'fp16_linear', 'gemv_awq_w4a16', 'group_norm_silu_pad3d', 'group_norm_silu_pad3d_out', 'group_norm_stats3d', 'int8_linear', 'int8_linear_modulated', 'int8_linear_rms_modulated', 'na3d', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'w4a8_int8_linear']}
+[32m[INFO][0m Found comfy_kitchen backend cuda: {'available': True, 'disabled': True, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'closest_point_on_mesh', 'connected_components', 'convrot_w4a4_linear', 'delaunay3d', 'dequantize_convrot_w4a4_weight', 'dequantize_int8_convrot_weight', 'dequantize_int8_convrot_weight_dtype', 'dequantize_int8_simple', 'dequantize_int8_simple_dtype', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'dequantize_w4a8_int8_weight', 'edge_collapse_checks', 'fp16_conv3d', 'fp16_conv3d_out', 'fp16_linear', 'gemv_awq_w4a16', 'group_norm_silu_pad3d', 'group_norm_silu_pad3d_out', 'group_norm_stats3d', 'mesh_bvh', 'min_cut', 'na3d', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'w4a8_int8_linear', 'w4a8_packed_linear']}
+[32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
+[32m[INFO][0m Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
+[32m[INFO][0m Checkpoint files will always be loaded safely.
+[32m[INFO][0m Total VRAM 12528 MB, total RAM 32043 MB
+[32m[INFO][0m pytorch version: 2.13.0+rocm10.0.0
+[32m[INFO][0m Set: torch.backends.cudnn.enabled = False for better AMD performance.
+[32m[INFO][0m AMD arch: gfx1103
+[32m[INFO][0m ROCm version: (7, 15)
+[32m[INFO][0m Set vram state to: NORMAL_VRAM
+[32m[INFO][0m Device: cuda:0 AMD Radeon 780M Graphics : native
+[32m[INFO][0m Using pytorch attention
+[32m[INFO][0m Python version: 3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]
+[32m[INFO][0m ComfyUI version: 0.44.0
+[32m[INFO][0m comfy-aimdo version: 0.6.0
+[32m[INFO][0m comfy-kitchen version: 0.2.40
+[1m[33m[WARNING][0m Dynamic vram disabled with argument. If you have any issues with dynamic vram enabled please give us a detailed reports as this argument will be removed soon. If you use gguf we recommend keeping dynamic vram enabled and using native ComfyUI model formats instead. ComfyUI native formats like fp8, int8 and w4a8 will be faster even if they are larger than your memory.
+[32m[INFO][0m comfyui-frontend-package version: 1.57.6
+[32m[INFO][0m comfyui-workflow-templates version: 0.11.101
+[32m[INFO][0m comfyui-embedded-docs version: 0.5.16
+[32m[INFO][0m comfy-aimdo version: 0.6.0
+[32m[INFO][0m comfy-kitchen version: 0.2.40
+[32m[INFO][0m [Prompt Server] web root: E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\python_embeded\Lib\site-packages\comfyui_frontend_package\static
+[32m[INFO][0m Asset seeder disabled
+[32m[INFO][0m No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+[32m[INFO][0m [ClipProj] graph watch installed
+[32m[INFO][0m [ClipProj] unload hook installed
+[32m[INFO][0m ComfyUI-GGUF: Allowing full torch compile
+[1m[31m[ERROR][0m Qwen3-TTS nodes disabled: importing the 'qwen-tts' package failed (it is either not installed, or version-incompatible with the installed transformers). Every other node in this pack still works. See the traceback below.
+Traceback (most recent call last):
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\custom_nodes\ComfyUI-GGUF-Loader\nodes\qwen_tts.py", line 242, in <module>
+    from qwen_tts import Qwen3TTSModel
+ModuleNotFoundError: No module named 'qwen_tts'
+[32m[INFO][0m 
+Import times for custom nodes:
+[32m[INFO][0m    0.0 seconds: E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\custom_nodes\websocket_image_save.py
+[32m[INFO][0m    0.0 seconds: E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\custom_nodes\ComfyUI-ClipProj
+[32m[INFO][0m    0.3 seconds: E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\custom_nodes\ComfyUI-GGUF-Loader
+[32m[INFO][0m 
+[32m[INFO][0m Disabling intermediate node cache.
+[32m[INFO][0m ComfyUI is developed by Comfy Org. We also offer commercial products to deploy ComfyUI as scalable cloud endpoints. Visit platform.comfy.org/ascii for more information.
+[32m[INFO][0m Starting server
+
+[32m[INFO][0m To see the GUI go to: http://127.0.0.1:8188
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=False paths=['E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\models\\vae\\minimax_h3_audio_vae_fp32.safetensors']
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.float16
+[32m[INFO][0m Model storage policy: fast_disk=False paths=['E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\models\\vae\\minimax_h3_video_vae_int8_convrot.safetensors']
+[32m[INFO][0m Found quantization metadata version 1
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.float16
+[32m[INFO][0m Found quantization metadata version 1
+[32m[INFO][0m Using MixedPrecisionOps for text encoder
+[32m[INFO][0m Model storage policy: fast_disk=False paths=['E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\models\\text_encoders\\qwen3vl_4b_int8_convrot.safetensors']
+[32m[INFO][0m Requested to load Krea2TEModel_
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m loaded completely;  4633.34 MB loaded, full load: True
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cuda:0, dtype: torch.bfloat16
+[32m[INFO][0m [ClipProj] mmh3-4b-ClipProj-v3.1.safetensors | tap 24 | 2560 -> 5120 | cos_test 0.6874
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Unloaded partially: 1185.27 MB freed, 3448.07 MB remains loaded, 50.02 MB buffer reserved, lowvram patches: 0
+[32m[INFO][0m gguf qtypes: F16 (54), F32 (417), Q4_K (211)
+[32m[INFO][0m model weight dtype torch.bfloat16, manual cast: None
+[32m[INFO][0m model_type FLOW_AV
+[32m[INFO][0m Model storage policy: fast_disk=False paths=[]
+[1m[33m[WARNING][0m unet unexpected: ['blocks.0.attn.qkv_proj.input_scale', 'blocks.0.attn.out_proj.input_scale', 'blocks.0.mlp.fc1.input_scale', 'blocks.1.attn.qkv_proj.input_scale', 'blocks.1.attn.out_proj.input_scale', 'blocks.1.mlp.fc1.input_scale', 'blocks.2.attn.qkv_proj.input_scale', 'blocks.2.attn.out_proj.input_scale', 'blocks.2.mlp.fc1.input_scale', 'blocks.3.attn.qkv_proj.input_scale', 'blocks.3.attn.out_proj.input_scale', 'blocks.3.mlp.fc1.input_scale', 'blocks.4.attn.qkv_proj.input_scale', 'blocks.4.attn.out_proj.input_scale', 'blocks.4.mlp.fc1.input_scale', 'blocks.5.attn.qkv_proj.input_scale', 'blocks.5.attn.out_proj.input_scale', 'blocks.5.mlp.fc1.input_scale', 'blocks.6.attn.qkv_proj.input_scale', 'blocks.6.attn.out_proj.input_scale', 'blocks.6.mlp.fc1.input_scale', 'blocks.7.attn.qkv_proj.input_scale', 'blocks.7.attn.out_proj.input_scale', 'blocks.7.mlp.fc1.input_scale', 'blocks.8.attn.qkv_proj.input_scale', 'blocks.8.attn.out_proj.input_scale', 'blocks.8.mlp.fc1.input_scale', 'blocks.9.attn.qkv_proj.input_scale', 'blocks.9.attn.out_proj.input_scale', 'blocks.9.mlp.fc1.input_scale', 'blocks.10.attn.qkv_proj.input_scale', 'blocks.10.attn.out_proj.input_scale', 'blocks.10.mlp.fc1.input_scale', 'blocks.11.attn.qkv_proj.input_scale', 'blocks.11.attn.out_proj.input_scale', 'blocks.11.mlp.fc1.input_scale', 'blocks.12.attn.qkv_proj.input_scale', 'blocks.12.attn.out_proj.input_scale', 'blocks.12.mlp.fc1.input_scale', 'blocks.13.attn.qkv_proj.input_scale', 'blocks.13.attn.out_proj.input_scale', 'blocks.13.mlp.fc1.input_scale', 'blocks.14.attn.qkv_proj.input_scale', 'blocks.14.attn.out_proj.input_scale', 'blocks.14.mlp.fc1.input_scale', 'blocks.15.attn.qkv_proj.input_scale', 'blocks.15.attn.out_proj.input_scale', 'blocks.15.mlp.fc1.input_scale', 'blocks.16.attn.qkv_proj.input_scale', 'blocks.16.attn.out_proj.input_scale', 'blocks.16.mlp.fc1.input_scale', 'blocks.17.attn.qkv_proj.input_scale', 'blocks.17.attn.out_proj.input_scale', 'blocks.17.mlp.fc1.input_scale', 'blocks.18.attn.qkv_proj.input_scale', 'blocks.18.attn.out_proj.input_scale', 'blocks.18.mlp.fc1.input_scale', 'blocks.19.attn.qkv_proj.input_scale', 'blocks.19.attn.out_proj.input_scale', 'blocks.19.mlp.fc1.input_scale', 'blocks.20.attn.qkv_proj.input_scale', 'blocks.20.attn.out_proj.input_scale', 'blocks.20.mlp.fc1.input_scale', 'blocks.21.attn.qkv_proj.input_scale', 'blocks.21.attn.out_proj.input_scale', 'blocks.21.mlp.fc1.input_scale', 'blocks.22.attn.qkv_proj.input_scale', 'blocks.22.attn.out_proj.input_scale', 'blocks.22.mlp.fc1.input_scale', 'blocks.23.attn.qkv_proj.input_scale', 'blocks.23.attn.out_proj.input_scale', 'blocks.23.mlp.fc1.input_scale', 'blocks.24.attn.qkv_proj.input_scale', 'blocks.24.attn.out_proj.input_scale', 'blocks.24.mlp.fc1.input_scale', 'blocks.25.attn.qkv_proj.input_scale', 'blocks.25.attn.out_proj.input_scale', 'blocks.25.mlp.fc1.input_scale', 'blocks.26.attn.qkv_proj.input_scale', 'blocks.26.attn.out_proj.input_scale', 'blocks.26.mlp.fc1.input_scale', 'blocks.27.attn.qkv_proj.input_scale', 'blocks.27.attn.out_proj.input_scale', 'blocks.27.mlp.fc1.input_scale', 'blocks.28.attn.qkv_proj.input_scale', 'blocks.28.attn.out_proj.input_scale', 'blocks.28.mlp.fc1.input_scale', 'blocks.29.attn.qkv_proj.input_scale', 'blocks.29.attn.out_proj.input_scale', 'blocks.29.mlp.fc1.input_scale', 'blocks.30.attn.qkv_proj.input_scale', 'blocks.30.attn.out_proj.input_scale', 'blocks.30.mlp.fc1.input_scale', 'blocks.31.attn.qkv_proj.input_scale', 'blocks.31.attn.out_proj.input_scale', 'blocks.31.mlp.fc1.input_scale', 'blocks.32.attn.qkv_proj.input_scale', 'blocks.32.attn.out_proj.input_scale', 'blocks.32.mlp.fc1.input_scale', 'blocks.33.attn.qkv_proj.input_scale', 'blocks.33.attn.out_proj.input_scale', 'blocks.33.mlp.fc1.input_scale', 'blocks.34.attn.qkv_proj.input_scale', 'blocks.34.attn.out_proj.input_scale', 'blocks.34.mlp.fc1.input_scale', 'blocks.35.attn.qkv_proj.input_scale', 'blocks.35.attn.out_proj.input_scale', 'blocks.35.mlp.fc1.input_scale', 'blocks.36.attn.qkv_proj.input_scale', 'blocks.36.attn.out_proj.input_scale', 'blocks.36.mlp.fc1.input_scale', 'blocks.37.attn.qkv_proj.input_scale', 'blocks.37.attn.out_proj.input_scale', 'blocks.37.mlp.fc1.input_scale', 'blocks.38.attn.qkv_proj.input_scale', 'blocks.38.attn.out_proj.input_scale', 'blocks.38.mlp.fc1.input_scale', 'blocks.39.attn.qkv_proj.input_scale', 'blocks.39.attn.out_proj.input_scale', 'blocks.39.mlp.fc1.input_scale', 'blocks.40.attn.qkv_proj.input_scale', 'blocks.40.attn.out_proj.input_scale', 'blocks.40.mlp.fc1.input_scale', 'blocks.41.attn.qkv_proj.input_scale', 'blocks.41.attn.out_proj.input_scale', 'blocks.41.mlp.fc1.input_scale', 'blocks.42.attn.qkv_proj.input_scale', 'blocks.42.attn.out_proj.input_scale', 'blocks.42.mlp.fc1.input_scale', 'blocks.43.attn.qkv_proj.input_scale', 'blocks.43.attn.out_proj.input_scale', 'blocks.43.mlp.fc1.input_scale', 'blocks.44.attn.qkv_proj.input_scale', 'blocks.44.attn.out_proj.input_scale', 'blocks.44.mlp.fc1.input_scale', 'blocks.45.attn.qkv_proj.input_scale', 'blocks.45.attn.out_proj.input_scale', 'blocks.45.mlp.fc1.input_scale', 'blocks.46.attn.qkv_proj.input_scale', 'blocks.46.attn.out_proj.input_scale', 'blocks.46.mlp.fc1.input_scale', 'blocks.47.attn.qkv_proj.input_scale', 'blocks.47.attn.out_proj.input_scale', 'blocks.47.mlp.fc1.input_scale', 'blocks.48.attn.qkv_proj.input_scale', 'blocks.48.attn.out_proj.input_scale', 'blocks.48.mlp.fc1.input_scale', 'blocks.49.attn.qkv_proj.input_scale', 'blocks.49.attn.out_proj.input_scale', 'blocks.49.mlp.fc1.input_scale']
+[32m[INFO][0m Requested to load MiniMaxH3VideoVAE
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m loaded partially; 0.00 MB usable, 0.00 MB loaded, 2665.86 MB offloaded, 54.00 MB buffer reserved, lowvram patches: 0
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m loaded partially; 0.00 MB usable, 0.00 MB loaded, 2665.86 MB offloaded, 54.00 MB buffer reserved, lowvram patches: 0
+[32m[INFO][0m Requested to load MiniMaxH3
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m loaded partially; 0.00 MB usable, 0.00 MB loaded, 11153.49 MB offloaded, 376.69 MB buffer reserved, lowvram patches: 0
+  0%|          | 0/8 [00:00<?, ?it/s][32m[INFO][0m 
+Using context windows: Context length 27 with overlap 17 for 37 frames.
+[32m[INFO][0m Context window 1/2: frames 0-26 of 37
+[W1128 06:58:48.000000000 HIPCachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 3462397952 bytes (free: 0, total: 13136642048).
+[32m[INFO][0m Interrupting prompt 59e8310d-7a44-4a96-8b10-eaf2a96f71c1
+  0%|          | 0/8 [11:45<?, ?it/s]
+[32m[INFO][0m Processing interrupted
+[32m[INFO][0m [32mPrompt executed in 00:16:18[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=False paths=['E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\models\\vae\\minimax_h3_audio_vae_fp32.safetensors']
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.float16
+[32m[INFO][0m Model storage policy: fast_disk=False paths=['E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\models\\vae\\minimax_h3_video_vae_int8_convrot.safetensors']
+[32m[INFO][0m Found quantization metadata version 1
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.float16
+[32m[INFO][0m Found quantization metadata version 1
+[32m[INFO][0m Using MixedPrecisionOps for text encoder
+[32m[INFO][0m Model storage policy: fast_disk=False paths=['E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\models\\text_encoders\\qwen3vl_4b_int8_convrot.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.bfloat16
+[32m[INFO][0m [ClipProj] mmh3-4b-ClipProj-v3.1.safetensors | tap 24 | 2560 -> 5120 | cos_test 0.6874
+[32m[INFO][0m Requested to load Krea2TEModel_
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m loaded partially; 0.00 MB usable, 0.00 MB loaded, 4632.97 MB offloaded, 1855.27 MB buffer reserved, lowvram patches: 0
+[32m[INFO][0m gguf qtypes: F16 (54), F32 (417), Q4_K (211)
+[32m[INFO][0m model weight dtype torch.bfloat16, manual cast: None
+[32m[INFO][0m model_type FLOW_AV
+[32m[INFO][0m Model storage policy: fast_disk=False paths=[]
+[1m[33m[WARNING][0m unet unexpected: ['blocks.0.attn.qkv_proj.input_scale', 'blocks.0.attn.out_proj.input_scale', 'blocks.0.mlp.fc1.input_scale', 'blocks.1.attn.qkv_proj.input_scale', 'blocks.1.attn.out_proj.input_scale', 'blocks.1.mlp.fc1.input_scale', 'blocks.2.attn.qkv_proj.input_scale', 'blocks.2.attn.out_proj.input_scale', 'blocks.2.mlp.fc1.input_scale', 'blocks.3.attn.qkv_proj.input_scale', 'blocks.3.attn.out_proj.input_scale', 'blocks.3.mlp.fc1.input_scale', 'blocks.4.attn.qkv_proj.input_scale', 'blocks.4.attn.out_proj.input_scale', 'blocks.4.mlp.fc1.input_scale', 'blocks.5.attn.qkv_proj.input_scale', 'blocks.5.attn.out_proj.input_scale', 'blocks.5.mlp.fc1.input_scale', 'blocks.6.attn.qkv_proj.input_scale', 'blocks.6.attn.out_proj.input_scale', 'blocks.6.mlp.fc1.input_scale', 'blocks.7.attn.qkv_proj.input_scale', 'blocks.7.attn.out_proj.input_scale', 'blocks.7.mlp.fc1.input_scale', 'blocks.8.attn.qkv_proj.input_scale', 'blocks.8.attn.out_proj.input_scale', 'blocks.8.mlp.fc1.input_scale', 'blocks.9.attn.qkv_proj.input_scale', 'blocks.9.attn.out_proj.input_scale', 'blocks.9.mlp.fc1.input_scale', 'blocks.10.attn.qkv_proj.input_scale', 'blocks.10.attn.out_proj.input_scale', 'blocks.10.mlp.fc1.input_scale', 'blocks.11.attn.qkv_proj.input_scale', 'blocks.11.attn.out_proj.input_scale', 'blocks.11.mlp.fc1.input_scale', 'blocks.12.attn.qkv_proj.input_scale', 'blocks.12.attn.out_proj.input_scale', 'blocks.12.mlp.fc1.input_scale', 'blocks.13.attn.qkv_proj.input_scale', 'blocks.13.attn.out_proj.input_scale', 'blocks.13.mlp.fc1.input_scale', 'blocks.14.attn.qkv_proj.input_scale', 'blocks.14.attn.out_proj.input_scale', 'blocks.14.mlp.fc1.input_scale', 'blocks.15.attn.qkv_proj.input_scale', 'blocks.15.attn.out_proj.input_scale', 'blocks.15.mlp.fc1.input_scale', 'blocks.16.attn.qkv_proj.input_scale', 'blocks.16.attn.out_proj.input_scale', 'blocks.16.mlp.fc1.input_scale', 'blocks.17.attn.qkv_proj.input_scale', 'blocks.17.attn.out_proj.input_scale', 'blocks.17.mlp.fc1.input_scale', 'blocks.18.attn.qkv_proj.input_scale', 'blocks.18.attn.out_proj.input_scale', 'blocks.18.mlp.fc1.input_scale', 'blocks.19.attn.qkv_proj.input_scale', 'blocks.19.attn.out_proj.input_scale', 'blocks.19.mlp.fc1.input_scale', 'blocks.20.attn.qkv_proj.input_scale', 'blocks.20.attn.out_proj.input_scale', 'blocks.20.mlp.fc1.input_scale', 'blocks.21.attn.qkv_proj.input_scale', 'blocks.21.attn.out_proj.input_scale', 'blocks.21.mlp.fc1.input_scale', 'blocks.22.attn.qkv_proj.input_scale', 'blocks.22.attn.out_proj.input_scale', 'blocks.22.mlp.fc1.input_scale', 'blocks.23.attn.qkv_proj.input_scale', 'blocks.23.attn.out_proj.input_scale', 'blocks.23.mlp.fc1.input_scale', 'blocks.24.attn.qkv_proj.input_scale', 'blocks.24.attn.out_proj.input_scale', 'blocks.24.mlp.fc1.input_scale', 'blocks.25.attn.qkv_proj.input_scale', 'blocks.25.attn.out_proj.input_scale', 'blocks.25.mlp.fc1.input_scale', 'blocks.26.attn.qkv_proj.input_scale', 'blocks.26.attn.out_proj.input_scale', 'blocks.26.mlp.fc1.input_scale', 'blocks.27.attn.qkv_proj.input_scale', 'blocks.27.attn.out_proj.input_scale', 'blocks.27.mlp.fc1.input_scale', 'blocks.28.attn.qkv_proj.input_scale', 'blocks.28.attn.out_proj.input_scale', 'blocks.28.mlp.fc1.input_scale', 'blocks.29.attn.qkv_proj.input_scale', 'blocks.29.attn.out_proj.input_scale', 'blocks.29.mlp.fc1.input_scale', 'blocks.30.attn.qkv_proj.input_scale', 'blocks.30.attn.out_proj.input_scale', 'blocks.30.mlp.fc1.input_scale', 'blocks.31.attn.qkv_proj.input_scale', 'blocks.31.attn.out_proj.input_scale', 'blocks.31.mlp.fc1.input_scale', 'blocks.32.attn.qkv_proj.input_scale', 'blocks.32.attn.out_proj.input_scale', 'blocks.32.mlp.fc1.input_scale', 'blocks.33.attn.qkv_proj.input_scale', 'blocks.33.attn.out_proj.input_scale', 'blocks.33.mlp.fc1.input_scale', 'blocks.34.attn.qkv_proj.input_scale', 'blocks.34.attn.out_proj.input_scale', 'blocks.34.mlp.fc1.input_scale', 'blocks.35.attn.qkv_proj.input_scale', 'blocks.35.attn.out_proj.input_scale', 'blocks.35.mlp.fc1.input_scale', 'blocks.36.attn.qkv_proj.input_scale', 'blocks.36.attn.out_proj.input_scale', 'blocks.36.mlp.fc1.input_scale', 'blocks.37.attn.qkv_proj.input_scale', 'blocks.37.attn.out_proj.input_scale', 'blocks.37.mlp.fc1.input_scale', 'blocks.38.attn.qkv_proj.input_scale', 'blocks.38.attn.out_proj.input_scale', 'blocks.38.mlp.fc1.input_scale', 'blocks.39.attn.qkv_proj.input_scale', 'blocks.39.attn.out_proj.input_scale', 'blocks.39.mlp.fc1.input_scale', 'blocks.40.attn.qkv_proj.input_scale', 'blocks.40.attn.out_proj.input_scale', 'blocks.40.mlp.fc1.input_scale', 'blocks.41.attn.qkv_proj.input_scale', 'blocks.41.attn.out_proj.input_scale', 'blocks.41.mlp.fc1.input_scale', 'blocks.42.attn.qkv_proj.input_scale', 'blocks.42.attn.out_proj.input_scale', 'blocks.42.mlp.fc1.input_scale', 'blocks.43.attn.qkv_proj.input_scale', 'blocks.43.attn.out_proj.input_scale', 'blocks.43.mlp.fc1.input_scale', 'blocks.44.attn.qkv_proj.input_scale', 'blocks.44.attn.out_proj.input_scale', 'blocks.44.mlp.fc1.input_scale', 'blocks.45.attn.qkv_proj.input_scale', 'blocks.45.attn.out_proj.input_scale', 'blocks.45.mlp.fc1.input_scale', 'blocks.46.attn.qkv_proj.input_scale', 'blocks.46.attn.out_proj.input_scale', 'blocks.46.mlp.fc1.input_scale', 'blocks.47.attn.qkv_proj.input_scale', 'blocks.47.attn.out_proj.input_scale', 'blocks.47.mlp.fc1.input_scale', 'blocks.48.attn.qkv_proj.input_scale', 'blocks.48.attn.out_proj.input_scale', 'blocks.48.mlp.fc1.input_scale', 'blocks.49.attn.qkv_proj.input_scale', 'blocks.49.attn.out_proj.input_scale', 'blocks.49.mlp.fc1.input_scale']
+[32m[INFO][0m Requested to load MiniMaxH3VideoVAE
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m loaded partially; 0.00 MB usable, 0.00 MB loaded, 2665.86 MB offloaded, 54.00 MB buffer reserved, lowvram patches: 0
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m loaded partially; 0.00 MB usable, 0.00 MB loaded, 2665.86 MB offloaded, 54.00 MB buffer reserved, lowvram patches: 0
+[32m[INFO][0m Requested to load MiniMaxH3
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m loaded partially; 0.00 MB usable, 0.00 MB loaded, 11153.49 MB offloaded, 376.69 MB buffer reserved, lowvram patches: 0
+  0%|          | 0/8 [00:00<?, ?it/s][32m[INFO][0m 
+Using context windows: Context length 17 with overlap 7 for 37 frames.
+[32m[INFO][0m Context window 1/3: frames 0-16 of 37
+Fatal Python error: Aborted
+
+Stack (most recent call first):
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy\model_management.py", line 1606 in cast_to
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy\ops.py", line 440 in cast_bias_weight
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy\ops.py", line 490 in __init__
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy\ops.py", line 752 in cast_weight
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy\ops.py", line 755 in forward_comfy_cast_weights
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy\ops.py", line 761 in forward
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\python_embeded\Lib\site-packages\torch\nn\modules\module.py", line 1789 in _call_impl
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\python_embeded\Lib\site-packages\torch\nn\modules\module.py", line 1778 in _wrapped_call_impl
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy\ldm\minimax\model.py", line 297 in forward
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\python_embeded\Lib\site-packages\torch\nn\modules\module.py", line 1789 in _call_impl
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\python_embeded\Lib\site-packages\torch\nn\modules\module.py", line 1778 in _wrapped_call_impl
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy\ldm\minimax\model.py", line 772 in _forward
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy\patcher_extension.py", line 113 in execute
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy\ldm\minimax\model.py", line 623 in forward
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\python_embeded\Lib\site-packages\torch\nn\modules\module.py", line 1789 in _call_impl
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\python_embeded\Lib\site-packages\torch\nn\modules\module.py", line 1778 in _wrapped_call_impl
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy\model_base.py", line 257 in _apply_model
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy\patcher_extension.py", line 113 in execute
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy\model_base.py", line 213 in apply_model
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy\samplers.py", line 335 in _calc_cond_batch
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy\patcher_extension.py", line 113 in execute
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy\samplers.py", line 219 in _calc_cond_batch_outer
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy\context_windows.py", line 698 in evaluate_context_windows
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy\context_windows.py", line 601 in execute
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy\samplers.py", line 212 in calc_cond_batch
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy\samplers.py", line 620 in sampling_function
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy\samplers.py", line 1218 in predict_noise
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy\patcher_extension.py", line 113 in execute
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy\samplers.py", line 1215 in outer_predict_noise
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy\samplers.py", line 1208 in __call__
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy\samplers.py", line 640 in __call__
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy\k_diffusion\sampling.py", line 1486 in res_multistep
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\python_embeded\Lib\site-packages\torch\utils\_contextlib.py", line 124 in decorate_context
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy\k_diffusion\sampling.py", line 1528 in sample_res_multistep
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\python_embeded\Lib\site-packages\torch\utils\_contextlib.py", line 124 in decorate_context
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy\samplers.py", line 1005 in sample
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy\patcher_extension.py", line 113 in execute
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy\samplers.py", line 1238 in inner_sample
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy\samplers.py", line 1263 in outer_sample
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy\patcher_extension.py", line 113 in execute
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy\samplers.py", line 1336 in sample
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy_extras\nodes_custom_sampler.py", line 1055 in execute
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy_api\latest\_io.py", line 2219 in EXECUTE_NORMALIZED
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\comfy_api\internal\__init__.py", line 149 in wrapped_func
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\execution.py", line 315 in process_inputs
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\execution.py", line 327 in _async_map_node_over_list
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\execution.py", line 353 in get_output_data
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\execution.py", line 556 in execute
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\execution.py", line 796 in execute_async
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\custom_nodes\ComfyUI-ClipProj\clipproj_pinning.py", line 284 in execute_async
+  File "asyncio\events.py", line 89 in _run
+  File "asyncio\base_events.py", line 2040 in _run_once
+  File "asyncio\base_events.py", line 683 in run_forever
+  File "asyncio\base_events.py", line 712 in run_until_complete
+  File "asyncio\runners.py", line 118 in run
+  File "asyncio\runners.py", line 195 in run
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\execution.py", line 734 in execute
+  File "E:\AI\minimax-h3-minimal\ComfyUI_windows_portable\ComfyUI\main.py", line 384 in prompt_worker
+  File "threading.py", line 992 in run
+  File "threading.py", line 1041 in _bootstrap_inner
+  File "threading.py", line 1012 in _bootstrap
+
+Extension modules: yaml._yaml, sqlalchemy.util._collections_cy, sqlalchemy.util._immutabledict_cy, sqlalchemy.sql._util_cy, sqlalchemy.sql._cache_key_cy, sqlalchemy.engine._processors_cy, sqlalchemy.engine._util_cy, sqlalchemy.engine._row_cy, sqlalchemy.engine._result_cy, markupsafe._speedups, PIL._imaging, numpy._core._multiarray_umath, numpy.linalg._umath_linalg, torch._C, torch._C._dynamo.autograd_compiler, torch._C._dynamo.eval_frame, torch._C._dynamo.guards, torch._C._dynamo.utils, torch._C._fft, torch._C._linalg, torch._C._nested, torch._C._nn, torch._C._sparse, torch._C._special, numpy.random._common, numpy.random.bit_generator, numpy.random._bounded_integers, numpy.random._pcg64, numpy.random._generator, numpy.random._mt19937, numpy.random._philox, numpy.random._sfc64, numpy.random.mtrand, psutil._psutil_windows, PIL._imagingft, _cyutility, scipy._cyutility, scipy._lib._ccallback_c, charset_normalizer.md, charset_normalizer.cd, scipy.ndimage._nd_image, scipy.ndimage._rank_filter_1d, scipy.special._ufuncs_cxx, scipy.linalg._fblas, scipy.linalg._flapack, scipy.linalg._batched_linalg, scipy.linalg._cythonized_array_utils, scipy.linalg._solve_toeplitz, scipy.linalg._internal_matfuncs, scipy.linalg._linalg_pythran, scipy.linalg.cython_blas, scipy.linalg.cython_lapack, scipy.linalg._decomp_update, scipy.special._ellip_harm_2, scipy.special._special_ufuncs, scipy.special._gufuncs, scipy.special._ufuncs, scipy.special._specfun, scipy.special._comb, _ni_label, scipy.ndimage._ni_label, regex._regex, scipy.signal._sigtools, scipy._lib._uarray._uarray, scipy.signal._max_len_seq_inner, scipy.signal._upfirdn_apply, scipy.signal._spline, scipy.sparse._sparsetools, _csparsetools, scipy.sparse._csparsetools, scipy.spatial._ckdtree, scipy.spatial._hausdorff, scipy.spatial._distance_wrap, scipy._lib.messagestream, scipy.spatial._qhull, scipy.spatial._voronoi, scipy.spatial.transform._rotation_cy, scipy.spatial.transform._rigid_transform_cy, scipy.interpolate._fitpack, scipy.sparse.linalg._dsolve._superlu, scipy.sparse.linalg._eigen.arpack._arpacklib, scipy.sparse.linalg._propack, scipy.optimize._group_columns, scipy.optimize._trlib._trlib, scipy.optimize._lbfgsb, _moduleTNC, scipy.optimize._moduleTNC, scipy.optimize._slsqplib, scipy.optimize._minpack, scipy.optimize._lsq.givens_elimination, scipy.optimize._zeros, scipy.linalg._decomp_interpolative, scipy.optimize._bglu_dense, scipy.optimize._lsap, scipy.optimize._direct, scipy.interpolate._dierckx, scipy.interpolate._ppoly, scipy.interpolate._interpnd, scipy.interpolate._rbfinterp_pythran, scipy.interpolate._rgi_cython, scipy.signal._sosfilt, scipy.integrate._odepack, scipy.integrate._quadpack, scipy.integrate._vode, scipy.integrate._dop, scipy.special.cython_special, scipy.stats._stats, scipy.stats._biasedurn, scipy.stats._levy_stable.levyst, scipy.stats._stats_pythran, scipy.stats._ansari_swilk_statistics, scipy.sparse.csgraph._tools, scipy.sparse.csgraph._shortest_path, scipy.sparse.csgraph._traversal, scipy.sparse.csgraph._min_spanning_tree, scipy.sparse.csgraph._flow, scipy.sparse.csgraph._matching, scipy.sparse.csgraph._reordering, scipy.stats._sobol, scipy.stats._qmc_cy, scipy.stats._rcont.rcont, scipy.stats._qmvnt_cy, scipy.signal._peak_finding_utils, av._core, _cyutil, av._cyutil, av.logging, av.buffer, av.error, av.dictionary, av.container.pyio, av.format, av.index, av.rational, av.utils, av.stream, av.container.streams, av.opaque, av.packet, av.container.input, av.bitstream, av.container.output, av.container.core, av.codec.context, av.video.format, av.video.reformatter, av.sidedata.encparams, av.sidedata.motionvectors, av.sidedata.sidedata, av.plane, av.video.plane, av.video.frame, av.video.stream, av.codec.hwaccel, av.audio.format, av.codec.codec, av.frame, av.audio.layout, av.audio.plane, av.audio.frame, av.audio.stream, av.filter.link, av.filter.context, av.filter.graph, av.filter.filter, av.filter.loudnorm, av.audio.resampler, av.audio.codeccontext, av.audio.fifo, av.device, av.video.codeccontext, av.subtitles.stream, multidict._multidict, yarl._quoting_c, propcache._helpers_c, aiohttp._http_writer, aiohttp._http_parser, aiohttp._websocket.mask, aiohttp._websocket.reader_c, frozenlist._frozenlist, requests.packages.charset_normalizer.md, requests.packages.chardet.md, requests.packages.charset_normalizer.cd, requests.packages.chardet.cd (total: 184)

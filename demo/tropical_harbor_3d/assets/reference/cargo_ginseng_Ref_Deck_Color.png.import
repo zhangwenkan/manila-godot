@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://c60vw73pfecdw"
 path.s3tc="res://.godot/imported/cargo_ginseng_Ref_Deck_Color.png-0f37de78380fe8b2798cd75e38ac4600.s3tc.ctex"
+path.etc2="res://.godot/imported/cargo_ginseng_Ref_Deck_Color.png-0f37de78380fe8b2798cd75e38ac4600.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/cargo_ginseng_Ref_Deck_Color.png"
-dest_files=["res://.godot/imported/cargo_ginseng_Ref_Deck_Color.png-0f37de78380fe8b2798cd75e38ac4600.s3tc.ctex"]
+dest_files=["res://.godot/imported/cargo_ginseng_Ref_Deck_Color.png-0f37de78380fe8b2798cd75e38ac4600.s3tc.ctex", "res://.godot/imported/cargo_ginseng_Ref_Deck_Color.png-0f37de78380fe8b2798cd75e38ac4600.etc2.ctex"]
 
 [params]
 

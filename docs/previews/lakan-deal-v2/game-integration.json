@@ -1,0 +1,445 @@
+{
+  "state": "preview_integrated_pending_user_review",
+  "character": "Lakan Bautista",
+  "title": "一握成交",
+  "take": "take-b",
+  "recorded_at": "2026-11-28T02:25:23+08:00",
+  "visual_acceptance": "pending_user_review",
+  "media": {
+    "source": "docs\\previews\\lakan-deal-v2\\Lakan-一握成交.mp4",
+    "source_sha256": "d5021387585a3755291c25348726276836d0f52140764c1b1e70b96e79e3931f",
+    "video": "character_preview/cinematic/media/lakan_intro.ogv",
+    "video_sha256": "1c026eeaaab54f8e32f88281603e4d690f2e53157592ff2c7d9b8a30c75fbd9b",
+    "ending": "character_preview/cinematic/media/lakan_end.webp",
+    "ending_sha256": "29bc465487e50e3ae1a910bc790a5807ceae80959955e260151d3dc830b7f0a6",
+    "width": 864,
+    "height": 480,
+    "frames": 120,
+    "fps": 24,
+    "duration_seconds": 5,
+    "source_translation_px": [
+      224,
+      0
+    ],
+    "source_geometry_unchanged_before_encode": true,
+    "extension": "224 pixels on left, reflected scenery with sigma 13 blur fading to unchanged seam over 48 pixels",
+    "video_codec": "theora",
+    "video_quality": 8,
+    "pixel_format": "yuv420p",
+    "encode_yuv_matrix": "bt601",
+    "audio_codec": "vorbis",
+    "audio_quality": 5,
+    "audio_hz": 48000,
+    "audio_channels": 2,
+    "audio_decoded_samples_per_channel": 240000,
+    "audio_gain_applied": false,
+    "maximum_audio_frame_pts_offset_samples": 448,
+    "audio_pts_note": "Decoded Vorbis frame offsets are bounded by the same 448-sample offset observed in the existing Jack OGV; stream duration and total decoded samples are exactly five seconds.",
+    "complete_decode_and_timestamps_passed": true,
+    "poster_equals_decoded_video_last_frame": true,
+    "source_area_mean_absolute_rgb_error_after_encode": 2.554377794265747,
+    "limitations": [
+      "Theora and Vorbis are lossy transcodes",
+      "Left scenery extension is mirrored and blurred for the existing UI canvas"
+    ],
+    "staged_video": ".godot\\lakan-v2-integration\\staged\\lakan_intro.ogv",
+    "staged_ending": ".godot\\lakan-v2-integration\\staged\\lakan_end.webp"
+  },
+  "installation": {
+    "state": "installed",
+    "source_sha256": "d5021387585a3755291c25348726276836d0f52140764c1b1e70b96e79e3931f",
+    "before": {
+      "lakan_intro.ogv": "ad56b9bac69e24080addd58367685ad9babc23bef1bdef40b7436123bdee68f3",
+      "lakan_end.webp": "7e103cd7adf69c40f849e838f0b85fb7d6e040153ab1ce9b43266330e23d9e05"
+    },
+    "after": {
+      "lakan_intro.ogv": "1c026eeaaab54f8e32f88281603e4d690f2e53157592ff2c7d9b8a30c75fbd9b",
+      "lakan_end.webp": "29bc465487e50e3ae1a910bc790a5807ceae80959955e260151d3dc830b7f0a6"
+    },
+    "recorded_at": "2026-11-28T02:21:16+08:00"
+  },
+  "runtime_review": {
+    "checks": [
+      {
+        "label": "contact time within film",
+        "passed": true
+      },
+      {
+        "label": "root main entry",
+        "passed": true
+      },
+      {
+        "label": "harbor entry on screen",
+        "passed": true
+      },
+      {
+        "label": "default Jack and paused harbor",
+        "passed": true
+      },
+      {
+        "label": "jack playback advances while harbor paused",
+        "passed": true
+      },
+      {
+        "label": "jack correct video",
+        "passed": true
+      },
+      {
+        "label": "jack correct ending",
+        "passed": true
+      },
+      {
+        "label": "jack video controls",
+        "passed": true
+      },
+      {
+        "label": "lakan playback advances while harbor paused",
+        "passed": true
+      },
+      {
+        "label": "lakan correct video",
+        "passed": true
+      },
+      {
+        "label": "lakan correct ending",
+        "passed": true
+      },
+      {
+        "label": "lakan video controls",
+        "passed": true
+      },
+      {
+        "label": "capture lakan-playing",
+        "passed": true
+      },
+      {
+        "label": "mute Lakan Bautista",
+        "passed": true
+      },
+      {
+        "label": "kage playback advances while harbor paused",
+        "passed": true
+      },
+      {
+        "label": "kage correct video",
+        "passed": true
+      },
+      {
+        "label": "kage correct ending",
+        "passed": true
+      },
+      {
+        "label": "kage video controls",
+        "passed": true
+      },
+      {
+        "label": "mute persists across video switch",
+        "passed": true
+      },
+      {
+        "label": "switch during playback to static portrait",
+        "passed": true
+      },
+      {
+        "label": "static portrait hides video controls",
+        "passed": true
+      },
+      {
+        "label": "unmute Lakan Bautista",
+        "passed": true
+      },
+      {
+        "label": "lakan playback advances while harbor paused",
+        "passed": true
+      },
+      {
+        "label": "lakan correct video",
+        "passed": true
+      },
+      {
+        "label": "lakan correct ending",
+        "passed": true
+      },
+      {
+        "label": "lakan video controls",
+        "passed": true
+      },
+      {
+        "label": "lakan-contact handshake timestamp",
+        "passed": true
+      },
+      {
+        "label": "capture lakan-contact",
+        "passed": true
+      },
+      {
+        "label": "lakan holds ending",
+        "passed": true
+      },
+      {
+        "label": "capture lakan-ending",
+        "passed": true
+      },
+      {
+        "label": "Lakan Bautista replay button",
+        "passed": true
+      },
+      {
+        "label": "same Lakan Bautista tile restarts film",
+        "passed": true
+      },
+      {
+        "label": "confirm Lakan Bautista returns to harbor",
+        "passed": true
+      },
+      {
+        "label": "lakan playback advances while harbor paused",
+        "passed": true
+      },
+      {
+        "label": "lakan correct video",
+        "passed": true
+      },
+      {
+        "label": "lakan correct ending",
+        "passed": true
+      },
+      {
+        "label": "lakan video controls",
+        "passed": true
+      },
+      {
+        "label": "jack playback advances while harbor paused",
+        "passed": true
+      },
+      {
+        "label": "jack correct video",
+        "passed": true
+      },
+      {
+        "label": "jack correct ending",
+        "passed": true
+      },
+      {
+        "label": "jack video controls",
+        "passed": true
+      },
+      {
+        "label": "cancel preserves Lakan Bautista",
+        "passed": true
+      },
+      {
+        "label": "lakan playback advances while harbor paused",
+        "passed": true
+      },
+      {
+        "label": "lakan correct video",
+        "passed": true
+      },
+      {
+        "label": "lakan correct ending",
+        "passed": true
+      },
+      {
+        "label": "lakan video controls",
+        "passed": true
+      },
+      {
+        "label": "Enter confirms Lakan Bautista",
+        "passed": true
+      },
+      {
+        "label": "izefia playback advances while harbor paused",
+        "passed": true
+      },
+      {
+        "label": "izefia correct video",
+        "passed": true
+      },
+      {
+        "label": "izefia correct ending",
+        "passed": true
+      },
+      {
+        "label": "izefia video controls",
+        "passed": true
+      },
+      {
+        "label": "carmen playback advances while harbor paused",
+        "passed": true
+      },
+      {
+        "label": "carmen correct video",
+        "passed": true
+      },
+      {
+        "label": "carmen correct ending",
+        "passed": true
+      },
+      {
+        "label": "carmen video controls",
+        "passed": true
+      },
+      {
+        "label": "static Li Yunlong",
+        "passed": true
+      },
+      {
+        "label": "narrow six cards and confirm visible",
+        "passed": true
+      },
+      {
+        "label": "lakan playback advances while harbor paused",
+        "passed": true
+      },
+      {
+        "label": "lakan correct video",
+        "passed": true
+      },
+      {
+        "label": "lakan correct ending",
+        "passed": true
+      },
+      {
+        "label": "lakan video controls",
+        "passed": true
+      },
+      {
+        "label": "lakan-narrow-contact handshake timestamp",
+        "passed": true
+      },
+      {
+        "label": "capture lakan-narrow-contact",
+        "passed": true
+      },
+      {
+        "label": "lakan narrow holds ending",
+        "passed": true
+      },
+      {
+        "label": "capture lakan-narrow-ending",
+        "passed": true
+      },
+      {
+        "label": "Lakan narrow alignment applied",
+        "passed": true
+      },
+      {
+        "label": "video and ending alignment match",
+        "passed": true
+      },
+      {
+        "label": "leaving Lakan restores default narrow alignment",
+        "passed": true
+      },
+      {
+        "label": "returning Lakan restores character alignment",
+        "passed": true
+      },
+      {
+        "label": "wide resize restores standard alignment",
+        "passed": true
+      },
+      {
+        "label": "narrow resize restores Lakan alignment",
+        "passed": true
+      },
+      {
+        "label": "narrow back preserves Lakan Bautista",
+        "passed": true
+      },
+      {
+        "label": "cash and ship state retained",
+        "passed": true
+      }
+    ],
+    "failures": []
+  },
+  "checks_passed": 73,
+  "godot_version": "4.7.2.stable.official.ed1daf0bf",
+  "renderer": "Forward+ Vulkan, AMD Radeon 780M Graphics",
+  "runtime_errors": [],
+  "runtime_process_id": 19020,
+  "runtime_exit_code": 0,
+  "runtime_process_exit_verified": true,
+  "all_current_task_godot_processes_ended": true,
+  "preexisting_process_id_preserved": 8900,
+  "import": {
+    "completed": true,
+    "exit_code": 0,
+    "shutdown_errors": [
+      "Cannot save file C:/Users/derwyn king/AppData/Roaming/Godot/editor_settings-4.7.tres",
+      "Error saving editor settings to C:/Users/derwyn king/AppData/Roaming/Godot/editor_settings-4.7.tres"
+    ],
+    "note": "Editor settings path is outside writable workspace."
+  },
+  "existing_layout": {
+    "compact_film_align": 0.7,
+    "character_select_sha256": "6a4ee35627ac6a3d5c16bdfd2a923a8559ed0e5ddbdcee6d6921ca7e5f63585e",
+    "script_unchanged": true
+  },
+  "reviewed_images": {
+    "lakan-contact.png": "f890e1b8947e49629de81811d5764078b8d58b5a86e70a9f79096e97557717a3",
+    "lakan-ending.png": "fa3742b4d87e43e614ca4e8e321053d0b2e82824af734674591a19504bbe4c23",
+    "lakan-narrow-contact.png": "294ea63c38458f925add85ab3b768f056a423c5b5d95441c2ba0aba440c2334a",
+    "lakan-narrow-ending.png": "11bcacddad0730a816ca2953e0e9095df4c82768dc41b4bf6fffdb2737335a7e"
+  },
+  "reviewed_handshake_times_seconds": {
+    "wide": 2.3,
+    "narrow": 2.31149948148148
+  },
+  "visual_observations": [
+    "横屏握手核心接触与五指可见，标题覆盖部分来手袖臂。",
+    "窄屏握手核心接触可辨，来手最左侧沿屏边裁切。",
+    "横竖屏末帧双眼与发顶完整，窄屏右侧肩部裁切，未见明显耳后蓝色漏块。"
+  ],
+  "source_visual_review": {
+    "status": "ready_for_user_review",
+    "sha256": "d5021387585a3755291c25348726276836d0f52140764c1b1e70b96e79e3931f",
+    "visual_acceptance": "pending",
+    "review_method": "Primary and independent review of dense storyboard, hand contact samples, native background crops, original hair-edge samples and opening/ending comparisons.",
+    "normal_speed_continuous_viewing_completed": false,
+    "native_frame_export_without_pixel_corrections": true,
+    "observations": [
+      "起镜采用上一版零基第20帧，近正面视线偏画左，与末尾偏画右肖像区分；中途转头看货、前倾成交和收势清楚。",
+      "吊货箱在镜头明显移动前相对固定横梁和集装箱产生上升，小艇相对船壳和码头横移，环境独立运动可辨认。",
+      "原生末段耳后和颈后空隙随背景虚化变暖，未见上一版明显蓝天缺口，细发与耳朵轮廓保留。",
+      "约1.8至2.9秒完成握手，手臂、腕部、掌心的连接与松开可读。"
+    ],
+    "limitations": [
+      "选货掌心示意与伸手握手连得紧，独立表达选中某批货的指向仍弱。",
+      "大货轮整体起伏很弱，静态帧不足以确认预期整船浮动。",
+      "约4.0至4.2秒仍有一次闭眼转头收势，稳定尾部眼神约4.4秒建立，停留偏短。",
+      "已完成分镜与密集抽帧审看，正常速度连续观看、主观听审和声画感知同步尚未完成。"
+    ],
+    "additional_review_artifacts": {
+      "environment-crane.jpg": "daed32ebb881a9240a8acd60bfcb7460621a7471d319242672e50629fef68a92",
+      "environment-hair-detail.jpg": "3678962d61ea7837d971cb487d35f9450d29fdafc4f4a97570d940dae9f3d75e",
+      "environment-opening-ending.jpg": "1bd5a13a5fbc3947ae90f5e12718d508c8bef25b9a19623be6558aed4afd9a12",
+      "environment-overview.jpg": "4b5a12b94a5a2ab13362d0a1bda59554d5bdf4ebe3d19271038f5969081cfa55",
+      "environment-ship.jpg": "3a104bd5fdc7af5ea929203ebb1324b46ecccb14b35918bd06b9bdb9d8b03886",
+      "environment-water.jpg": "6df0e62709cde6a9f2656a130ee53c12afe17070363df2b10be7b628791c866a",
+      "hand-review.jpg": "f80659f4fe746f12c01eaf5ad4daa7e3fe058ddcdf9731832ae62129d33b90a4"
+    }
+  },
+  "normal_speed_playback_reviewed": false,
+  "actual_listening_reviewed": false,
+  "perceptual_audio_visual_sync_reviewed": false,
+  "existing_protected_runtime_files_verified": 34,
+  "existing_package_files_verified": 65,
+  "existing_packages": {
+    "lakan-deal": 33,
+    "lakan-deal-v2": 32
+  },
+  "protected_packages_snapshot": ".godot/lakan-v2-integration/packages-before.json",
+  "source_sha256": "d5021387585a3755291c25348726276836d0f52140764c1b1e70b96e79e3931f",
+  "scope": "Character selector integration only",
+  "recovery": {
+    "before_directory": ".godot/lakan-v2-integration/before/",
+    "staged_directory": ".godot/lakan-v2-integration/staged/",
+    "script": ".godot/lakan-v2-integration/media_replacement.py",
+    "action": "restore --expected-source-sha d5021387585a3755291c25348726276836d0f52140764c1b1e70b96e79e3931f",
+    "after_restore": "Reimport the ending texture before launching Godot again."
+  },
+  "evidence_directory": ".godot/lakan-v2-integration/"
+}

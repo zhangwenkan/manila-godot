@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cbkamb7t1wynt"
 path.bptc="res://.godot/imported/shipyard_combined_Shipyard_Painterly_CutWeatheredStone_V2_orm.png-9c8ef90dbf7815468b30331af2624b2e.bptc.ctex"
+path.astc="res://.godot/imported/shipyard_combined_Shipyard_Painterly_CutWeatheredStone_V2_orm.png-9c8ef90dbf7815468b30331af2624b2e.astc.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/coast/shipyard_combined_Shipyard_Painterly_CutWeatheredStone_V2_orm.png"
-dest_files=["res://.godot/imported/shipyard_combined_Shipyard_Painterly_CutWeatheredStone_V2_orm.png-9c8ef90dbf7815468b30331af2624b2e.bptc.ctex"]
+dest_files=["res://.godot/imported/shipyard_combined_Shipyard_Painterly_CutWeatheredStone_V2_orm.png-9c8ef90dbf7815468b30331af2624b2e.bptc.ctex", "res://.godot/imported/shipyard_combined_Shipyard_Painterly_CutWeatheredStone_V2_orm.png-9c8ef90dbf7815468b30331af2624b2e.astc.ctex"]
 
 [params]
 

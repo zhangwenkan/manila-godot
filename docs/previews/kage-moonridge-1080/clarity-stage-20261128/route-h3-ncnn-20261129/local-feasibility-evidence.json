@@ -1,0 +1,111 @@
+{
+  "report_date": "2026-11-29",
+  "scope": "Read-only local inventory plus official documentation. Only this research subdirectory written. No new model weights, installation, GPU work, system changes or job resubmission.",
+  "hardware_evidence": {
+    "file": "hardware-evidence.json",
+    "observed_at": "2026-11-29T00:47:40.2028640+08:00",
+    "sha256": "4c2767cde504743ff3515aca434367fc082cde9978f164dbcba7633767b04033"
+  },
+  "original_turbo": {
+    "local_path": "E:/AI/minimax-h3-minimal/ComfyUI_windows_portable/ComfyUI/models/unet/minimax_h3_fl2va_turbo_Q4_K_M.gguf",
+    "actual_stat_bytes": 11388228544,
+    "historical_verified_sha256": "bda3ab221a917b5b6e7ec82011438cf6ed2d1e7ea579cf4f69297c7e3eaa2ba2",
+    "sha256_recomputed_this_turn": false,
+    "local_manifest": "E:/AI/minimax-h3-minimal/deployment/download-manifest.json",
+    "local_verification": "E:/AI/minimax-h3-minimal/deployment/models-verified.json",
+    "publisher": "ChrisColeTech",
+    "repo": "ChrisColeTech/minimax-h3-turbo-GGUF",
+    "pinned_commit": "490f6dca88bd4ee9aac76a0055e5ee5793a18237",
+    "pinned_model_url": "https://huggingface.co/ChrisColeTech/minimax-h3-turbo-GGUF/resolve/490f6dca88bd4ee9aac76a0055e5ee5793a18237/split/diffusion_models/minimax_h3_fl2va_turbo_Q4_K_M.gguf",
+    "pinned_readme_url": "https://huggingface.co/ChrisColeTech/minimax-h3-turbo-GGUF/raw/490f6dca88bd4ee9aac76a0055e5ee5793a18237/README.md",
+    "readme_snapshot": "turbo-source-490f6dca-README.md",
+    "readme_sha256": "d1fb3604d7796af013659fee88533aed3cece24e6e8a8aac34fbb7a62cbeffa9",
+    "readme_source_description": "FL2VA pruned DiT with LightX2V Turbo 8-step v1.0 LoRA baked in. Offline strength 1.0 fuse of 208/208 keys, stochastic re-FP8, then GGUF ladder.",
+    "lora_filename": "minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors",
+    "upstream_model": "https://huggingface.co/lightx2v/Minimax-h3-Turbo",
+    "upstream_code": "https://github.com/ModelTC/Minimax-H3-Turbo",
+    "not_pika_or_larry": true
+  },
+  "current_pi": {
+    "verification_source": "F:/马尼拉godot/manila-godot/docs/previews/kage-moonridge-1080/pi-h3-review/models-verified.json",
+    "base": {
+      "path": "E:/AI/pi-h3-lab/models/diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+      "actual_stat_bytes": 20970379616,
+      "historical_verified_sha256": "e889202c41dafb67b10d67b97f0d8541508036a6090af23425a5c2615d03c47a"
+    },
+    "adapter": {
+      "path": "E:/AI/pi-h3-lab/models/loras/pi_h3_4step_dwd_adapter_int8_convrot.safetensors",
+      "actual_stat_bytes": 2192176240,
+      "historical_verified_sha256": "a2fa1caae2cd4a12f85cc3eccd2a360fe9dabf430623d47deca619605e96ee6d",
+      "type": "4-step DWD INT8 convrot"
+    },
+    "sha256_recomputed_this_turn": false,
+    "ncnn_readme_compatibility": "The reviewed NCNN README advertises pi-H3 2/4-step VAE adapters and says DWD checkpoints require a separate pixel refiner. This installed DWD adapter is not a confirmed drop-in substitute."
+  },
+  "current_model_inventory": [
+    {
+      "path": "E:/AI/minimax-h3-minimal/ComfyUI_windows_portable/ComfyUI/models/clip_projections/mmh3-4b-ClipProj-v3.1.safetensors",
+      "actual_stat_bytes": 26256128
+    },
+    {
+      "path": "E:/AI/minimax-h3-minimal/ComfyUI_windows_portable/ComfyUI/models/text_encoders/qwen3vl_4b_int8_convrot.safetensors",
+      "actual_stat_bytes": 4858559240
+    },
+    {
+      "path": "E:/AI/minimax-h3-minimal/ComfyUI_windows_portable/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors",
+      "actual_stat_bytes": 2811065184
+    },
+    {
+      "path": "E:/AI/minimax-h3-minimal/ComfyUI_windows_portable/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors",
+      "actual_stat_bytes": 605254808
+    }
+  ],
+  "last_main_f": {
+    "uuid": "1f8b7f36-8c5e-4fa4-a5d1-35677daa16bf",
+    "state": "interrupted_no_output",
+    "source_job": "F:/马尼拉godot/manila-godot/.godot/clarity-lab/runtime/jobs/mainf-sample/job.json",
+    "source_analysis": "F:/马尼拉godot/manila-godot/docs/previews/kage-moonridge-1080/clarity-stage-20261128/generation-plan/main-720p-f/interruption-20261129.json",
+    "resolution": [
+      1280,
+      736
+    ],
+    "source_frames": 124,
+    "fps": 24,
+    "delivery_frames": 120,
+    "sampler": "res_multistep",
+    "scheduler": "simple",
+    "steps": 8,
+    "seed": 11270431,
+    "context": {
+      "length": 56,
+      "overlap": 22,
+      "fuse": "pyramid",
+      "freenoise": false,
+      "split_conds_to_windows": false
+    },
+    "submitted": "2026-11-28T22:47:07+08:00",
+    "finished": "2026-11-29T00:39:07+08:00",
+    "elapsed_log": "01:51:56",
+    "completed_steps": 4,
+    "cause": "Resource guard targeted interruption after three consecutive 5-second available-RAM readings below 1 GiB.",
+    "last_three_ram_gib": [
+      0.693,
+      0.384,
+      0.255
+    ],
+    "commit_headroom_gib_at_interrupt": 22.478,
+    "execution_errors": [],
+    "no_actual_oom_error": true,
+    "no_restart_or_resubmit": true
+  },
+  "migration_caveats": [
+    "NCNN model files are a separate converted BF16/FP32 package; none of the current GGUF/INT8/ClipProj files are confirmed directly reusable.",
+    "Original Turbo is LightX2V merged, so choosing advertised Pika, Larry or pi presets changes the model and sampler as well as the backend.",
+    "Current all-volume free sum is approximately 107.854 GiB, with largest single-volume free about 41.716 GiB; all volumes share one physical SSD.",
+    "Official default download figures about128 GB T2VA plus2.9 GB FL2VA are not asserted as the absolute minimum. Omission of50-point banks for few-step presets requires separate source and asset-size verification.",
+    "Extra streamed-weight storage must be budgeted separately; sharing the physical SSD with the Windows pagefile may cause I/O competition.",
+    "Official planning budgets are not verified peaks on780M; its GPU shares system RAM and the README warns mapped weight pages can stay resident.",
+    "No speedup factor is claimed for780M without measurement; published RX9060XT/RTX3060 comparisons do not establish780M performance."
+  ]
+}
+

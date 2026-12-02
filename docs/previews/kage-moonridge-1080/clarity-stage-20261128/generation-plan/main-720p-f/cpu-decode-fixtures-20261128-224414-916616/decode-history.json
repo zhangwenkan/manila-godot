@@ -1,0 +1,745 @@
+{
+  "prompt": [
+    0,
+    "mainf-fixture-decode",
+    {
+      "119": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+        }
+      },
+      "120": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+        }
+      },
+      "121": {
+        "class_type": "VAEDecodeAudio",
+        "inputs": {
+          "samples": [
+            "212",
+            0
+          ],
+          "vae": [
+            "120",
+            0
+          ]
+        }
+      },
+      "122": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "211",
+            0
+          ],
+          "vae": [
+            "119",
+            0
+          ]
+        }
+      },
+      "130": {
+        "class_type": "CreateVideo",
+        "inputs": {
+          "fps": 24,
+          "bit_depth": 8,
+          "images": [
+            "122",
+            0
+          ],
+          "audio": [
+            "121",
+            0
+          ]
+        }
+      },
+      "92": {
+        "class_type": "SaveVideo",
+        "inputs": {
+          "filename_prefix": "video/Kage_MainF_20261128_1280x736_F124_mainf-fixture-valid_OrdinaryVAE",
+          "format": "mp4",
+          "format.codec": "h264",
+          "video": [
+            "130",
+            0
+          ]
+        }
+      },
+      "143": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "filename_prefix": "Kage_MainF_20261128_1280x736_F124_mainf-fixture-valid_OrdinaryVAE/frame",
+          "images": [
+            "122",
+            0
+          ]
+        }
+      },
+      "144": {
+        "class_type": "SaveAudio",
+        "inputs": {
+          "filename_prefix": "audio/Kage_MainF_20261128_1280x736_F124_mainf-fixture-valid_OrdinaryVAE",
+          "audio": [
+            "121",
+            0
+          ]
+        }
+      },
+      "211": {
+        "class_type": "LoadLatent",
+        "inputs": {
+          "latent": "Kage_MainF_20261128_1280x736_F124_mainf-fixture-valid_video_dac7740b4132bc4d.latent"
+        }
+      },
+      "212": {
+        "class_type": "LoadLatent",
+        "inputs": {
+          "latent": "Kage_MainF_20261128_1280x736_F124_mainf-fixture-valid_audio_85181a20176e416b.latent"
+        }
+      }
+    }
+  ],
+  "status": {
+    "completed": true,
+    "status_str": "success",
+    "messages": []
+  },
+  "outputs": {
+    "143": {
+      "images": [
+        {
+          "filename": "decoded_0000.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0001.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0002.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0003.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0004.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0005.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0006.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0007.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0008.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0009.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0010.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0011.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0012.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0013.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0014.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0015.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0016.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0017.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0018.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0019.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0020.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0021.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0022.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0023.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0024.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0025.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0026.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0027.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0028.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0029.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0030.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0031.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0032.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0033.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0034.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0035.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0036.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0037.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0038.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0039.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0040.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0041.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0042.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0043.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0044.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0045.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0046.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0047.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0048.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0049.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0050.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0051.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0052.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0053.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0054.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0055.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0056.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0057.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0058.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0059.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0060.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0061.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0062.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0063.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0064.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0065.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0066.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0067.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0068.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0069.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0070.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0071.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0072.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0073.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0074.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0075.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0076.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0077.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0078.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0079.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0080.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0081.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0082.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0083.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0084.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0085.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0086.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0087.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0088.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0089.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0090.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0091.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0092.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0093.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0094.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0095.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0096.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0097.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0098.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0099.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0100.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0101.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0102.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0103.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0104.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0105.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0106.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0107.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0108.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0109.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0110.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0111.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0112.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0113.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0114.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0115.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0116.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0117.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0118.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0119.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0120.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0121.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0122.png",
+          "subfolder": "",
+          "type": "output"
+        },
+        {
+          "filename": "decoded_0123.png",
+          "subfolder": "",
+          "type": "output"
+        }
+      ]
+    },
+    "92": {
+      "images": [
+        {
+          "filename": "fixture.mp4",
+          "subfolder": "",
+          "type": "output"
+        }
+      ]
+    }
+  }
+}

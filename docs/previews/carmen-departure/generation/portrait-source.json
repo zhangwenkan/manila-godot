@@ -1,0 +1,80 @@
+{
+  "portrait_prompt_id": "8f9e3011-02cf-4c01-aa4b-80ef4c5d121f",
+  "frame_index_zero_based": 16,
+  "native_frame": "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\output\\Carmen_Departure_20261127_Portrait_A\\frame_00017_.png",
+  "native_frame_sha256": "c3e0425cbe612bdde549d17100433fee103229e20c885423d4b34e4b51dc5efd",
+  "local_frame": ".godot/carmen-departure/portrait-a/frame-16.png",
+  "local_frame_sha256": "ffce72351b9ff35ab2bc016a7e1aa3503e2c437d2d67cd7482532ff68320ebd7",
+  "native_local_pixels_equal": true,
+  "accepted_expression": "用户偏好A16轻微画左侧目与自然克制微笑。",
+  "refinement_method": "Eleven manually localized scenery regions, closed-form alpha blending in a 2-pixel outer transition band, protected curl ridges and lower-hook core, defocused original-scene replacement, and a 12-pixel transition restricted to definite exterior pink background",
+  "refinement_provenance": "All preserved hair comes directly from selected A16. The prior hair-alternative candidate mistakenly treated the real lower hook as scenery. V2 restored the original hook. This v3 starts again from A16, adds the reviewed residual background triangles, and separately edits the cavity and exterior background. No hair pixels were copied from the opening or source image.",
+  "refinement_artifacts": [
+    {
+      "path": ".godot/carmen-departure/hair-alternative-v3/allowed-edit-mask.png",
+      "package_name": "allowed-edit-mask.png",
+      "sha256": "ed4b283e2bd4c75704b61d77fce06aa14035d76fb83ed4df6a20aef1fdafc82a"
+    },
+    {
+      "path": ".godot/carmen-departure/hair-alternative-v3/background-replacement-alpha.png",
+      "package_name": "background-replacement-alpha.png",
+      "sha256": "84f97ed5b3d12cf0a5832fd72c9c5c7b8787823bbdca34676e2eda4af2225440"
+    },
+    {
+      "path": ".godot/carmen-departure/hair-alternative-v3/before-after-1280.png",
+      "package_name": "before-after-1280.png",
+      "sha256": "e50687aae149ec4b1df09bbd2878f2c2252d6c7c210a62542a2b2fadcae6a34a"
+    },
+    {
+      "path": ".godot/carmen-departure/hair-alternative-v3/clean-portrait.png",
+      "package_name": "clean-portrait.png",
+      "sha256": "fec6d6ac6cd65b54d5633f70ddc446d11f1e9ae92d0c140e141ed07df869ea92"
+    },
+    {
+      "path": ".godot/carmen-departure/hair-alternative-v3/closing-candidate.png",
+      "package_name": "closing-candidate.png",
+      "sha256": "8a9ac7e553433b2b2e6d1d6237822f375e3c3ae2dbdf258cbddc51a5ed225368"
+    },
+    {
+      "path": ".godot/carmen-departure/hair-alternative-v3/curl-detail-1280.png",
+      "package_name": "curl-detail-1280.png",
+      "sha256": "1aa05d29118ad76c7bb64c2f2a5365a4e1dba74c2321101ff8ef9de387d32717"
+    },
+    {
+      "path": ".godot/carmen-departure/hair-alternative-v3/protected-strands.png",
+      "package_name": "protected-strands.png",
+      "sha256": "29ff66684af073bb6174f0044ee2301ed98cd584ebf03348f7d49c9130daa539"
+    },
+    {
+      "path": ".godot/carmen-departure/hair-alternative-v3/refinement.json",
+      "package_name": "refinement.json",
+      "sha256": "df78953afd26f1468cd5ed8401a3fa34e929f0a720a418afa4352f9c35587de1"
+    },
+    {
+      "path": ".godot/carmen-departure/refine_hair_alternative.py",
+      "package_name": "refine_hair_alternative.py",
+      "sha256": "59ff5ed0e78823bf1abc43e097b4f901fbaee762ef4690a36a425177e8fc4d9a"
+    }
+  ],
+  "crop": [
+    60,
+    0,
+    580,
+    390
+  ],
+  "resize": [
+    640,
+    480
+  ],
+  "resampling": "Pillow Lanczos",
+  "composition_decision": "Widened from the earlier [96,0,576,360] crop to include the restored lower curl and more scene space at picture left.",
+  "closing_guide_frame_indices": [
+    119
+  ],
+  "all_guide_frame_indices": [
+    0,
+    119
+  ],
+  "closing_sha256": "8a9ac7e553433b2b2e6d1d6237822f375e3c3ae2dbdf258cbddc51a5ed225368",
+  "visual_review": "Selected after full-size and enlarged review; lower curl restored, independent review found no new cuts. Original A16 soft edges and warm rim light remain."
+}

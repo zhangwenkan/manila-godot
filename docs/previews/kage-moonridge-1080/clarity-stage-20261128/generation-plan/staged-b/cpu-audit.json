@@ -1,0 +1,109 @@
+{
+  "status": "prepared_unsubmitted_cpu_checks_passed",
+  "source_request": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\jobs\\h3a-sample\\request.json",
+  "source_request_sha256": "2c328b4ffeb76fa347db11632c2df3e694b709b221c716d6cff2c7d30245a872",
+  "previous_stage_state": "h3a-sample interrupted by low-RAM guard, no actual OOM/crash/output claimed",
+  "prompt_identical": true,
+  "source_size_seed_steps_identical": true,
+  "encoding_nodes": [
+    "128",
+    "119",
+    "131",
+    "141",
+    "142",
+    "145",
+    "146",
+    "149",
+    "147",
+    "301"
+  ],
+  "cached_sampling_nodes": [
+    "127",
+    "129",
+    "126",
+    "123",
+    "124",
+    "125",
+    "201",
+    "202",
+    "203",
+    "302"
+  ],
+  "encoding_has_no_dit": true,
+  "sampling_has_no_clip_vae": true,
+  "checks": [
+    {
+      "case": "recursive_roundtrip_exact",
+      "passed": true
+    },
+    {
+      "case": "same_tensor_alias_preserved",
+      "passed": true
+    },
+    {
+      "case": "noise_mask_nested_dtype_preserved",
+      "passed": true
+    },
+    {
+      "case": "staged_graphs_separate_models",
+      "passed": true
+    },
+    {
+      "case": "unknown_model_object",
+      "rejected": "Unsupported cache object builtins.object; model/hooks/unknown objects are never serialized"
+    },
+    {
+      "case": "model_parameter_subclass",
+      "rejected": "Unsupported cache object torch.nn.parameter.Parameter; model/hooks/unknown objects are never serialized"
+    },
+    {
+      "case": "cyclic_container",
+      "rejected": "Cyclic containers are not supported"
+    },
+    {
+      "case": "nonfinite_tensor",
+      "rejected": "Tensor contains NaN or Infinity"
+    },
+    {
+      "case": "wrong_manifest_sha",
+      "rejected": "Cache manifest SHA256 mismatch"
+    },
+    {
+      "case": "path_traversal",
+      "rejected": "Unsafe cache path or extension"
+    },
+    {
+      "case": "overwrite",
+      "rejected": "Cache target already exists; never overwrite"
+    },
+    {
+      "case": "official_saver_rejects_keyframes",
+      "rejected": "Conditioning option 'minimax_keyframes' (list) can't be saved."
+    },
+    {
+      "case": "actual_node_wrappers_cpu_roundtrip",
+      "passed": true
+    },
+    {
+      "case": "downstream_decode_tool_accepts_verified_staged_b_graph",
+      "passed": true
+    }
+  ],
+  "synthetic_fixture_path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\staged-b\\cpu-fixtures-20261128-191433-401037",
+  "source_files": {
+    "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\custom_nodes\\clarity_h3_cache\\__init__.py": "648e474d51640c170a74e773bccb4e676c11526cfc87c48333d5d5b60cf5420e",
+    "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\custom_nodes\\clarity_h3_cache\\cache_format.py": "f0bd313c57ad035732bca1f399b4ee31d115ad77589b8f44091bd4897edeb403",
+    "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\comfy_extras\\nodes_cond.py": "7edfe171af0d540b7dcdaab67817d04d4adf20a62827b1d897a24342790a3d1d",
+    "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\comfy_extras\\nodes_minimax_h3.py": "75514fe9093c589da231938287ef0ceeb2dcf31179143a1de9a269fb2f7bb626"
+  },
+  "pending": [
+    "User pre-start memory report/decision",
+    "Parent restart/register validation",
+    "Real encode-save execution",
+    "Verify cache history/payload and unload or restart encoding service",
+    "Fill sample-cache template",
+    "Actual sample submission/stability",
+    "Native decode/visual quality"
+  ],
+  "no_gpu_service_or_submission": true
+}

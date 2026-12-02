@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://e2bp5i78ehj3"
 path.s3tc="res://.godot/imported/U16_WetSlipway_albedo.png-d8b138fd3d4982a08e96e8687594732a.s3tc.ctex"
+path.etc2="res://.godot/imported/U16_WetSlipway_albedo.png-d8b138fd3d4982a08e96e8687594732a.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/coast/textures/U16_WetSlipway_albedo.png"
-dest_files=["res://.godot/imported/U16_WetSlipway_albedo.png-d8b138fd3d4982a08e96e8687594732a.s3tc.ctex"]
+dest_files=["res://.godot/imported/U16_WetSlipway_albedo.png-d8b138fd3d4982a08e96e8687594732a.s3tc.ctex", "res://.godot/imported/U16_WetSlipway_albedo.png-d8b138fd3d4982a08e96e8687594732a.etc2.ctex"]
 
 [params]
 

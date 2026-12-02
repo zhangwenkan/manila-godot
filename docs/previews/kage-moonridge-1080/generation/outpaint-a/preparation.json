@@ -1,0 +1,23 @@
+{
+  "purpose": "Spatially masked outpainting and native-resolution viability probe, not a delivered video segment",
+  "source_sha256": "43fb3f1d542f9a9a8c3a419dc81ee630e143e80487695a1cc1a0eff21c048675",
+  "canvas": [
+    1920,
+    1088
+  ],
+  "source_resize": [
+    1451,
+    1088
+  ],
+  "source_offset": [
+    256,
+    0
+  ],
+  "preserved_columns": [
+    320,
+    1632
+  ],
+  "latent_mask": "Zero freezes source-conditioned center during sampling; one regenerates the sides and 64px scene joins.",
+  "temporal_frames": 5,
+  "quality_gate": "Inspect subject identity and continuous tile/eave geometry before using any frame as the opening."
+}

@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bxjjkufibkm88"
 path.s3tc="res://.godot/imported/Ref_Sand_Color.png-7c88115d5198548bbd7afa92bbb4c441.s3tc.ctex"
+path.etc2="res://.godot/imported/Ref_Sand_Color.png-7c88115d5198548bbd7afa92bbb4c441.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/Ref_Sand_Color.png"
-dest_files=["res://.godot/imported/Ref_Sand_Color.png-7c88115d5198548bbd7afa92bbb4c441.s3tc.ctex"]
+dest_files=["res://.godot/imported/Ref_Sand_Color.png-7c88115d5198548bbd7afa92bbb4c441.s3tc.ctex", "res://.godot/imported/Ref_Sand_Color.png-7c88115d5198548bbd7afa92bbb4c441.etc2.ctex"]
 
 [params]
 

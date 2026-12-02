@@ -1,0 +1,620 @@
+{
+  "prompt": [
+    6,
+    "8f9e3011-02cf-4c01-aa4b-80ef4c5d121f",
+    {
+      "119": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+        }
+      },
+      "122": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "125",
+            0
+          ],
+          "vae": [
+            "119",
+            0
+          ]
+        }
+      },
+      "123": {
+        "class_type": "KSamplerSelect",
+        "inputs": {
+          "sampler_name": "res_multistep"
+        }
+      },
+      "124": {
+        "class_type": "BasicScheduler",
+        "inputs": {
+          "scheduler": "simple",
+          "steps": 8,
+          "denoise": 1.0,
+          "model": [
+            "127",
+            0
+          ]
+        }
+      },
+      "125": {
+        "class_type": "SamplerCustomAdvanced",
+        "inputs": {
+          "noise": [
+            "129",
+            0
+          ],
+          "guider": [
+            "126",
+            0
+          ],
+          "sampler": [
+            "123",
+            0
+          ],
+          "sigmas": [
+            "124",
+            0
+          ],
+          "latent_image": [
+            "131",
+            1
+          ]
+        }
+      },
+      "126": {
+        "class_type": "BasicGuider",
+        "inputs": {
+          "model": [
+            "127",
+            0
+          ],
+          "conditioning": [
+            "149",
+            0
+          ]
+        }
+      },
+      "127": {
+        "class_type": "UnetLoaderGGUFAdvanced",
+        "inputs": {
+          "unet_name": "minimax_h3_fl2va_turbo_Q4_K_M.gguf",
+          "dequant_dtype": "default",
+          "patch_dtype": "default",
+          "patch_on_device": false
+        }
+      },
+      "128": {
+        "class_type": "CLIPLoader",
+        "inputs": {
+          "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+          "type": "krea2",
+          "device": "default"
+        }
+      },
+      "129": {
+        "class_type": "RandomNoise",
+        "inputs": {
+          "noise_seed": 11272941
+        }
+      },
+      "131": {
+        "class_type": "MiniMaxH3ReferenceToVideo",
+        "inputs": {
+          "clip": [
+            "141",
+            0
+          ],
+          "prompt": "<Picture 1> establishes the composition and the SAME adult female captain Carmen in her harbor. <Picture 2> is her original face. Preserve her warm olive complexion, long voluminous dark-brown waves, original adult brown eyes, strongly shaped dark brows, large circular gold earrings, red oval pendant, deep crimson captain's coat with gold epaulettes and buttons, and white ruffled open collar.\n\nintegrated_multimodal_description: A stationary chest-and-shoulder portrait of a confident, personable captain on the RIGHT side of the frame. Early in the shot her face turns smoothly toward the lens and her two eyes meet the viewer directly. Her nose settles almost straight toward the viewer while her shoulders retain their comfortable diagonal angle. Her head settles at a consistent height. She keeps the subtle, assured smile already present in the original image, with relaxed lips touching gently and naturally resting eyelids. Preserve the adult proportions of her eyes and cheeks, the original eyebrow shape, distinct brown irises, dark pupils and small daylight reflections. Her right arm relaxes at her side below the portrait. A harbor breeze gently moves a few loose waves and the gold earrings. Her long hair, warm skin, coat, gold details and white collar retain their original colors and identity. The sunlit stone harbor architecture and palm shadows stay softly defocused in dusty rose with a warm light area and darker shapes on the left. The camera remains still at a consistent portrait size. Complete the head turn early, then hold direct eye contact with a relaxed jaw and a steady level chin. Her lips stay quietly closed, with a restrained smile and subtle breathing. The image remains clean with this one captain in her original harbor setting.\n\noverall_soundscape: Gentle harbor breeze and a faint cloth rustle.\nnon_diegetic_music: None.",
+          "width": 640,
+          "height": 480,
+          "length": 39,
+          "ref_image_size": "match",
+          "ref_images.ref_image_0": [
+            "142",
+            0
+          ],
+          "ref_images.ref_image_1": [
+            "145",
+            0
+          ]
+        }
+      },
+      "141": {
+        "class_type": "ClipProjApply",
+        "inputs": {
+          "projection": "mmh3-4b-ClipProj-v3.1.safetensors",
+          "clip": [
+            "128",
+            0
+          ]
+        }
+      },
+      "142": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "Carmen_Departure_20261127_Portrait_A_opening.png"
+        }
+      },
+      "143": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "filename_prefix": "Carmen_Departure_20261127_Portrait_A/frame",
+          "images": [
+            "122",
+            0
+          ]
+        }
+      },
+      "145": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "Carmen_Departure_20261127_Portrait_A_identity.png"
+        }
+      },
+      "149": {
+        "class_type": "MiniMaxH3AddGuide",
+        "inputs": {
+          "positive": [
+            "131",
+            0
+          ],
+          "latent": [
+            "131",
+            1
+          ],
+          "vae": [
+            "119",
+            0
+          ],
+          "image": [
+            "142",
+            0
+          ],
+          "frame_idx": 0
+        }
+      }
+    },
+    {
+      "create_time": 1795780739083
+    },
+    [
+      "143"
+    ]
+  ],
+  "outputs": {
+    "143": {
+      "images": [
+        {
+          "filename": "frame_00001_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00002_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00003_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00004_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00005_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00006_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00007_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00008_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00009_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00010_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00011_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00012_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00013_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00014_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00015_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00016_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00017_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00018_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00019_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00020_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00021_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00022_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00023_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00024_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00025_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00026_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00027_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00028_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00029_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00030_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00031_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00032_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00033_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00034_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00035_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00036_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00037_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00038_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00039_.png",
+          "subfolder": "Carmen_Departure_20261127_Portrait_A",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        }
+      ]
+    }
+  },
+  "status": {
+    "status_str": "success",
+    "completed": true,
+    "messages": [
+      [
+        "execution_start",
+        {
+          "prompt_id": "8f9e3011-02cf-4c01-aa4b-80ef4c5d121f",
+          "timestamp": 1795780739088
+        }
+      ],
+      [
+        "execution_cached",
+        {
+          "nodes": [],
+          "prompt_id": "8f9e3011-02cf-4c01-aa4b-80ef4c5d121f",
+          "timestamp": 1795780739089
+        }
+      ],
+      [
+        "execution_success",
+        {
+          "prompt_id": "8f9e3011-02cf-4c01-aa4b-80ef4c5d121f",
+          "timestamp": 1795781411672
+        }
+      ]
+    ]
+  },
+  "meta": {
+    "143": {
+      "node_id": "143",
+      "display_node": "143",
+      "parent_node": null,
+      "real_node_id": "143"
+    }
+  }
+}

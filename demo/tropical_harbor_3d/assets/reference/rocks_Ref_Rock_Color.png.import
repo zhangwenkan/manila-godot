@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://do5gfnbkf71ot"
 path.s3tc="res://.godot/imported/rocks_Ref_Rock_Color.png-53d7dad1e1b28f3eeb2e3fafbb352d64.s3tc.ctex"
+path.etc2="res://.godot/imported/rocks_Ref_Rock_Color.png-53d7dad1e1b28f3eeb2e3fafbb352d64.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/rocks_Ref_Rock_Color.png"
-dest_files=["res://.godot/imported/rocks_Ref_Rock_Color.png-53d7dad1e1b28f3eeb2e3fafbb352d64.s3tc.ctex"]
+dest_files=["res://.godot/imported/rocks_Ref_Rock_Color.png-53d7dad1e1b28f3eeb2e3fafbb352d64.s3tc.ctex", "res://.godot/imported/rocks_Ref_Rock_Color.png-53d7dad1e1b28f3eeb2e3fafbb352d64.etc2.ctex"]
 
 [params]
 

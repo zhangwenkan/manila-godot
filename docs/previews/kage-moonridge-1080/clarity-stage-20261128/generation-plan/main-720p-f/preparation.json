@@ -1,0 +1,122 @@
+{
+  "state": "prepared_not_submitted",
+  "time": "2026-11-28T22:40:55+08:00",
+  "user_resumed": true,
+  "native": [
+    1280,
+    736,
+    124,
+    24
+  ],
+  "delivery": [
+    1280,
+    720,
+    120,
+    24
+  ],
+  "crop_xywh": [
+    0,
+    8,
+    1280,
+    720
+  ],
+  "seed": 11270431,
+  "steps": 8,
+  "guides": [
+    0,
+    119
+  ],
+  "inputs": {
+    "opening": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00025_.png",
+      "source_sha256": "d0cb434bb0129a0f337b9af8694a5bd8ebee49162cd02e37d36bd68ad3c6b573",
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\Kage_MainF_20261128_1280x736_F124_opening.png",
+      "sha256": "d0cb434bb0129a0f337b9af8694a5bd8ebee49162cd02e37d36bd68ad3c6b573",
+      "transform": "byte-for-byte original PNG copy; no retouch",
+      "runtime_input": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\input\\Kage_MainF_20261128_1280x736_F124_opening.png"
+    },
+    "identity": {
+      "source": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-pose-c\\Kage_PoseC_20261128_1280x736_F56_identity.png",
+      "source_sha256": "43236a54aef60a3b1f23412b06ef544e9174b456ae9726f544ebacce7f5a75d5",
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\Kage_MainF_20261128_1280x736_F124_identity.png",
+      "sha256": "43236a54aef60a3b1f23412b06ef544e9174b456ae9726f544ebacce7f5a75d5",
+      "transform": "byte-for-byte original PNG copy; no retouch",
+      "runtime_input": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\input\\Kage_MainF_20261128_1280x736_F124_identity.png"
+    },
+    "closing": {
+      "source": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\generation\\closing.png",
+      "source_sha256": "937d7f2e9201e1e26123b07697d10e7c595e3d217b97ba2e540cc9e850294a7f",
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\Kage_MainF_20261128_1280x736_F124_closing.png",
+      "sha256": "f81d8a183386f51461cf7d7de5d4ac923b5cd813bf8340f86d67a8560347b079",
+      "crop_xyxy": [
+        440,
+        20,
+        1784,
+        776
+      ],
+      "transform": "same established portrait crop as prior 640 plan; proportional downsize to1280x720 and8px discarded edge guards; no new retouch",
+      "source_history": "existing closing reference already has historical background defocus; no new masking or repainting",
+      "runtime_input": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\input\\Kage_MainF_20261128_1280x736_F124_closing.png"
+    }
+  },
+  "source_video_frame_index_zero_based": 24,
+  "source_time_seconds": 1.0,
+  "source_inspection": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-pose-c\\review-575556ba-d253-48b2-a086-fdf028c95505\\inspection.json",
+  "source_inspection_sha256": "9025b4bcf931dfd8145e46d72193b2675a03ada280dc0c56106d95bc8180b8d0",
+  "source_sample_uuid": "575556ba-d253-48b2-a086-fdf028c95505",
+  "source_decode_uuid": "625b9b1f-db5b-4e0c-a3d0-28f293c5ca09",
+  "expected_video_shape": [
+    1,
+    24,
+    37,
+    46,
+    80
+  ],
+  "expected_audio_shape": [
+    1,
+    32,
+    2,
+    207
+  ],
+  "windowing": {
+    "length_frames": 56,
+    "overlap_frames": 22,
+    "fuse_method": "pyramid",
+    "latent_windows_half_open": [
+      [
+        0,
+        17
+      ],
+      [
+        10,
+        27
+      ],
+      [
+        20,
+        37
+      ]
+    ],
+    "freenoise": false,
+    "post_render_splices": 0
+  },
+  "audio": "newly generated Japanese-style instrumental BGM plus action effects, no vocals",
+  "feasibility": "56 frame C succeeded; full124 dual-guide internal windows untested here, no guarantee of memory peak or perfect continuity",
+  "preparation_resources": {
+    "available_ram_gib": 22.681,
+    "commit_headroom_gib": 50.341,
+    "disk_free_gib": {
+      "C:/": 41.596,
+      "D:/": 13.185,
+      "E:/": 41.716,
+      "F:\\": 11.878
+    },
+    "workspace_free_gib": 11.878
+  },
+  "competing_gpu_processes": [],
+  "ports": {
+    "8188": false,
+    "8190": false,
+    "8191": false
+  },
+  "inference_started": false
+}

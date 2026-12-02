@@ -1,0 +1,17 @@
+{
+  "state": "success",
+  "prefix": "LiYunlong_Guard_20261127_Take_A",
+  "prompt_id": "69ef1334-5f55-4a8e-8066-0188976e23fe",
+  "seed": 11272847,
+  "source_sha256": "224faf13ea3353489d11c143e093912e9e57dc5a82bedd1a478e85a2c0605a4b",
+  "request_sha256": "90e5cbb9a7089016ff82939fbab21b5d8360b92ef7ad155493400d9ed7d33603",
+  "inputs": {
+    "opening": "614e106999f3d0c99d1ae2f0cd71d62f9015e6b29c6a99a2d71c9d138bddacc9",
+    "identity": "fc6998460482b4f04dfc03acbf5d227778b0e8a48ccda41bf307bc0b10d6f7c9",
+    "closing": "0ec9f8369a37f89e3e51248e2310acf30bb65a6d75a44b5eaec48767a908a3f9",
+    "sword": "54fb9e1476336c75f2a988c5a07182689712311ff48917688338642ac7575bb8"
+  },
+  "submitted": "2026-11-27T18:55:10+08:00",
+  "log_offset": 49828,
+  "finished": "2026-11-27T19:43:38+08:00"
+}

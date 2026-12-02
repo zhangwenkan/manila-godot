@@ -1,0 +1,80 @@
+{
+  "state": "prepared_not_submitted",
+  "time": "2026-11-28T19:52:23+08:00",
+  "native": [
+    1280,
+    736,
+    56,
+    24
+  ],
+  "selection_crop_xywh": [
+    0,
+    8,
+    1280,
+    720
+  ],
+  "reference_goal": "side-on half-standing holding one kunai; keep original closing pose for later main film",
+  "seed": 11270431,
+  "steps": 8,
+  "guides": [
+    0
+  ],
+  "inputs": {
+    "opening": {
+      "source": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\generation\\opening.png",
+      "source_sha256": "bdf0d55316b543feb80d6ad8e9b7fc0d135ffd45e7226f49d9559fd89a112c3c",
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-pose-c\\Kage_PoseC_20261128_1280x736_F56_opening.png",
+      "sha256": "94c4ed5f5f9e408cfdefeef230d514854fef5418a5fb745a63dc72f94b6e9896",
+      "size": [
+        1280,
+        736
+      ],
+      "transform": "original crop 0,4,1920,1084; proportional downscale; only discarded 8px guards use edge extension",
+      "runtime_input": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\input\\Kage_PoseC_20261128_1280x736_F56_opening.png"
+    },
+    "identity": {
+      "source": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\generation\\identity.png",
+      "source_sha256": "43236a54aef60a3b1f23412b06ef544e9174b456ae9726f544ebacce7f5a75d5",
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-pose-c\\Kage_PoseC_20261128_1280x736_F56_identity.png",
+      "sha256": "43236a54aef60a3b1f23412b06ef544e9174b456ae9726f544ebacce7f5a75d5",
+      "size": [
+        368,
+        412
+      ],
+      "transform": "RGB, original dimensions",
+      "runtime_input": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\input\\Kage_PoseC_20261128_1280x736_F56_identity.png"
+    }
+  },
+  "expected_video_shape": [
+    1,
+    24,
+    17,
+    46,
+    80
+  ],
+  "expected_audio_shape": [
+    1,
+    32,
+    2,
+    93
+  ],
+  "quality_caveat": "56 frames is below the source node documented trained duration; actual pose and quality require review",
+  "preparation_resources": {
+    "available_ram_gib": 23.143,
+    "commit_headroom_gib": 51.557,
+    "disk_free_gib": {
+      "C:/": 41.769,
+      "D:/": 13.191,
+      "E:/": 41.716,
+      "F:\\": 12.332
+    },
+    "workspace_free_gib": 12.332
+  },
+  "competing_gpu_processes": [],
+  "ports": {
+    "8188": false,
+    "8190": false,
+    "8191": false
+  },
+  "inference_started": false
+}

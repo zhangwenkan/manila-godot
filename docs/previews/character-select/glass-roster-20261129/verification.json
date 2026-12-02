@@ -1,0 +1,560 @@
+{
+	"captures": [
+		{
+			"label": "01-jack-action",
+			"selected": 0,
+			"size": "(1600, 900)",
+			"video_time": 0.763109666666667
+		},
+		{
+			"label": "02-jack-reveal",
+			"selected": 0,
+			"size": "(1600, 900)",
+			"video_time": 3.27890518181818
+		},
+		{
+			"label": "03-jack-poster",
+			"selected": 0,
+			"size": "(1600, 900)",
+			"video_time": 0.0
+		},
+		{
+			"label": "spring-0",
+			"selected": 1,
+			"size": "(1600, 900)",
+			"video_time": 0.0894210000000008
+		},
+		{
+			"label": "spring-3",
+			"selected": 1,
+			"size": "(1600, 900)",
+			"video_time": 0.289421000000001
+		},
+		{
+			"label": "spring-7",
+			"selected": 1,
+			"size": "(1600, 900)",
+			"video_time": 0.556087666666667
+		},
+		{
+			"label": "spring-24",
+			"selected": 1,
+			"size": "(1600, 900)",
+			"video_time": 1.42280666666667
+		},
+		{
+			"label": "portrait-strip-character-1",
+			"selected": 1,
+			"size": "(1600, 900)",
+			"video_time": 0.4
+		},
+		{
+			"label": "portrait-strip-character-3",
+			"selected": 3,
+			"size": "(1600, 900)",
+			"video_time": 0.0
+		},
+		{
+			"label": "portrait-strip-character-5",
+			"selected": 5,
+			"size": "(1600, 900)",
+			"video_time": 0.429512
+		},
+		{
+			"label": "04-lakan-unchanged",
+			"selected": 2,
+			"size": "(1600, 900)",
+			"video_time": 0.0909090909090909
+		},
+		{
+			"label": "layout-2560x1440",
+			"selected": 0,
+			"size": "(2560, 1440)",
+			"video_time": 0.0
+		},
+		{
+			"label": "layout-960x540",
+			"selected": 0,
+			"size": "(960, 540)",
+			"video_time": 0.0
+		},
+		{
+			"label": "layout-1024x850",
+			"selected": 0,
+			"size": "(1024, 850)",
+			"video_time": 0.0
+		},
+		{
+			"label": "layout-390x844",
+			"selected": 0,
+			"size": "(390, 844)",
+			"video_time": 0.0
+		}
+	],
+	"checks": [
+		{
+			"label": "root harbor entry",
+			"passed": true
+		},
+		{
+			"label": "real harbor button opens Jack",
+			"passed": true
+		},
+		{
+			"label": "capture 01-jack-action",
+			"passed": true
+		},
+		{
+			"label": "capture 02-jack-reveal",
+			"passed": true
+		},
+		{
+			"label": "Jack finishes and holds matching poster",
+			"passed": true
+		},
+		{
+			"label": "capture 03-jack-poster",
+			"passed": true
+		},
+		{
+			"label": "desktop controls usable without overlap",
+			"passed": true
+		},
+		{
+			"label": "desktop video and ending aligned",
+			"passed": true
+		},
+		{
+			"label": "Jack first and Carmen second",
+			"passed": true
+		},
+		{
+			"label": "new full-resolution Jack portrait imported",
+			"passed": true
+		},
+		{
+			"label": "capture spring-0",
+			"passed": true
+		},
+		{
+			"label": "capture spring-3",
+			"passed": true
+		},
+		{
+			"label": "capture spring-7",
+			"passed": true
+		},
+		{
+			"label": "capture spring-24",
+			"passed": true
+		},
+		{
+			"label": "selection visibly overshoots then returns",
+			"passed": true
+		},
+		{
+			"label": "spring settles and stops processing",
+			"passed": true
+		},
+		{
+			"label": "Jack to Carmen keeps all hit targets in place",
+			"passed": true
+		},
+		{
+			"label": "rapid direction reversal keeps correct character",
+			"passed": true
+		},
+		{
+			"label": "rapid input leaves exactly one raised tile and no running springs",
+			"passed": true
+		},
+		{
+			"label": "left wraps from Jack to Kage",
+			"passed": true
+		},
+		{
+			"label": "right wraps from Kage to Jack",
+			"passed": true
+		},
+		{
+			"label": "filtered downscale available for portrait 0",
+			"passed": true
+		},
+		{
+			"label": "portrait hit target selects 0",
+			"passed": true
+		},
+		{
+			"label": "filtered downscale available for portrait 1",
+			"passed": true
+		},
+		{
+			"label": "portrait hit target selects 1",
+			"passed": true
+		},
+		{
+			"label": "capture portrait-strip-character-1",
+			"passed": true
+		},
+		{
+			"label": "filtered downscale available for portrait 2",
+			"passed": true
+		},
+		{
+			"label": "portrait hit target selects 2",
+			"passed": true
+		},
+		{
+			"label": "filtered downscale available for portrait 3",
+			"passed": true
+		},
+		{
+			"label": "portrait hit target selects 3",
+			"passed": true
+		},
+		{
+			"label": "capture portrait-strip-character-3",
+			"passed": true
+		},
+		{
+			"label": "filtered downscale available for portrait 4",
+			"passed": true
+		},
+		{
+			"label": "portrait hit target selects 4",
+			"passed": true
+		},
+		{
+			"label": "filtered downscale available for portrait 5",
+			"passed": true
+		},
+		{
+			"label": "portrait hit target selects 5",
+			"passed": true
+		},
+		{
+			"label": "capture portrait-strip-character-5",
+			"passed": true
+		},
+		{
+			"label": "replay restarts video",
+			"passed": true
+		},
+		{
+			"label": "mute",
+			"passed": true
+		},
+		{
+			"label": "keyboard switches away during intro and preserves mute",
+			"passed": true
+		},
+		{
+			"label": "capture 04-lakan-unchanged",
+			"passed": true
+		},
+		{
+			"label": "static character still works",
+			"passed": true
+		},
+		{
+			"label": "active Jack tile restarts intro",
+			"passed": true
+		},
+		{
+			"label": "unmute",
+			"passed": true
+		},
+		{
+			"label": "2560x1440 controls usable without overlap",
+			"passed": true
+		},
+		{
+			"label": "2560x1440 video and ending aligned",
+			"passed": true
+		},
+		{
+			"label": "capture layout-2560x1440",
+			"passed": true
+		},
+		{
+			"label": "960x540 controls usable without overlap",
+			"passed": true
+		},
+		{
+			"label": "960x540 video and ending aligned",
+			"passed": true
+		},
+		{
+			"label": "capture layout-960x540",
+			"passed": true
+		},
+		{
+			"label": "1024x850 controls usable without overlap",
+			"passed": true
+		},
+		{
+			"label": "1024x850 video and ending aligned",
+			"passed": true
+		},
+		{
+			"label": "capture layout-1024x850",
+			"passed": true
+		},
+		{
+			"label": "390x844 controls usable without overlap",
+			"passed": true
+		},
+		{
+			"label": "390x844 video and ending aligned",
+			"passed": true
+		},
+		{
+			"label": "capture layout-390x844",
+			"passed": true
+		},
+		{
+			"label": "confirm Jack returns to harbor",
+			"passed": true
+		},
+		{
+			"label": "reopen remembered Jack replays",
+			"passed": true
+		},
+		{
+			"label": "cancel preserves confirmed Jack",
+			"passed": true
+		},
+		{
+			"label": "cash and all three ships unchanged",
+			"passed": true
+		},
+		{
+			"label": "confirmation still maps stable ID Jack",
+			"passed": true
+		},
+		{
+			"label": "confirmation still maps stable ID Carmen",
+			"passed": true
+		},
+		{
+			"label": "confirmation still maps stable ID Lakan Bautista",
+			"passed": true
+		},
+		{
+			"label": "confirmation still maps stable ID Li Yunlong",
+			"passed": true
+		},
+		{
+			"label": "confirmation still maps stable ID Izefia",
+			"passed": true
+		},
+		{
+			"label": "confirmation still maps stable ID Kage",
+			"passed": true
+		},
+		{
+			"label": "all thumbnail animation stops when selector closes",
+			"passed": true
+		}
+	],
+	"complete": true,
+	"failures": [],
+	"spring_samples": [
+		{
+			"lift": -11.8339881896973,
+			"selection": 1.08022344112396,
+			"tilt": 0.11609648168087,
+			"time": 0.0587090000000008,
+			"velocity": 1.85754346847534
+		},
+		{
+			"lift": -11.9522352218628,
+			"selection": 1.09417736530304,
+			"tilt": -0.0512312315404415,
+			"time": 0.175375666666667,
+			"velocity": -0.819699645042419
+		},
+		{
+			"lift": -11.0773859024048,
+			"selection": 0.996207773685455,
+			"tilt": -0.0221189633011818,
+			"time": 0.192042333333334,
+			"velocity": -0.353903651237488
+		},
+		{
+			"lift": -11.0363264083862,
+			"selection": 0.991590082645416,
+			"tilt": -0.0127948168665171,
+			"time": 0.258709000000001,
+			"velocity": -0.204717203974724
+		},
+		{
+			"lift": -11.0276908874512,
+			"selection": 0.990616142749786,
+			"tilt": 0.00623835530132055,
+			"time": 0.391696333333333,
+			"velocity": 0.0998138040304184
+		},
+		{
+			"lift": -11.12024974823,
+			"selection": 1.00102782249451,
+			"tilt": 0.00101352401543409,
+			"time": 0.410791333333333,
+			"velocity": 0.0162163749337196
+		},
+		{
+			"lift": -11.1218490600586,
+			"selection": 1.00120770931244,
+			"tilt": 0.000209280929993838,
+			"time": 0.475375666666667,
+			"velocity": 0.00334881572052836
+		},
+		{
+			"lift": -11.1111135482788,
+			"selection": 1.0,
+			"tilt": 0.0,
+			"time": 0.525375666666667,
+			"velocity": 0.0
+		},
+		{
+			"lift": -11.1111135482788,
+			"selection": 1.0,
+			"tilt": 0.0,
+			"time": 0.669137,
+			"velocity": 0.0
+		},
+		{
+			"lift": -11.1111135482788,
+			"selection": 1.0,
+			"tilt": 0.0,
+			"time": 0.692042333333334,
+			"velocity": 0.0
+		},
+		{
+			"lift": -11.1111135482788,
+			"selection": 1.0,
+			"tilt": 0.0,
+			"time": 0.747852,
+			"velocity": 0.0
+		},
+		{
+			"lift": -11.1111135482788,
+			"selection": 1.0,
+			"tilt": 0.0,
+			"time": 0.797687,
+			"velocity": 0.0
+		},
+		{
+			"lift": -11.1111135482788,
+			"selection": 1.0,
+			"tilt": 0.0,
+			"time": 0.842042333333334,
+			"velocity": 0.0
+		},
+		{
+			"lift": -11.1111135482788,
+			"selection": 1.0,
+			"tilt": 0.0,
+			"time": 0.886486777777778,
+			"velocity": 0.0
+		},
+		{
+			"lift": -11.1111135482788,
+			"selection": 1.0,
+			"tilt": 0.0,
+			"time": 0.931417,
+			"velocity": 0.0
+		},
+		{
+			"lift": -11.1111135482788,
+			"selection": 1.0,
+			"tilt": 0.0,
+			"time": 0.977233,
+			"velocity": 0.0
+		},
+		{
+			"lift": -11.1111135482788,
+			"selection": 1.0,
+			"tilt": 0.0,
+			"time": 1.02306633333333,
+			"velocity": 0.0
+		},
+		{
+			"lift": -11.1111135482788,
+			"selection": 1.0,
+			"tilt": 0.0,
+			"time": 1.06889966666667,
+			"velocity": 0.0
+		},
+		{
+			"lift": -11.1111135482788,
+			"selection": 1.0,
+			"tilt": 0.0,
+			"time": 1.114733,
+			"velocity": 0.0
+		},
+		{
+			"lift": -11.1111135482788,
+			"selection": 1.0,
+			"tilt": 0.0,
+			"time": 1.16056633333333,
+			"velocity": 0.0
+		},
+		{
+			"lift": -11.1111135482788,
+			"selection": 1.0,
+			"tilt": 0.0,
+			"time": 1.20639966666667,
+			"velocity": 0.0
+		},
+		{
+			"lift": -11.1111135482788,
+			"selection": 1.0,
+			"tilt": 0.0,
+			"time": 1.25223966666667,
+			"velocity": 0.0
+		},
+		{
+			"lift": -11.1111135482788,
+			"selection": 1.0,
+			"tilt": 0.0,
+			"time": 1.298073,
+			"velocity": 0.0
+		},
+		{
+			"lift": -11.1111135482788,
+			"selection": 1.0,
+			"tilt": 0.0,
+			"time": 1.34398066666667,
+			"velocity": 0.0
+		},
+		{
+			"lift": -11.1111135482788,
+			"selection": 1.0,
+			"tilt": 0.0,
+			"time": 1.39209466666667,
+			"velocity": 0.0
+		},
+		{
+			"lift": -11.1111135482788,
+			"selection": 1.0,
+			"tilt": 0.0,
+			"time": 1.52537566666667,
+			"velocity": 0.0
+		},
+		{
+			"lift": -11.1111135482788,
+			"selection": 1.0,
+			"tilt": 0.0,
+			"time": 1.546425,
+			"velocity": 0.0
+		},
+		{
+			"lift": -11.1111135482788,
+			"selection": 1.0,
+			"tilt": 0.0,
+			"time": 1.608709,
+			"velocity": 0.0
+		}
+	]
+}

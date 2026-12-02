@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://ngaltrfh6k3s"
 path.s3tc="res://.godot/imported/insurance_dock_wood.png-9de7585bca18c7e7bc4eb49358e888e9.s3tc.ctex"
+path.etc2="res://.godot/imported/insurance_dock_wood.png-9de7585bca18c7e7bc4eb49358e888e9.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/harbor_hd2d/art/insurance/insurance_dock_wood.png"
-dest_files=["res://.godot/imported/insurance_dock_wood.png-9de7585bca18c7e7bc4eb49358e888e9.s3tc.ctex"]
+dest_files=["res://.godot/imported/insurance_dock_wood.png-9de7585bca18c7e7bc4eb49358e888e9.s3tc.ctex", "res://.godot/imported/insurance_dock_wood.png-9de7585bca18c7e7bc4eb49358e888e9.etc2.ctex"]
 
 [params]
 

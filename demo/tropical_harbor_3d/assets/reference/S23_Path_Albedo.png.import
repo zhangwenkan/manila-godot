@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://b8a3cyum371wa"
 path.s3tc="res://.godot/imported/S23_Path_Albedo.png-22ee214ff6e0ed3a5d11effd4eb8cc91.s3tc.ctex"
+path.etc2="res://.godot/imported/S23_Path_Albedo.png-22ee214ff6e0ed3a5d11effd4eb8cc91.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/S23_Path_Albedo.png"
-dest_files=["res://.godot/imported/S23_Path_Albedo.png-22ee214ff6e0ed3a5d11effd4eb8cc91.s3tc.ctex"]
+dest_files=["res://.godot/imported/S23_Path_Albedo.png-22ee214ff6e0ed3a5d11effd4eb8cc91.s3tc.ctex", "res://.godot/imported/S23_Path_Albedo.png-22ee214ff6e0ed3a5d11effd4eb8cc91.etc2.ctex"]
 
 [params]
 

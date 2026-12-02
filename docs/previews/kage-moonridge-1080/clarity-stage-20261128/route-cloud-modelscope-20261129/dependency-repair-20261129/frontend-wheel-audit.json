@@ -1,0 +1,23 @@
+{
+  "checked_date": "2026-11-29",
+  "scope": "Official PyPI small JSON metadata only. No wheel, model, package installation, or cloud action.",
+  "source": "https://pypi.org/pypi/comfyui-frontend-package/1.57.6/json",
+  "package": "comfyui-frontend-package",
+  "version": "1.57.6",
+  "filename": "comfyui_frontend_package-1.57.6-py3-none-any.whl",
+  "size_bytes": 24626810,
+  "official_sha256": "593af1d79767cefc3587c862dd3b3d90ff00530c5f83071522f8f9807c175346",
+  "official_url": "https://files.pythonhosted.org/packages/79/f2/2f99e418fa31d7d73d23723d7fce0a4bba2d363ad0fb59ab973d78191ea3/comfyui_frontend_package-1.57.6-py3-none-any.whl",
+  "upload_time_utc": "2026-10-27T18:09:10.666681Z",
+  "yanked": false,
+  "reported_cloud_expected_sha256": "593af1d79767cefc3587c862dd3b3d90ff00530c5f83071522f8f9807c175346",
+  "reported_cloud_received_sha256": "48c9b291c0459e60d5d8894945d5044be974f38f977c5545e5d320513fcb39a2",
+  "reported_source_host": "mirrors.cloud.aliyuncs.com",
+  "reported_progress": "0.5 MB / 24.6 MB before mismatch",
+  "expected_matches_official": true,
+  "received_matches_official": false,
+  "diagnosis": "Received bytes are not the official wheel. Truncation is plausible from progress, but root cause is not established without response/file evidence.",
+  "repair": "Keep the official SHA256. Re-run the existing explicit installer with a process-local official PyPI index and adequate timeout so it regenerates its dry-run wheel URLs; installer preserves backend constraints and rejects torch/CUDA replacements. If official PyPI/CDN is unreachable in cloud, stop and use an approved reachable mirror or upload a verified official wheel rather than disabling hashes.",
+  "head_request_performed": false,
+  "wheel_download_performed": false
+}

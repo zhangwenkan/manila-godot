@@ -1,0 +1,81 @@
+{
+  "Time": "2026-11-28T17:32:26.1096347+08:00",
+  "BootTime": "2026-11-28T15:30:41.5000000+08:00",
+  "AutomaticManagedPagefile": true,
+  "TotalPhysicalMemory": 33599430656,
+  "Values": [
+    {
+      "Path": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management",
+      "Name": "PagingFiles",
+      "Exists": true,
+      "Kind": "MultiString",
+      "Value": [
+        "?:\\pagefile.sys"
+      ]
+    },
+    {
+      "Path": "SYSTEM\\CurrentControlSet\\Control\\CrashControl",
+      "Name": "DedicatedDumpFile",
+      "Exists": false,
+      "Kind": null,
+      "Value": null
+    },
+    {
+      "Path": "SYSTEM\\CurrentControlSet\\Control\\CrashControl",
+      "Name": "DumpFileSize",
+      "Exists": false,
+      "Kind": null,
+      "Value": null
+    }
+  ],
+  "CrashDumpEnabled": {
+    "Path": "SYSTEM\\CurrentControlSet\\Control\\CrashControl",
+    "Name": "CrashDumpEnabled",
+    "Exists": true,
+    "Kind": "DWord",
+    "Value": 2
+  },
+  "DumpFile": {
+    "Path": "SYSTEM\\CurrentControlSet\\Control\\CrashControl",
+    "Name": "DumpFile",
+    "Exists": true,
+    "Kind": "ExpandString",
+    "Value": "%SystemRoot%\\MEMORY.DMP"
+  },
+  "ExistingPageFiles": {
+    "Path": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management",
+    "Name": "ExistingPageFiles",
+    "Exists": true,
+    "Kind": "MultiString",
+    "Value": [
+      "\\??\\C:\\pagefile.sys"
+    ]
+  },
+  "ActiveUsage": [
+    {
+      "Name": "C:\\pagefile.sys",
+      "AllocatedBaseSize": 35206,
+      "CurrentUsage": 5723,
+      "PeakUsage": 17311
+    }
+  ],
+  "ConfiguredSettings": [],
+  "Volumes": [
+    {
+      "DriveLetter": "C",
+      "FileSystem": "NTFS",
+      "DriveType": "Fixed",
+      "HealthStatus": "Healthy",
+      "SizeRemaining": 10459160576,
+      "Size": 193295544320
+    },
+    {
+      "DriveLetter": "D",
+      "FileSystem": "NTFS",
+      "DriveType": "Fixed",
+      "HealthStatus": "Healthy",
+      "SizeRemaining": 83121852416,
+      "Size": 340147564544
+    }
+  ]
+}

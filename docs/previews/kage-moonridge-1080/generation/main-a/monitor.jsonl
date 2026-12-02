@@ -1,0 +1,29 @@
+{"time": "2026-11-28T06:31:42+08:00", "state": "running", "progress": "[INFO] [ClipProj] mmh3-4b-ClipProj-v3.1.safetensors | tap 24 | 2560 -> 5120 | cos_test 0.6874", "available_ram_gib": 18.455}
+{"time": "2026-11-28T06:31:57+08:00", "state": "running", "progress": "[INFO] loaded completely; 5331.78 MB usable, 4633.34 MB loaded, full load: True", "available_ram_gib": 13.946}
+{"time": "2026-11-28T06:32:12+08:00", "state": "running", "progress": "[INFO] loaded completely; 5331.78 MB usable, 4633.34 MB loaded, full load: True", "available_ram_gib": 11.226}
+{"time": "2026-11-28T06:32:27+08:00", "state": "running", "progress": "[INFO] loaded completely; 5331.78 MB usable, 4633.34 MB loaded, full load: True", "available_ram_gib": 8.487}
+{"time": "2026-11-28T06:32:42+08:00", "state": "running", "progress": "[INFO] loaded completely; 5331.78 MB usable, 4633.34 MB loaded, full load: True", "available_ram_gib": 14.184}
+{"time": "2026-11-28T06:32:57+08:00", "state": "running", "progress": "[INFO] loaded completely; 5331.78 MB usable, 4633.34 MB loaded, full load: True", "available_ram_gib": 14.171}
+{"time": "2026-11-28T06:33:12+08:00", "state": "running", "progress": "[INFO] loaded completely; 5331.78 MB usable, 4633.34 MB loaded, full load: True", "available_ram_gib": 14.174}
+{"time": "2026-11-28T06:33:27+08:00", "state": "running", "progress": "[INFO] loaded completely; 5331.78 MB usable, 4633.34 MB loaded, full load: True", "available_ram_gib": 13.644}
+{"time": "2026-11-28T06:33:42+08:00", "state": "running", "progress": "[INFO] loaded completely; 5331.78 MB usable, 4633.34 MB loaded, full load: True", "available_ram_gib": 13.745}
+{"time": "2026-11-28T06:33:57+08:00", "state": "running", "progress": "[INFO] loaded completely; 5331.78 MB usable, 4633.34 MB loaded, full load: True", "available_ram_gib": 13.709}
+{"time": "2026-11-28T06:34:12+08:00", "state": "running", "progress": "[INFO] loaded completely; 5331.78 MB usable, 4633.34 MB loaded, full load: True", "available_ram_gib": 13.445}
+{"time": "2026-11-28T06:34:27+08:00", "state": "running", "progress": "[INFO] loaded completely; 5331.78 MB usable, 4633.34 MB loaded, full load: True", "available_ram_gib": 13.692}
+{"time": "2026-11-28T06:34:42+08:00", "state": "running", "progress": "[INFO] loaded completely; 5331.78 MB usable, 4633.34 MB loaded, full load: True", "available_ram_gib": 13.76}
+{"time": "2026-11-28T06:34:57+08:00", "state": "running", "progress": "[INFO] loaded completely; 5331.78 MB usable, 4633.34 MB loaded, full load: True", "available_ram_gib": 13.454}
+{"time": "2026-11-28T06:35:13+08:00", "state": "running", "progress": "[INFO] loaded partially; 0.00 MB usable, 0.00 MB loaded, 2665.86 MB offloaded, 162.01 MB buffer reserved, lowvram patches: 0", "available_ram_gib": 13.281}
+{"time": "2026-11-28T06:35:28+08:00", "state": "running", "progress": "[INFO] loaded partially; 0.00 MB usable, 0.00 MB loaded, 2665.86 MB offloaded, 162.01 MB buffer reserved, lowvram patches: 0", "available_ram_gib": 13.529}
+{"time": "2026-11-28T06:35:43+08:00", "state": "running", "progress": "[INFO] 0 models unloaded.", "available_ram_gib": 0.098}
+{"time": "2026-11-28T06:35:58+08:00", "state": "running", "progress": "[INFO] loaded partially; 0.00 MB usable, 0.00 MB loaded, 11153.49 MB offloaded, 542.06 MB buffer reserved, lowvram patches: 0", "available_ram_gib": 10.915}
+{"time": "2026-11-28T06:36:13+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.286}
+{"time": "2026-11-28T06:36:28+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.288}
+{"time": "2026-11-28T06:36:43+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.217}
+{"time": "2026-11-28T06:36:58+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.152}
+{"time": "2026-11-28T06:37:13+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.144}
+{"time": "2026-11-28T06:37:28+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 3.569}
+{"time": "2026-11-28T06:37:43+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.15}
+{"time": "2026-11-28T06:37:58+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.164}
+{"time": "2026-11-28T06:38:13+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.264}
+{"time": "2026-11-28T06:38:28+08:00", "state": "running", "progress": ["0/8", "02:20<?, ?it/s"], "available_ram_gib": 7.164}
+{"time": "2026-11-28T06:38:43+08:00", "state": "error", "progress": ["0/8", "02:20<?, ?it/s"], "available_ram_gib": 22.614}

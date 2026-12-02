@@ -1,0 +1,187 @@
+{
+  "status": "prepared_not_submitted",
+  "created": "2026-11-28T22:12:36+08:00",
+  "sample_prompt_id": "star-still-fixture-valid",
+  "native": [
+    1280,
+    736,
+    5,
+    24
+  ],
+  "safe_crop_xywh": [
+    0,
+    8,
+    1280,
+    720
+  ],
+  "duration_seconds": 0.20833333333333334,
+  "cache": {
+    "manifest": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-shuriken-e\\cpu-decode-fixtures-20261128-221236-014828\\output\\cache.h3cache.json",
+    "manifest_sha256": "a448779ef40472de8a7e9e0dba13939941fa2e6f350609e41c08ef558e2606a0",
+    "summary": {
+      "width": 1280,
+      "height": 736,
+      "frames": 5,
+      "video_shape": [
+        1,
+        24,
+        2,
+        46,
+        80
+      ],
+      "audio_shape": [
+        1,
+        32,
+        2,
+        8
+      ],
+      "conditioning_entries": 1,
+      "conditioning_shapes": [
+        [
+          1,
+          3,
+          5120
+        ]
+      ],
+      "keyframes": []
+    },
+    "encoded_streams": [
+      {
+        "role": "video",
+        "shape": [
+          1,
+          24,
+          2,
+          46,
+          80
+        ],
+        "dtype": "torch.float32",
+        "all_finite": true
+      },
+      {
+        "role": "audio",
+        "shape": [
+          1,
+          32,
+          2,
+          8
+        ],
+        "dtype": "torch.float32",
+        "all_finite": true
+      }
+    ],
+    "source_prompt_sha256": "2c0f124b9c0c0c18ea0a71e58d15df6ae835faf5aa9ec9fd361c1fd6ee5061fa",
+    "reference_only": true,
+    "keyframe_guides": [],
+    "first_frame_fixed_by_guide": false,
+    "all_cache_inventory_shapes_dtypes_finite_validated": true
+  },
+  "latents": {
+    "video": {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-shuriken-e\\cpu-decode-fixtures-20261128-221236-014828\\output\\video.latent",
+      "sha256": "ee41e7250f648070f4054c1927eb5d8270504c73436aa95d6cbf15069760f688",
+      "bytes": 706728,
+      "shape": [
+        1,
+        24,
+        2,
+        46,
+        80
+      ],
+      "dtype": "torch.float32",
+      "all_finite": true,
+      "min": 1.0,
+      "max": 1.0,
+      "loadlatent_multiplier": 1.0,
+      "loadlatent_result_dtype": "torch.float32",
+      "history_locator": {
+        "filename": "video.latent",
+        "subfolder": "",
+        "type": "output"
+      },
+      "source_save_node": "202",
+      "input_filename": "Kage_StarE_20261128_1280x736_F5_star-still-fixture-valid_video_ee41e7250f648070.latent",
+      "input_path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-shuriken-e\\cpu-decode-fixtures-20261128-221236-014828\\input\\Kage_StarE_20261128_1280x736_F5_star-still-fixture-valid_video_ee41e7250f648070.latent",
+      "copy_status": "copied_and_hash_verified",
+      "input_sha256": "ee41e7250f648070f4054c1927eb5d8270504c73436aa95d6cbf15069760f688"
+    },
+    "audio": {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-shuriken-e\\cpu-decode-fixtures-20261128-221236-014828\\output\\audio.latent",
+      "sha256": "aaca30279ba77cb1d1ced69e6850c1155344d9f544ceb0670984f7a8dd25df3d",
+      "bytes": 2208,
+      "shape": [
+        1,
+        32,
+        2,
+        8
+      ],
+      "dtype": "torch.float32",
+      "all_finite": true,
+      "min": 1.0,
+      "max": 1.0,
+      "loadlatent_multiplier": 1.0,
+      "loadlatent_result_dtype": "torch.float32",
+      "history_locator": {
+        "filename": "audio.latent",
+        "subfolder": "",
+        "type": "output"
+      },
+      "source_save_node": "203",
+      "input_filename": "Kage_StarE_20261128_1280x736_F5_star-still-fixture-valid_audio_aaca30279ba77cb1.latent",
+      "input_path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-shuriken-e\\cpu-decode-fixtures-20261128-221236-014828\\input\\Kage_StarE_20261128_1280x736_F5_star-still-fixture-valid_audio_aaca30279ba77cb1.latent",
+      "copy_status": "copied_and_hash_verified",
+      "input_sha256": "aaca30279ba77cb1d1ced69e6850c1155344d9f544ceb0670984f7a8dd25df3d"
+    }
+  },
+  "reference_only": true,
+  "first_frame_fixed_by_guide": false,
+  "protected_sources_before": [
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-shuriken-e\\cpu-decode-fixtures-20261128-221236-014828\\history.json",
+      "sha256": "f85f8d6ad435cc640fd31ade29dd2928e860f83bbdf62a8a394e34f1bbb01605",
+      "bytes": 2975
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\640x384\\decode-ordinary.TEMPLATE.api.json",
+      "sha256": "b33b6079d471860de22fda8f9b3cb857728428178d83b8ab5afa14091f99f87b",
+      "bytes": 1811
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-shuriken-e\\cpu-decode-fixtures-20261128-221236-014828\\output\\cache.h3cache.json",
+      "sha256": "a448779ef40472de8a7e9e0dba13939941fa2e6f350609e41c08ef558e2606a0",
+      "bytes": 7060
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-shuriken-e\\cpu-decode-fixtures-20261128-221236-014828\\output\\cache.safetensors",
+      "sha256": "db43ec6b0c69a494a66d5aef712560a26b77e62cf155a257f18a8a3651925859",
+      "bytes": 770424
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\custom_nodes\\clarity_h3_cache\\cache_format.py",
+      "sha256": "3d104d7e49a45d1c48aaf9bc27345a00f453a0f8ba8531f696dc6243b04dde52",
+      "bytes": 18000
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-shuriken-e\\encode.api.json",
+      "sha256": "dd4daa898c87e57a4c6ef50a6d54393f02feaf421a17dd67406e53871dca6c6e",
+      "bytes": 3769
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-shuriken-e\\cpu-decode-fixtures-20261128-221236-014828\\output\\video.latent",
+      "sha256": "ee41e7250f648070f4054c1927eb5d8270504c73436aa95d6cbf15069760f688",
+      "bytes": 706728
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-shuriken-e\\cpu-decode-fixtures-20261128-221236-014828\\output\\audio.latent",
+      "sha256": "aaca30279ba77cb1d1ced69e6850c1155344d9f544ceb0670984f7a8dd25df3d",
+      "bytes": 2208
+    }
+  ],
+  "no_gpu_or_service_actions": true,
+  "scope": "reference-only four-point shuriken still candidate; no frame-0 guide; not the final five-second introduction",
+  "decode_graph": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-shuriken-e\\cpu-decode-fixtures-20261128-221236-014828\\valid\\decode.api.json",
+  "decode_graph_sha256": "930335e50ee5e993e6abe3c977640f8c4007370a4a12a8cd27490789439788ba",
+  "sources_unchanged": true,
+  "decode_method": "ordinary existing H3 video/audio VAEs",
+  "parent_required": "Confirm sampler process exited/unloaded, idle queue and memory before separate decode submission"
+}

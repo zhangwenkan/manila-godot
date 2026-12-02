@@ -1,0 +1,29 @@
+{
+  "state": "runtime_crashed",
+  "prompt_id": "8148dcfd-8635-48aa-bd53-5451247f2e2a",
+  "label": "Kage_Moonridge_1080_20261128_Windowed_B",
+  "prepared": "2026-11-28T06:41:25+08:00",
+  "source_sha256": "43fb3f1d542f9a9a8c3a419dc81ee630e143e80487695a1cc1a0eff21c048675",
+  "request_sha256": "ebbc87210fa0d5f5a25488a7b1901d71b7658a51bce757bf31f7be71687b3157",
+  "plates": {
+    "Kage_Moonridge_1080_20261128_Windowed_B_opening.png": {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\generation\\opening.png",
+      "sha256": "bdf0d55316b543feb80d6ad8e9b7fc0d135ffd45e7226f49d9559fd89a112c3c"
+    },
+    "Kage_Moonridge_1080_20261128_Windowed_B_identity.png": {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\generation\\identity.png",
+      "sha256": "43236a54aef60a3b1f23412b06ef544e9174b456ae9726f544ebacce7f5a75d5"
+    },
+    "Kage_Moonridge_1080_20261128_Windowed_B_closing.png": {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\generation\\closing.png",
+      "sha256": "937d7f2e9201e1e26123b07697d10e7c595e3d217b97ba2e540cc9e850294a7f"
+    }
+  },
+  "submitted": "2026-11-28T06:41:27+08:00",
+  "log_offset": 174883,
+  "checked": "2026-11-28T06:51:56.116117+08:00",
+  "evidence": "crash-log.txt",
+  "last_progress": "0/8; first context window",
+  "outputs_verified": false,
+  "reason": "Fatal Python error: Aborted in torch stream synchronization; service PID 5684 and port8188 disappeared. No execution_success event."
+}

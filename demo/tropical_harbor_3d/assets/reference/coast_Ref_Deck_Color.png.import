@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://5ds2ef1os8hi"
 path.s3tc="res://.godot/imported/coast_Ref_Deck_Color.png-708e55d9330d6001718d523d1389ab1f.s3tc.ctex"
+path.etc2="res://.godot/imported/coast_Ref_Deck_Color.png-708e55d9330d6001718d523d1389ab1f.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/coast_Ref_Deck_Color.png"
-dest_files=["res://.godot/imported/coast_Ref_Deck_Color.png-708e55d9330d6001718d523d1389ab1f.s3tc.ctex"]
+dest_files=["res://.godot/imported/coast_Ref_Deck_Color.png-708e55d9330d6001718d523d1389ab1f.s3tc.ctex", "res://.godot/imported/coast_Ref_Deck_Color.png-708e55d9330d6001718d523d1389ab1f.etc2.ctex"]
 
 [params]
 

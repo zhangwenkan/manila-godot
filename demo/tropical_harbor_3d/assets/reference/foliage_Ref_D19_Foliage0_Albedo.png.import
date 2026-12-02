@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://csdq2uo0nr6ty"
 path.s3tc="res://.godot/imported/foliage_Ref_D19_Foliage0_Albedo.png-69caf4edf153cccc580162ce855fbed1.s3tc.ctex"
+path.etc2="res://.godot/imported/foliage_Ref_D19_Foliage0_Albedo.png-69caf4edf153cccc580162ce855fbed1.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/foliage_Ref_D19_Foliage0_Albedo.png"
-dest_files=["res://.godot/imported/foliage_Ref_D19_Foliage0_Albedo.png-69caf4edf153cccc580162ce855fbed1.s3tc.ctex"]
+dest_files=["res://.godot/imported/foliage_Ref_D19_Foliage0_Albedo.png-69caf4edf153cccc580162ce855fbed1.s3tc.ctex", "res://.godot/imported/foliage_Ref_D19_Foliage0_Albedo.png-69caf4edf153cccc580162ce855fbed1.etc2.ctex"]
 
 [params]
 

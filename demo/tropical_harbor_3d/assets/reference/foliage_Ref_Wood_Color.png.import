@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://d3hgg1ha72kji"
 path.s3tc="res://.godot/imported/foliage_Ref_Wood_Color.png-601f442003a2d8fc81f8c7963695647b.s3tc.ctex"
+path.etc2="res://.godot/imported/foliage_Ref_Wood_Color.png-601f442003a2d8fc81f8c7963695647b.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/foliage_Ref_Wood_Color.png"
-dest_files=["res://.godot/imported/foliage_Ref_Wood_Color.png-601f442003a2d8fc81f8c7963695647b.s3tc.ctex"]
+dest_files=["res://.godot/imported/foliage_Ref_Wood_Color.png-601f442003a2d8fc81f8c7963695647b.s3tc.ctex", "res://.godot/imported/foliage_Ref_Wood_Color.png-601f442003a2d8fc81f8c7963695647b.etc2.ctex"]
 
 [params]
 

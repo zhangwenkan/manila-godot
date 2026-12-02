@@ -1,0 +1,18 @@
+[
+  {
+    "file": "loras/pi_h3_4step_dwd_adapter_int8_convrot.safetensors",
+    "url": "https://huggingface.co/Lakonik/pi-H3/resolve/main/pi_h3_4step_dwd_adapter_int8_convrot.safetensors",
+    "size": 2192176240,
+    "sha256": "a2fa1caae2cd4a12f85cc3eccd2a360fe9dabf430623d47deca619605e96ee6d",
+    "path": "E:\\AI\\pi-h3-lab\\models\\loras\\pi_h3_4step_dwd_adapter_int8_convrot.safetensors",
+    "verified": true
+  },
+  {
+    "file": "diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+    "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+    "size": 20970379616,
+    "sha256": "e889202c41dafb67b10d67b97f0d8541508036a6090af23425a5c2615d03c47a",
+    "path": "E:\\AI\\pi-h3-lab\\models\\diffusion_models\\minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+    "verified": true
+  }
+]

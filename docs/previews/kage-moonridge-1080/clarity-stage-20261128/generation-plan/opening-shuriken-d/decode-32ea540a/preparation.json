@@ -1,0 +1,179 @@
+{
+  "status": "prepared_not_submitted",
+  "created": "2026-11-28T22:00:23+08:00",
+  "sample_prompt_id": "32ea540a-23fd-4924-b3fa-78c0ea075bb7",
+  "native": [
+    1280,
+    736,
+    22,
+    24
+  ],
+  "safe_crop_xywh": [
+    0,
+    8,
+    1280,
+    720
+  ],
+  "duration_seconds": 0.9166666666666666,
+  "cache": {
+    "manifest": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\h3cache\\Kage_StarD_20261128_1280x736_F22_encoded_00001_.h3cache.json",
+    "manifest_sha256": "e94dd9bd5bb39899181976927d6178aa4eda59a193c6461c409c11b4b69cb696",
+    "summary": {
+      "width": 1280,
+      "height": 736,
+      "frames": 22,
+      "video_shape": [
+        1,
+        24,
+        7,
+        46,
+        80
+      ],
+      "audio_shape": [
+        1,
+        32,
+        2,
+        37
+      ],
+      "conditioning_entries": 1,
+      "conditioning_shapes": [
+        [
+          1,
+          1629,
+          5120
+        ]
+      ],
+      "keyframes": [
+        0
+      ]
+    },
+    "encoded_streams": [
+      {
+        "role": "video",
+        "shape": [
+          1,
+          24,
+          7,
+          46,
+          80
+        ],
+        "dtype": "torch.float32",
+        "all_finite": true
+      },
+      {
+        "role": "audio",
+        "shape": [
+          1,
+          32,
+          2,
+          37
+        ],
+        "dtype": "torch.float32",
+        "all_finite": true
+      }
+    ],
+    "source_prompt_sha256": "24248fa186edb03f5b9fd2f897a54cfddbc2b29197ed9b0c64677bb04f9d7898",
+    "all_cache_inventory_shapes_dtypes_finite_validated": true
+  },
+  "latents": {
+    "video": {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\latents\\Kage_StarD_20261128_1280x736_F22\\video_00001_.latent",
+      "sha256": "e84a1b6909a2c1df7bc2cef6e362c9dc7216b74ea26c3f51fe82e194ddbc2e47",
+      "bytes": 2474680,
+      "shape": [
+        1,
+        24,
+        7,
+        46,
+        80
+      ],
+      "dtype": "torch.float32",
+      "all_finite": true,
+      "min": -3.984208822250366,
+      "max": 4.023830413818359,
+      "loadlatent_multiplier": 1.0,
+      "loadlatent_result_dtype": "torch.float32",
+      "history_locator": {
+        "filename": "video_00001_.latent",
+        "subfolder": "latents\\Kage_StarD_20261128_1280x736_F22",
+        "type": "output"
+      },
+      "source_save_node": "202",
+      "input_filename": "Kage_StarD_20261128_1280x736_F22_32ea540a-23fd-4924-b3fa-78c0ea075bb7_video_e84a1b6909a2c1df.latent",
+      "input_path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\input\\Kage_StarD_20261128_1280x736_F22_32ea540a-23fd-4924-b3fa-78c0ea075bb7_video_e84a1b6909a2c1df.latent",
+      "copy_status": "copied_and_hash_verified",
+      "input_sha256": "e84a1b6909a2c1df7bc2cef6e362c9dc7216b74ea26c3f51fe82e194ddbc2e47"
+    },
+    "audio": {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\latents\\Kage_StarD_20261128_1280x736_F22\\audio_00001_.latent",
+      "sha256": "c0586ae5a2b1507cd805ca35f10cf68896b198e4ae967b94dd73df5c8f159f9f",
+      "bytes": 11184,
+      "shape": [
+        1,
+        32,
+        2,
+        37
+      ],
+      "dtype": "torch.float32",
+      "all_finite": true,
+      "min": -1.746586561203003,
+      "max": 2.4003639221191406,
+      "loadlatent_multiplier": 1.0,
+      "loadlatent_result_dtype": "torch.float32",
+      "history_locator": {
+        "filename": "audio_00001_.latent",
+        "subfolder": "latents\\Kage_StarD_20261128_1280x736_F22",
+        "type": "output"
+      },
+      "source_save_node": "203",
+      "input_filename": "Kage_StarD_20261128_1280x736_F22_32ea540a-23fd-4924-b3fa-78c0ea075bb7_audio_c0586ae5a2b1507c.latent",
+      "input_path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\input\\Kage_StarD_20261128_1280x736_F22_32ea540a-23fd-4924-b3fa-78c0ea075bb7_audio_c0586ae5a2b1507c.latent",
+      "copy_status": "copied_and_hash_verified",
+      "input_sha256": "c0586ae5a2b1507cd805ca35f10cf68896b198e4ae967b94dd73df5c8f159f9f"
+    }
+  },
+  "protected_sources_before": [
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\jobs\\posec-stard-sample\\history.json",
+      "sha256": "9581207b7acff520d5e112ed7e80fad96a0649e9878dbbc2342081b556fd843b",
+      "bytes": 4227
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\640x384\\decode-ordinary.TEMPLATE.api.json",
+      "sha256": "b33b6079d471860de22fda8f9b3cb857728428178d83b8ab5afa14091f99f87b",
+      "bytes": 1811
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\h3cache\\Kage_StarD_20261128_1280x736_F22_encoded_00001_.h3cache.json",
+      "sha256": "e94dd9bd5bb39899181976927d6178aa4eda59a193c6461c409c11b4b69cb696",
+      "bytes": 9542
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\h3cache\\Kage_StarD_20261128_1280x736_F22_encoded_00001_.safetensors",
+      "sha256": "2a0ac65fda1e0ee7f4cbf045a7a138dfc90a921354167cbea27fb0c0e6ed335f",
+      "bytes": 36211120
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\custom_nodes\\clarity_h3_cache\\cache_format.py",
+      "sha256": "ad1a0ace226700f8b9868a89826f1bec538afa3f72c684c0c25ab6da1610ec0f",
+      "bytes": 17678
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\latents\\Kage_StarD_20261128_1280x736_F22\\video_00001_.latent",
+      "sha256": "e84a1b6909a2c1df7bc2cef6e362c9dc7216b74ea26c3f51fe82e194ddbc2e47",
+      "bytes": 2474680
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\latents\\Kage_StarD_20261128_1280x736_F22\\audio_00001_.latent",
+      "sha256": "c0586ae5a2b1507cd805ca35f10cf68896b198e4ae967b94dd73df5c8f159f9f",
+      "bytes": 11184
+    }
+  ],
+  "no_gpu_or_service_actions": true,
+  "scope": "four-point shuriken opening candidate; not the final five-second introduction",
+  "decode_graph": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-shuriken-d\\decode-32ea540a\\decode.api.json",
+  "decode_graph_sha256": "e493fd3ec4c9e4648d833a70639f3948594607d3348376e5690f0059811f30b6",
+  "sources_unchanged": true,
+  "decode_method": "ordinary existing H3 video/audio VAEs",
+  "parent_required": "Confirm sampler process exited/unloaded, idle queue and memory before separate decode submission"
+}

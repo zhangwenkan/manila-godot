@@ -1,0 +1,27 @@
+{
+  "status": "ready_for_user_review",
+  "sha256": "ae3a1607084b2cb135f950ca4917c0da73753c9abc393705d46c76e140d35cc4",
+  "visual_acceptance": "pending",
+  "review_method": "Primary and independent visual review of storyboards, dense samples, hand contact details, last-second samples and final decoded frame.",
+  "normal_speed_continuous_viewing_completed": false,
+  "observations": [
+    "右手出袋、约2.0秒接触、2.17至3.0秒握手、约3.17秒分离和3.33秒双方撤手清楚，抽查未见明显断臂或松手后粘连。",
+    "角色原有宽脸、体型、背心、白衬衣、金链和腕表整体连贯。",
+    "结尾人物位于画面右侧，保留克制微笑和微向画右的目光，货港明暗渐虚为浅大地色。",
+    "末段耳后蓝天缺口已逐帧局部修正，耳朵、发梢与颈部轮廓保留。"
+  ],
+  "limitations": [
+    "成交动作约3.2秒才结束，约3.8秒开始收镜，稳定眼神约4.4秒成立，肖像停留偏短。",
+    "商人成交的身份表达清楚，聪明善于判断的表达主要依赖等候、眼神和笑容，货物与商机判断的因果较弱。",
+    "约3.9至4.2秒有一次闭眼转头收势，密集抽帧未见重复点头，轻微下颌收拢仍可能存在。",
+    "耳后放大仍可见少量冷灰细边，640×480尾帧中不突出，动态细微闪动尚未经正常速度观看确认。",
+    "本次未完成正常速度连续观看和主观听审，声画感知同步仍待确认。"
+  ],
+  "additional_review_artifacts": {
+    "ending-refinement.json": "94a3fd1d443c047c51e1728aedfbb2ca049b03647b1bc0ee7d88f9d112af486f",
+    "hair-refinement-review.jpg": "df4fc0d609b209833075d726a2fd296ee4531524fe74779121922656a20da462",
+    "hand-review.jpg": "db477592f0db558b96cb551672c9c8580e350a1911c3482558a4259b407e4b5c",
+    "refine_ending.py": "eb0b9c663dd95ba8c0dc556fc46eb69fa9f04c6c5f111258cb784ba08c45bfcf",
+    "refinement-masks.zip": "41a14542b3ab3570a57b5b3ae5c1dbe6593b71c58c37b818f6ecf0f03ea5fb28"
+  }
+}

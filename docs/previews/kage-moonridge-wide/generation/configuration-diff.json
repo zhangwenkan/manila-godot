@@ -1,0 +1,59 @@
+{
+  "changes": [
+    {
+      "node": "131",
+      "input": "prompt",
+      "before": "<Picture 1> is the exact opening frame of this five-second stylized 3D animated character-select intro. <Picture 2> is a close detail of the SAME Kage to preserve his sculpt, short dark fringe, bold angular brows, brown eyes, charcoal hood and cloth face mask. One ninja, one tiled rooftop on a moonlit spring evening, one continuous camera move. The wrapped hilt is attached to his back, firmly sheathed in exactly the same place relative to his shoulder throughout.\n\nintegrated_multimodal_description: Start low at roof level. Kage crouches in the exact picture pose, with a warm paper lantern on the right, blossom branches and a distant castle under the moon on the left. A few individual petals drift slowly through the air. His eyes snap to screen right. His planted fingertips peel off the tile and his rear boot visibly compresses into it. In a sudden, athletic burst he springs sideways to the right along the ridge in ONE fast low traveling rooftop bound, both boots briefly clear of the tiles, knees tucked, arms counterbalancing. A small whirl of loose petals at the takeoff point makes the distance visible. Camera opens slightly to see his whole silhouette clear a ridge cap. For a beat he outruns the camera; the camera snaps into a smooth rightward lateral follow, foreground tiles race left faster than the distant castle. Keep him readable through the fast movement. He touches down several tiles farther along on the same roof; one foot grips, the knee absorbs the weight, the other leg settles into a low balanced crouch. The lens catches up and eases to a still, close three-quarter portrait, face just right of center. His head turns the last few degrees, eyes steady, an understated, cool look. Hold his eyes in focus for the final second as his scarf settles, one pink petal drifts past the far shoulder and the defocused lantern flame pulses softly. Dark graphite fabric has a cool moonlit edge and restrained amber rim light. Hilt, belt, gloves and proportions stay consistent. Grounded ninja agility, no teleportation, clones, magical smoke, sword draw, costume changes, edits, lettering or other characters.\n\noverall_soundscape: Sparse quiet night air with leaves stirring. Soft shoe friction on roof tile at takeoff, a tight airy cloth swish through the lateral bound, a single muted tile contact on landing, then a moment of quiet wind and fabric settling. No dialogue or music.\nnon_diegetic_music: None.",
+      "after": "<Picture 1> is the exact opening frame of this five-second stylized 3D animated character-select intro. <Picture 2> is a close detail of the SAME Kage to preserve his sculpt, short dark fringe, bold angular brows, brown eyes, charcoal hood and cloth face mask. Compose the entire continuous shot as a native 16:9 landscape frame. Preserve natural body and face proportions. Keep both eyes, the mask seam and the hood and glove texture crisp, with restrained natural motion blur during the bound. One ninja, one tiled rooftop on a moonlit spring evening, one continuous camera move. The wrapped hilt is attached to his back, firmly sheathed in exactly the same place relative to his shoulder throughout.\n\nintegrated_multimodal_description: Start low at roof level. Kage crouches in the exact picture pose, with a warm paper lantern on the right, blossom branches and a distant castle under the moon on the left. A few individual petals drift slowly through the air. His eyes snap to screen right. His planted fingertips peel off the tile and his rear boot visibly compresses into it. In a sudden, athletic burst he springs sideways to the right along the ridge in ONE fast low traveling rooftop bound, both boots briefly clear of the tiles, knees tucked, arms counterbalancing. A small whirl of loose petals at the takeoff point makes the distance visible. Camera opens slightly to see his whole silhouette clear a ridge cap. For a beat he outruns the camera; the camera snaps into a smooth rightward lateral follow, foreground tiles race left faster than the distant castle. Keep him readable through the fast movement. He touches down several tiles farther along on the same roof; one foot grips, the knee absorbs the weight, the other leg settles into a low balanced crouch. The lens catches up and eases to a still, close three-quarter portrait, face just right of center. His head turns the last few degrees, eyes steady, an understated, cool look. As the lens closes in around 2.7 to 3.5 seconds, rack focus onto his eyes. The original moon glow on the left, castle window lights and the dark eave on the upper right soften in their own locations into a defocused graphite-gray atmosphere around #36383D, retaining their original warm and cool light relationships. Keep the ninja sharp against this softly defocused real scene. Hold his eyes in focus for the final second as his scarf settles, one pink petal drifts past the far shoulder and the defocused lantern flame pulses softly. Dark graphite fabric has a cool moonlit edge and restrained amber rim light. Hilt, belt, gloves and proportions stay consistent. Grounded ninja agility, no teleportation, clones, magical smoke, sword draw, costume changes, edits, lettering or other characters.\n\noverall_soundscape: Sparse quiet night air with leaves stirring. Soft shoe friction on roof tile at takeoff, a tight airy cloth swish through the lateral bound, a single muted tile contact on landing, then a moment of quiet wind and fabric settling. No dialogue or music.\nnon_diegetic_music: None."
+    },
+    {
+      "node": "131",
+      "input": "width",
+      "before": 640,
+      "after": 1024
+    },
+    {
+      "node": "131",
+      "input": "height",
+      "before": 480,
+      "after": 576
+    },
+    {
+      "node": "92",
+      "input": "filename_prefix",
+      "before": "video/Kage_Moonridge_43fb3f1d_A",
+      "after": "video/Kage_Moonridge_169_20261128_Take_A"
+    },
+    {
+      "node": "142",
+      "input": "image",
+      "before": "Kage_Moonridge_43fb3f1d_A_opening.png",
+      "after": "Kage_Moonridge_169_20261128_Take_A_opening.png"
+    },
+    {
+      "node": "143",
+      "input": "filename_prefix",
+      "before": "Kage_Moonridge_43fb3f1d_A/frame",
+      "after": "Kage_Moonridge_169_20261128_Take_A/frame"
+    },
+    {
+      "node": "144",
+      "input": "filename_prefix",
+      "before": "audio/Kage_Moonridge_43fb3f1d_A",
+      "after": "audio/Kage_Moonridge_169_20261128_Take_A"
+    },
+    {
+      "node": "145",
+      "input": "image",
+      "before": "Kage_Moonridge_43fb3f1d_A_identity.png",
+      "after": "Kage_Moonridge_169_20261128_Take_A_identity.png"
+    },
+    {
+      "node": "146",
+      "input": "image",
+      "before": "Kage_Moonridge_43fb3f1d_A_closing.png",
+      "after": "Kage_Moonridge_169_20261128_Take_A_closing.png"
+    }
+  ],
+  "preserved": "All model names, precision options, sampler, scheduler, 8 steps, denoise, seed 11270431, 124 frames, 24 fps, guides at 0 and 119, graph connections."
+}

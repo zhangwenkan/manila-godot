@@ -1,0 +1,29 @@
+{
+  "status": "ready_for_user_review",
+  "sha256": "d5021387585a3755291c25348726276836d0f52140764c1b1e70b96e79e3931f",
+  "visual_acceptance": "pending",
+  "review_method": "Primary and independent review of dense storyboard, hand contact samples, native background crops, original hair-edge samples and opening/ending comparisons.",
+  "normal_speed_continuous_viewing_completed": false,
+  "native_frame_export_without_pixel_corrections": true,
+  "observations": [
+    "起镜采用上一版零基第20帧，近正面视线偏画左，与末尾偏画右肖像区分；中途转头看货、前倾成交和收势清楚。",
+    "吊货箱在镜头明显移动前相对固定横梁和集装箱产生上升，小艇相对船壳和码头横移，环境独立运动可辨认。",
+    "原生末段耳后和颈后空隙随背景虚化变暖，未见上一版明显蓝天缺口，细发与耳朵轮廓保留。",
+    "约1.8至2.9秒完成握手，手臂、腕部、掌心的连接与松开可读。"
+  ],
+  "limitations": [
+    "选货掌心示意与伸手握手连得紧，独立表达选中某批货的指向仍弱。",
+    "大货轮整体起伏很弱，静态帧不足以确认预期整船浮动。",
+    "约4.0至4.2秒仍有一次闭眼转头收势，稳定尾部眼神约4.4秒建立，停留偏短。",
+    "已完成分镜与密集抽帧审看，正常速度连续观看、主观听审和声画感知同步尚未完成。"
+  ],
+  "additional_review_artifacts": {
+    "environment-crane.jpg": "daed32ebb881a9240a8acd60bfcb7460621a7471d319242672e50629fef68a92",
+    "environment-hair-detail.jpg": "3678962d61ea7837d971cb487d35f9450d29fdafc4f4a97570d940dae9f3d75e",
+    "environment-opening-ending.jpg": "1bd5a13a5fbc3947ae90f5e12718d508c8bef25b9a19623be6558aed4afd9a12",
+    "environment-overview.jpg": "4b5a12b94a5a2ab13362d0a1bda59554d5bdf4ebe3d19271038f5969081cfa55",
+    "environment-ship.jpg": "3a104bd5fdc7af5ea929203ebb1324b46ecccb14b35918bd06b9bdb9d8b03886",
+    "environment-water.jpg": "6df0e62709cde6a9f2656a130ee53c12afe17070363df2b10be7b628791c866a",
+    "hand-review.jpg": "f80659f4fe746f12c01eaf5ad4daa7e3fe058ddcdf9731832ae62129d33b90a4"
+  }
+}

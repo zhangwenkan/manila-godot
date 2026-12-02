@@ -1,0 +1,70 @@
+{
+  "state": "prepared_not_submitted",
+  "time": "2026-11-28T21:29:48+08:00",
+  "native": [
+    1280,
+    736,
+    22,
+    24
+  ],
+  "seed": 11270431,
+  "steps": 8,
+  "guides": [
+    0
+  ],
+  "inputs": {
+    "opening": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_OpeningPoseC_1280x736_56_575556ba-d253-48b2-a086-fdf028c95505_OrdinaryVAE\\frame_00025_.png",
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-shuriken-d\\Kage_StarD_20261128_1280x736_F22_opening.png",
+      "runtime_input": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\input\\Kage_StarD_20261128_1280x736_F22_opening.png",
+      "sha256": "d0cb434bb0129a0f337b9af8694a5bd8ebee49162cd02e37d36bd68ad3c6b573",
+      "transform": "byte-for-byte copy; no painting, crop or retouch"
+    },
+    "identity": {
+      "source": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-pose-c\\Kage_PoseC_20261128_1280x736_F56_identity.png",
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-shuriken-d\\Kage_StarD_20261128_1280x736_F22_identity.png",
+      "runtime_input": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\input\\Kage_StarD_20261128_1280x736_F22_identity.png",
+      "sha256": "43236a54aef60a3b1f23412b06ef544e9174b456ae9726f544ebacce7f5a75d5",
+      "transform": "byte-for-byte copy; no painting, crop or retouch"
+    }
+  },
+  "source_video_frame_index_zero_based": 24,
+  "source_time_seconds": 1.0,
+  "source_inspection": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-pose-c\\review-575556ba-d253-48b2-a086-fdf028c95505\\inspection.json",
+  "source_inspection_sha256": "9025b4bcf931dfd8145e46d72193b2675a03ada280dc0c56106d95bc8180b8d0",
+  "source_sample_uuid": "575556ba-d253-48b2-a086-fdf028c95505",
+  "source_decode_uuid": "625b9b1f-db5b-4e0c-a3d0-28f293c5ca09",
+  "expected_video_shape": [
+    1,
+    24,
+    7,
+    46,
+    80
+  ],
+  "expected_audio_shape": [
+    1,
+    32,
+    2,
+    37
+  ],
+  "quality_caveat": "22 frames is below documented trained duration; actual object shape and motion require visual review",
+  "user_scope": "User accepts overall appearance, replaces unsatisfactory dagger/kunai with shuriken; no image retouching",
+  "preparation_resources": {
+    "available_ram_gib": 22.918,
+    "commit_headroom_gib": 51.036,
+    "disk_free_gib": {
+      "C:/": 41.639,
+      "D:/": 13.189,
+      "E:/": 41.716,
+      "F:\\": 12.106
+    },
+    "workspace_free_gib": 12.106
+  },
+  "competing_gpu_processes": [],
+  "ports": {
+    "8188": false,
+    "8190": false,
+    "8191": false
+  },
+  "inference_started": false
+}

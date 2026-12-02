@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bjidf63g3quvh"
 path.s3tc="res://.godot/imported/Ref_TR20_tile2_Normal.png-0a9bf2231cdd9ac1ed1d212c26cfcad9.s3tc.ctex"
+path.etc2="res://.godot/imported/Ref_TR20_tile2_Normal.png-0a9bf2231cdd9ac1ed1d212c26cfcad9.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/Ref_TR20_tile2_Normal.png"
-dest_files=["res://.godot/imported/Ref_TR20_tile2_Normal.png-0a9bf2231cdd9ac1ed1d212c26cfcad9.s3tc.ctex"]
+dest_files=["res://.godot/imported/Ref_TR20_tile2_Normal.png-0a9bf2231cdd9ac1ed1d212c26cfcad9.s3tc.ctex", "res://.godot/imported/Ref_TR20_tile2_Normal.png-0a9bf2231cdd9ac1ed1d212c26cfcad9.etc2.ctex"]
 
 [params]
 

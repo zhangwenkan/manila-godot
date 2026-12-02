@@ -1,0 +1,32 @@
+{
+  "source": "user pasted run_cloud.py check --live result",
+  "checked_utc": "2026-11-28T21:27:16+00:00",
+  "checked_asia_shanghai": "2026-11-29T05:27:16+08:00",
+  "model_sha_checks": "all three passed",
+  "cache_manifest_sha256": "3f8e9e609921248d64931cc4d8fa53864a1c22833a545311746f48e11e067e25",
+  "cache_tensor_sha256": "28044de60f759b5d695244cffb349df8392d3bdc3d786a27c76baf1aa2cf8255",
+  "cache_native": [1280, 736, 124],
+  "guides": [0, 119],
+  "mode": "windowed",
+  "no_inference_performed": true,
+  "service": {"pid": 47390, "created": 1795900870.02, "port": 8191, "comfyui_version": "0.44.0"},
+  "resources": {
+    "available_ram_gib": 4.6317291259765625,
+    "cgroup_version": 1,
+    "cgroup_path": "/sys/fs/cgroup/memory",
+    "limit_bytes": 30064771072,
+    "current_bytes": 25091489792,
+    "headroom_bytes": 4973281280,
+    "reclaimable_file_cache_added": false,
+    "comfy_ram_free_bytes": 16681803776,
+    "vram_total_bytes": 23945805824,
+    "vram_free_bytes": 23700832256,
+    "torch_vram_total": 0,
+    "torch_vram_free": 0,
+    "timing_note": "Runner RAM was sampled before model hashing; Comfy system stats after hashing. They are not simultaneous readings.",
+    "nas_free_not_personal_quota": true
+  },
+  "sampling_submitted": false,
+  "next": "Read memory.stat/usage/limit/failcnt/oom_control and process RSS before deciding whether to correct cache accounting and submit sample. Do not rehash models for this diagnosis.",
+  "diagnosis": "Raw cgroup headroom includes page cache. File cache may explain the difference but its quantity and actual process usage are unverified. Existing guard uses raw headroom, threshold <1 GiB for 3 observations; do not disable protection."
+}

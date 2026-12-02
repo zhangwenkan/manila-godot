@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-29",
+  "scope": "CPU/offline read-only recovery script tests on Windows; not a cloud run",
+  "test_file": "test_cloud_recheck.py",
+  "tests": 21,
+  "result": "pass",
+  "gpu_or_cuda_initialized": false,
+  "external_network_accessed": false,
+  "real_local_service_queried": false,
+  "quick_script_run_against_fake_directories": true,
+  "cloud_state_verified": false,
+  "prior_files_changed": false,
+  "writable_deliverable_scope": "quality-redesign-20261129/recovery only"
+}

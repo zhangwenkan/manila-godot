@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bw7d2fluqfm11"
 path.s3tc="res://.godot/imported/harbor_terminal_HarborCraft_Terminal_Lime_roughness.png-03ba02f2a4e40ed1f540caf7d37cd838.s3tc.ctex"
+path.etc2="res://.godot/imported/harbor_terminal_HarborCraft_Terminal_Lime_roughness.png-03ba02f2a4e40ed1f540caf7d37cd838.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/coast/harbor_terminal_HarborCraft_Terminal_Lime_roughness.png"
-dest_files=["res://.godot/imported/harbor_terminal_HarborCraft_Terminal_Lime_roughness.png-03ba02f2a4e40ed1f540caf7d37cd838.s3tc.ctex"]
+dest_files=["res://.godot/imported/harbor_terminal_HarborCraft_Terminal_Lime_roughness.png-03ba02f2a4e40ed1f540caf7d37cd838.s3tc.ctex", "res://.godot/imported/harbor_terminal_HarborCraft_Terminal_Lime_roughness.png-03ba02f2a4e40ed1f540caf7d37cd838.etc2.ctex"]
 
 [params]
 

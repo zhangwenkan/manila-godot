@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://4o46ps4j4g3x"
 path.s3tc="res://.godot/imported/boat_Ref_D19_Wood_Albedo.png-df482573e49d0503468137fa7b8a37dd.s3tc.ctex"
+path.etc2="res://.godot/imported/boat_Ref_D19_Wood_Albedo.png-df482573e49d0503468137fa7b8a37dd.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/boat_Ref_D19_Wood_Albedo.png"
-dest_files=["res://.godot/imported/boat_Ref_D19_Wood_Albedo.png-df482573e49d0503468137fa7b8a37dd.s3tc.ctex"]
+dest_files=["res://.godot/imported/boat_Ref_D19_Wood_Albedo.png-df482573e49d0503468137fa7b8a37dd.s3tc.ctex", "res://.godot/imported/boat_Ref_D19_Wood_Albedo.png-df482573e49d0503468137fa7b8a37dd.etc2.ctex"]
 
 [params]
 

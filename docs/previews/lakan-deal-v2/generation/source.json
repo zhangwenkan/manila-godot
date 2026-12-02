@@ -1,0 +1,44 @@
+{
+  "character": "Lakan Bautista",
+  "theme": "#D3B896",
+  "source_image": "C:\\Users\\derwyn king\\Downloads\\264d1a34-0b06-4882-a25b-ad4f427b1c85.png",
+  "source_sha256": "b43c58b4e865803f0df2fda2601f6c3507f25de3ac1333238ccc30ca95f7fd32",
+  "source_size": [
+    1448,
+    1086
+  ],
+  "identity_crop": [
+    585,
+    94,
+    879,
+    414
+  ],
+  "closing_preparation": "The user-accepted decoded final frame of the prior candidate is supplied as the new generation's clean closing guide. Its prior local ear-gap correction is already baked into this reference. This new take will be exported from native frames without a planned post-generation hair correction.",
+  "opening_source": {
+    "prompt_id": "668d8b5f-150d-4c05-ab49-26c91b07e6cc",
+    "path": "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\output\\Lakan_Deal_20261128_Take_A\\frame_00021_.png",
+    "sha256": "00601e415189272feb5d4a04d6e6ea242dcd93489c6378f1d6f50d20328adfc5",
+    "frame_index_zero_based": 20,
+    "timestamp_seconds": 0.8333333333333334,
+    "selection": "Natural open eyes, near-frontal head turned slightly left, both hands in pockets, buyer hand waiting at picture left."
+  },
+  "closing_source": {
+    "prompt_id": "668d8b5f-150d-4c05-ab49-26c91b07e6cc",
+    "path": "F:\\马尼拉godot\\manila-godot\\.godot\\lakan-deal\\take-a\\ending.png",
+    "sha256": "15e9cca0e23d0bff0b59e2fe2ed6ac1ebbac7cb5c2014a3b5cd727f8e4751286",
+    "frame_index_zero_based": 119,
+    "candidate_sha256": "ae3a1607084b2cb135f950ca4917c0da73753c9abc393705d46c76e140d35cc4",
+    "prior_correction_report": "F:\\马尼拉godot\\manila-godot\\.godot\\lakan-deal\\take-a\\ending-refinement.json",
+    "prior_correction_report_sha256": "94a3fd1d443c047c51e1728aedfbb2ca049b03647b1bc0ee7d88f9d112af486f",
+    "user_feedback": "用户认为该末帧可以，要求更换首帧并从生成前约束发缘与场景运动。"
+  },
+  "inputs": {
+    "opening": "00601e415189272feb5d4a04d6e6ea242dcd93489c6378f1d6f50d20328adfc5",
+    "identity": "7ee3d1b96d2a1939999f4ff2d7aec304ff921a5a8ed207a49105b166de35048a",
+    "closing": "15e9cca0e23d0bff0b59e2fe2ed6ac1ebbac7cb5c2014a3b5cd727f8e4751286"
+  },
+  "preparation_artifacts": {
+    "reference-pair.jpg": "7fc89fbb3b9c7c8621e28635d10d1a3982b929dbd1ba71763cff8ad9a11f13fc"
+  },
+  "user_revision": "首尾姿态与眼神应不同，增加与选货成交有关的动作，吊机/船/水独立运动，发缘问题在参考和提示词中预先解决。"
+}

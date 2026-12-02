@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-29",
+  "source": "user pasted setup_cloud.py check result",
+  "loaded": {
+    "nodes_context_windows.py": true,
+    "nodes_audio.py": true,
+    "nodes_video.py": true,
+    "nodes_custom_sampler.py": true,
+    "nodes_lt.py": true,
+    "ComfyUI-GGUF-Loader": true,
+    "clarity_h3_cache": true
+  },
+  "missing_required": [],
+  "torchvision": "0.28.0+cu130",
+  "cpu_only": true,
+  "model_loaded": false,
+  "ffmpeg": "/mnt/workspace/kage-h3-cloud/.venv/lib/python3.12/site-packages/imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-v9.0.2",
+  "cloud_environment_install_and_cpu_check": "passed",
+  "weights_verified_in_cloud": false,
+  "gpu_inference_completed": false,
+  "personal_storage_quota": "not yet reported"
+}

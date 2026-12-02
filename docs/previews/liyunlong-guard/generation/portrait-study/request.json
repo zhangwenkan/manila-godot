@@ -1,0 +1,179 @@
+{
+  "prompt_id": "e46d7057-ef6e-4db2-a35a-d23f2df3d32c",
+  "prompt": {
+    "119": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+      }
+    },
+    "122": {
+      "class_type": "VAEDecode",
+      "inputs": {
+        "samples": [
+          "125",
+          0
+        ],
+        "vae": [
+          "119",
+          0
+        ]
+      }
+    },
+    "123": {
+      "class_type": "KSamplerSelect",
+      "inputs": {
+        "sampler_name": "res_multistep"
+      }
+    },
+    "124": {
+      "class_type": "BasicScheduler",
+      "inputs": {
+        "scheduler": "simple",
+        "steps": 8,
+        "denoise": 1,
+        "model": [
+          "127",
+          0
+        ]
+      }
+    },
+    "125": {
+      "class_type": "SamplerCustomAdvanced",
+      "inputs": {
+        "noise": [
+          "129",
+          0
+        ],
+        "guider": [
+          "126",
+          0
+        ],
+        "sampler": [
+          "123",
+          0
+        ],
+        "sigmas": [
+          "124",
+          0
+        ],
+        "latent_image": [
+          "131",
+          1
+        ]
+      }
+    },
+    "126": {
+      "class_type": "BasicGuider",
+      "inputs": {
+        "model": [
+          "127",
+          0
+        ],
+        "conditioning": [
+          "149",
+          0
+        ]
+      }
+    },
+    "127": {
+      "class_type": "UnetLoaderGGUFAdvanced",
+      "inputs": {
+        "unet_name": "minimax_h3_fl2va_turbo_Q4_K_M.gguf",
+        "dequant_dtype": "default",
+        "patch_dtype": "default",
+        "patch_on_device": false
+      }
+    },
+    "128": {
+      "class_type": "CLIPLoader",
+      "inputs": {
+        "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+        "type": "krea2",
+        "device": "default"
+      }
+    },
+    "129": {
+      "class_type": "RandomNoise",
+      "inputs": {
+        "noise_seed": 11272841
+      }
+    },
+    "131": {
+      "class_type": "MiniMaxH3ReferenceToVideo",
+      "inputs": {
+        "clip": [
+          "141",
+          0
+        ],
+        "prompt": "<Picture 1> establishes the composition and the SAME adult Chinese warrior Li Yunlong. <Picture 2> is his original identity. Preserve the sculpted adult face, strong dark eyebrows, original eye proportions, brown eyes, black swept-back topknot with bronze ornament, mustache and short pointed beard, charcoal dragon-decorated armor, bronze shoulder fasteners and deep red cape.\n\nintegrated_multimodal_description: A stationary medium portrait of a composed, courageous fortress defender. His body stands diagonally on the RIGHT side of the frame, surrounded by the softly defocused original mountain fortress in cool gunmetal grey. Early in the shot he rotates his head from its starting angle to face the camera directly, nose pointing toward the lens and BOTH eyes naturally meeting the viewer. The head turn completes smoothly and settles at a consistent height. His eyebrows retain their original strong shape with a restrained focus between them, eyelids at their comfortable natural opening. His lips stay softly closed and relaxed beneath the mustache, jaw steady. He holds a calm, resolute direct gaze with subtle brown iris detail, distinct dark pupils and small cool sky reflections. His face retains the mature proportions and character of the reference. The camera stays still and his portrait size remains constant. His shoulders remain diagonal while the face is near-frontal, with only quiet breathing and a small residual movement of the red cape. The original diffuse cloudy daylight, warm skin and bronze details remain consistent. The dark stone silhouette on the left and cold sky glow stay softly defocused where they are. The frame is clean and contains only this one warrior and his existing scenery.\n\noverall_soundscape: Quiet mountain wind and subtle fabric movement.\nnon_diegetic_music: None.",
+        "width": 640,
+        "height": 480,
+        "length": 39,
+        "ref_image_size": "match",
+        "ref_images.ref_image_0": [
+          "142",
+          0
+        ],
+        "ref_images.ref_image_1": [
+          "145",
+          0
+        ]
+      }
+    },
+    "141": {
+      "class_type": "ClipProjApply",
+      "inputs": {
+        "projection": "mmh3-4b-ClipProj-v3.1.safetensors",
+        "clip": [
+          "128",
+          0
+        ]
+      }
+    },
+    "142": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "LiYunlong_Guard_20261127_Portrait_A_opening.png"
+      }
+    },
+    "143": {
+      "class_type": "SaveImage",
+      "inputs": {
+        "filename_prefix": "LiYunlong_Guard_20261127_Portrait_A/frame",
+        "images": [
+          "122",
+          0
+        ]
+      }
+    },
+    "145": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "LiYunlong_Guard_20261127_Portrait_A_identity.png"
+      }
+    },
+    "149": {
+      "class_type": "MiniMaxH3AddGuide",
+      "inputs": {
+        "positive": [
+          "131",
+          0
+        ],
+        "latent": [
+          "131",
+          1
+        ],
+        "vae": [
+          "119",
+          0
+        ],
+        "image": [
+          "142",
+          0
+        ],
+        "frame_idx": 0
+      }
+    }
+  }
+}

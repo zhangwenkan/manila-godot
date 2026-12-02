@@ -1,0 +1,34 @@
+{
+  "source_image": "C:\\Users\\derwyn king\\Desktop\\87caec07-1da4-47ed-bfcb-f1f5df0632b5.png",
+  "source_sha256": "224faf13ea3353489d11c143e093912e9e57dc5a82bedd1a478e85a2c0605a4b",
+  "source_size": [
+    1672,
+    941
+  ],
+  "opening_crop": [
+    190,
+    0,
+    1442,
+    939
+  ],
+  "portrait_crop": [
+    160,
+    0,
+    1160,
+    750
+  ],
+  "identity_crop": [
+    684,
+    54,
+    948,
+    354
+  ],
+  "sword_crop": [
+    767,
+    507,
+    1247,
+    927
+  ],
+  "portrait_preparation": "Original subject pixels preserved with GrabCut matte, background-only normalized blur and gunmetal grade",
+  "theme": "#727E88"
+}

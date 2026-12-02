@@ -1,0 +1,22 @@
+[
+  {
+    "host": "huggingface.co",
+    "dns_ok": true,
+    "http_status": 200
+  },
+  {
+    "host": "us.aws.cdn.hf.co",
+    "dns_ok": true,
+    "http_status": 200
+  },
+  {
+    "host": "pypi.org",
+    "dns_ok": true,
+    "http_status": 200
+  },
+  {
+    "host": "learn.microsoft.com",
+    "dns_ok": true,
+    "http_status": 302
+  }
+]

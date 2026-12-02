@@ -3,6 +3,7 @@ extends CanvasLayer
 const STATE = preload("res://demo/tropical_harbor_3d/fleet/fleet_state.gd")
 const ROLL_PANEL = preload("res://demo/tropical_harbor_3d/ui/voyage_roll_button.gd")
 const SHIP_STEPS = preload("res://demo/tropical_harbor_3d/ui/voyage_steps.gd")
+const PLAYER_RAIL = preload("res://demo/tropical_harbor_3d/ui/player_status_rail.gd")
 var harbor: Node3D
 var root: Control
 var ship_buttons: Array[Button] = []
@@ -17,7 +18,7 @@ var detail: PanelContainer
 var title: Label
 var status: Label
 var confirm: Button
-var identity: Label
+var player_rail: PLAYER_RAIL
 var selected_slot := -1
 var message_until := 0
 var message := ""
@@ -107,7 +108,7 @@ func build(owner_: Node3D) -> void:
     character_button.name = "OpenCharacterSelect"
     top.add_child(character_button)
     if get_tree().has_meta("cinematic_start_character"):
-        harbor.state.players[0].character_id = str(get_tree().get_meta("cinematic_start_character"))
+        harbor.state.assign_character(0, str(get_tree().get_meta("cinematic_start_character")))
         get_tree().remove_meta("cinematic_start_character")
     for control in top.get_children():
         if control is Button:
@@ -126,14 +127,9 @@ func build(owner_: Node3D) -> void:
     roll_button.pressed.connect(harbor.roll_dice)
     restart = _button("新航程", harbor.new_voyage)
     actions.add_child(restart)
-    identity = Label.new()
-    identity.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_LEFT)
-    identity.position = Vector2(24, -55)
-    identity.add_theme_color_override("font_color", Color("fff2d6"))
-    identity.add_theme_color_override("font_shadow_color", Color("193d3e"))
-    identity.add_theme_constant_override("shadow_offset_y", 2)
-    identity.add_theme_font_size_override("font_size", 17)
-    root.add_child(identity)
+    player_rail = PLAYER_RAIL.new()
+    player_rail.name = "PlayerStatusRail"
+    root.add_child(player_rail)
     observation_hint = Label.new()
     observation_hint.set_anchors_and_offsets_preset(Control.PRESET_CENTER_BOTTOM)
     observation_hint.position = Vector2(-260, -54)
@@ -262,7 +258,7 @@ func _open_character_select() -> void:
 
 
 func _select_character(character_id: String, _display_name: String) -> void:
-    harbor.state.players[harbor.state.current_player].character_id = character_id
+    harbor.state.assign_character(harbor.state.current_player, character_id)
 
 
 func _close_character_select() -> void:
@@ -286,6 +282,7 @@ func set_dice_view(show_dice: bool) -> void:
         button.add_theme_stylebox_override("disabled", button.get_theme_stylebox("normal"))
     roll_button.disabled = show_dice
     if show_dice:
+        player_rail.set_players(harbor.state.players, -1)
         roll_button.sync(harbor.state.ships, harbor.state.rolls, true)
         detail.hide()
         observation_hint.hide()
@@ -298,6 +295,9 @@ func refresh() -> void:
         return
     var state: RefCounted = harbor.state
     var moving: bool = harbor.is_moving()
+    var finished: bool = state.rolls >= 3 or state.next_berth == 3
+    var player: Dictionary = state.players[state.current_player]
+    player_rail.set_players(state.players, -1 if moving or finished else int(player.player_id))
     var observing: bool = harbor.camera.inspecting
     inspect_button.text = ("当前航段" if harbor.camera.focus_ship >= 0 else "关注当前船") if harbor.camera.local_harbor else ("返回全港" if observing else "近船观察")
     inspect_button.tooltip_text = "观察船只与当前局部环境 · C" if harbor.camera.local_harbor else "低角度观察当前船只 · C"
@@ -328,13 +328,7 @@ func refresh() -> void:
             ship_captions[i].text = ("骰 %d · " % data.last_die if data.last_die > 0 else "") + activity
         ship_buttons[i].modulate = cargo.color.lightened(0.35) if harbor.selected == i else Color.WHITE
         ship_buttons[i].tooltip_text = "%s · %s" % [cargo.label, "到港" if data.arrived else "进度 %d" % data.progress]
-    var player: Dictionary = state.players[state.current_player]
-    identity.text = "玩家 %d   ·   %d 币   ·   %d 船员" % [player.player_id + 1, player.cash, player.available]
-    if not str(player.character_id).is_empty():
-        identity.text += "   ·   " + str(player.character_id)
-    identity.modulate = STATE.PLAYER_COLORS[state.current_player].lightened(0.4)
     roll_button.sync(state.ships, state.rolls, false)
-    var finished: bool = state.rolls >= 3 or state.next_berth == 3
     roll_button.disabled = moving or finished or harbor.paused
     restart.visible = finished
     restart.disabled = moving
@@ -361,10 +355,11 @@ func refresh() -> void:
         button.text = "%d · %s" % [i + 1, "%d币" % slot.cost if slot.owner < 0 else "玩家%d" % (slot.owner + 1)]
         button.modulate = Color("f3d38d") if selected_slot == i else Color.WHITE
     confirm.visible = selected_slot >= 0 and selected_slot < data.slots.size()
-    status.text = ""
+    var crew_status := "可用船员 %d" % player.available
+    status.text = crew_status
     if confirm.visible:
         var error: String = state.placement_error(harbor.selected, selected_slot, state.current_player)
-        status.text = error if not error.is_empty() else "派遣费用 %d 币" % data.slots[selected_slot].cost
+        status.text = error if not error.is_empty() else "%s · 派遣费用 %d 币" % [crew_status, data.slots[selected_slot].cost]
         confirm.disabled = not error.is_empty() or moving
     if Time.get_ticks_msec() < message_until:
         status.text = message

@@ -1,0 +1,46 @@
+{
+  "source_image": "C:\\Users\\derwyn king\\Downloads\\264d1a34-0b06-4882-a25b-ad4f427b1c85.png",
+  "source_sha256": "b43c58b4e865803f0df2fda2601f6c3507f25de3ac1333238ccc30ca95f7fd32",
+  "source_size": [
+    1448,
+    1086
+  ],
+  "character": "Lakan Bautista",
+  "theme": "#D3B896",
+  "opening_crop": [
+    0,
+    0,
+    1448,
+    1086
+  ],
+  "identity_crop": [
+    585,
+    94,
+    879,
+    414
+  ],
+  "closing_crop": [
+    80,
+    20,
+    1080,
+    770
+  ],
+  "closing_size": [
+    640,
+    480
+  ],
+  "resampling": "Pillow Lanczos",
+  "closing_preparation": "Original subject pixels with manually initialized GrabCut mask. Background-only normalized blur and earth-beige grade preserve the existing harbor light and shadow positions.",
+  "closing_expression": "The original restrained smile and slight picture-right gaze are preserved.",
+  "source_cleanup": "None",
+  "inputs": {
+    "opening": "14ed90ef8406dff8629a0696041fc2add300b54c121cfdcf6987c262a2885d32",
+    "identity": "7ee3d1b96d2a1939999f4ff2d7aec304ff921a5a8ed207a49105b166de35048a",
+    "closing": "0489cec2dfaee47264d5b1db17a7504760a87bdff52f9c2242cf9612a4843ac5"
+  },
+  "preparation_artifacts": {
+    "subject-matte.png": "edb952a311eb67aeae5cd83d60d8f91fe8cf3d730361655cc145aae34a50ad23",
+    "closing-original-crop.png": "953244fb8d9cfa4a7dcb8a0aeacbda14875ee53f9955448219a81957115ec278",
+    "closing-comparison.jpg": "e901fe0d15269c6e73aba31c815493c60c0aa0a360061fb28e409e884c39ea43"
+  }
+}

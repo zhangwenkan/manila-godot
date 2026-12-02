@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-29",
+  "source": "user screenshot codex-clipboard-d8917097-5380-47db-b5af-84e5e15be3ab.png",
+  "evidence_type": "user_returned_cloud_terminal_output; not direct remote execution by assistant",
+  "root": "/mnt/workspace/kage-h3-cloud/ComfyUI/models",
+  "vae_download_event": "all_verified",
+  "vae_downloaded_bytes": 3416319992,
+  "complete_files_sha_verified": true,
+  "models": [
+    {"path": "unet/minimax_h3_fl2va_turbo_Q4_K_M.gguf", "state": "verified", "bytes_present": 11388228544, "remaining_bytes": 0},
+    {"path": "vae/minimax_h3_video_vae_int8_convrot.safetensors", "state": "verified", "bytes_present": 2811065184, "remaining_bytes": 0},
+    {"path": "vae/minimax_h3_audio_vae_fp32.safetensors", "state": "verified", "bytes_present": 605254808, "remaining_bytes": 0}
+  ],
+  "remaining_download_bytes": 0,
+  "final_verify_network_accessed": false,
+  "task_preparation_confirmed": false,
+  "service_start_confirmed": false,
+  "gpu_task_submitted": false,
+  "current_available_ram_vram": "not shown in this screenshot; obtain check --live before sampling",
+  "next": "prepare --mode windowed, start loopback 8191 service in separate terminal, check --live and review current RAM/VRAM before sample"
+}

@@ -1,0 +1,143 @@
+{"time": "2026-11-28T07:12:19+08:00", "state": "running", "progress": "[INFO] loaded partially; 0.00 MB usable, 0.00 MB loaded, 4632.97 MB offloaded, 1855.27 MB buffer reserved, lowvram patches: 0", "available_ram_gib": 19.342}
+{"time": "2026-11-28T07:12:34+08:00", "state": "running", "progress": "[INFO] loaded partially; 0.00 MB usable, 0.00 MB loaded, 4632.97 MB offloaded, 1855.27 MB buffer reserved, lowvram patches: 0", "available_ram_gib": 19.235}
+{"time": "2026-11-28T07:12:49+08:00", "state": "running", "progress": "[INFO] loaded partially; 0.00 MB usable, 0.00 MB loaded, 4632.97 MB offloaded, 1855.27 MB buffer reserved, lowvram patches: 0", "available_ram_gib": 19.025}
+{"time": "2026-11-28T07:13:04+08:00", "state": "running", "progress": "[INFO] loaded partially; 0.00 MB usable, 0.00 MB loaded, 4632.97 MB offloaded, 1855.27 MB buffer reserved, lowvram patches: 0", "available_ram_gib": 18.783}
+{"time": "2026-11-28T07:13:19+08:00", "state": "running", "progress": "[INFO] loaded partially; 0.00 MB usable, 0.00 MB loaded, 4632.97 MB offloaded, 1855.27 MB buffer reserved, lowvram patches: 0", "available_ram_gib": 18.315}
+{"time": "2026-11-28T07:13:34+08:00", "state": "running", "progress": "[INFO] loaded partially; 0.00 MB usable, 0.00 MB loaded, 4632.97 MB offloaded, 1855.27 MB buffer reserved, lowvram patches: 0", "available_ram_gib": 18.097}
+{"time": "2026-11-28T07:13:49+08:00", "state": "running", "progress": "[INFO] loaded partially; 0.00 MB usable, 0.00 MB loaded, 4632.97 MB offloaded, 1855.27 MB buffer reserved, lowvram patches: 0", "available_ram_gib": 17.316}
+{"time": "2026-11-28T07:14:04+08:00", "state": "running", "progress": "[INFO] loaded partially; 0.00 MB usable, 0.00 MB loaded, 4632.97 MB offloaded, 1855.27 MB buffer reserved, lowvram patches: 0", "available_ram_gib": 15.0}
+{"time": "2026-11-28T07:14:19+08:00", "state": "running", "progress": "[INFO] loaded partially; 0.00 MB usable, 0.00 MB loaded, 4632.97 MB offloaded, 1855.27 MB buffer reserved, lowvram patches: 0", "available_ram_gib": 13.301}
+{"time": "2026-11-28T07:14:34+08:00", "state": "running", "progress": "[INFO] loaded partially; 0.00 MB usable, 0.00 MB loaded, 4632.97 MB offloaded, 1855.27 MB buffer reserved, lowvram patches: 0", "available_ram_gib": 11.132}
+{"time": "2026-11-28T07:14:49+08:00", "state": "running", "progress": "[INFO] loaded partially; 0.00 MB usable, 0.00 MB loaded, 2665.86 MB offloaded, 54.00 MB buffer reserved, lowvram patches: 0", "available_ram_gib": 11.43}
+{"time": "2026-11-28T07:15:04+08:00", "state": "running", "progress": "[INFO] loaded partially; 0.00 MB usable, 0.00 MB loaded, 2665.86 MB offloaded, 54.00 MB buffer reserved, lowvram patches: 0", "available_ram_gib": 11.305}
+{"time": "2026-11-28T07:15:19+08:00", "state": "running", "progress": "[INFO] loaded partially; 0.00 MB usable, 0.00 MB loaded, 2665.86 MB offloaded, 54.00 MB buffer reserved, lowvram patches: 0", "available_ram_gib": 11.344}
+{"time": "2026-11-28T07:15:34+08:00", "state": "running", "progress": "[INFO] 0 models unloaded.", "available_ram_gib": 9.772}
+{"time": "2026-11-28T07:15:50+08:00", "state": "running", "progress": "[INFO] 0 models unloaded.", "available_ram_gib": 0.534}
+{"time": "2026-11-28T07:16:05+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 7.46}
+{"time": "2026-11-28T07:16:20+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 7.482}
+{"time": "2026-11-28T07:16:35+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 7.494}
+{"time": "2026-11-28T07:16:50+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 5.228}
+{"time": "2026-11-28T07:17:05+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 5.158}
+{"time": "2026-11-28T07:17:20+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.826}
+{"time": "2026-11-28T07:17:35+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.884}
+{"time": "2026-11-28T07:17:50+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.808}
+{"time": "2026-11-28T07:18:05+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.981}
+{"time": "2026-11-28T07:18:20+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.976}
+{"time": "2026-11-28T07:18:35+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.929}
+{"time": "2026-11-28T07:18:50+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.777}
+{"time": "2026-11-28T07:19:05+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.334}
+{"time": "2026-11-28T07:19:20+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.446}
+{"time": "2026-11-28T07:19:35+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.564}
+{"time": "2026-11-28T07:19:50+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.496}
+{"time": "2026-11-28T07:20:05+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.342}
+{"time": "2026-11-28T07:20:20+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.436}
+{"time": "2026-11-28T07:20:35+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.49}
+{"time": "2026-11-28T07:20:50+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.418}
+{"time": "2026-11-28T07:21:05+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.432}
+{"time": "2026-11-28T07:21:20+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.382}
+{"time": "2026-11-28T07:21:35+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.424}
+{"time": "2026-11-28T07:21:50+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.38}
+{"time": "2026-11-28T07:22:05+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.275}
+{"time": "2026-11-28T07:22:20+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.331}
+{"time": "2026-11-28T07:22:35+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.302}
+{"time": "2026-11-28T07:22:50+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.244}
+{"time": "2026-11-28T07:23:05+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.302}
+{"time": "2026-11-28T07:23:20+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.262}
+{"time": "2026-11-28T07:23:35+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.301}
+{"time": "2026-11-28T07:23:50+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.277}
+{"time": "2026-11-28T07:24:05+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.335}
+{"time": "2026-11-28T07:24:20+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.406}
+{"time": "2026-11-28T07:24:35+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.082}
+{"time": "2026-11-28T07:24:50+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 3.908}
+{"time": "2026-11-28T07:25:05+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.157}
+{"time": "2026-11-28T07:25:20+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.162}
+{"time": "2026-11-28T07:25:35+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 3.946}
+{"time": "2026-11-28T07:25:50+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.264}
+{"time": "2026-11-28T07:26:05+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.23}
+{"time": "2026-11-28T07:26:20+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.286}
+{"time": "2026-11-28T07:26:35+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.296}
+{"time": "2026-11-28T07:26:50+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.189}
+{"time": "2026-11-28T07:27:06+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.138}
+{"time": "2026-11-28T07:27:21+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.049}
+{"time": "2026-11-28T07:27:36+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.074}
+{"time": "2026-11-28T07:27:51+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.128}
+{"time": "2026-11-28T07:28:06+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.043}
+{"time": "2026-11-28T07:28:21+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.073}
+{"time": "2026-11-28T07:28:36+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.096}
+{"time": "2026-11-28T07:28:51+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.005}
+{"time": "2026-11-28T07:29:06+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 3.94}
+{"time": "2026-11-28T07:29:21+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 3.975}
+{"time": "2026-11-28T07:29:36+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 3.89}
+{"time": "2026-11-28T07:29:51+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 3.84}
+{"time": "2026-11-28T07:30:06+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.064}
+{"time": "2026-11-28T07:30:21+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 4.041}
+{"time": "2026-11-28T07:30:36+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 2.802}
+{"time": "2026-11-28T07:30:51+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 2.002}
+{"time": "2026-11-28T07:31:06+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 0.754}
+{"time": "2026-11-28T07:31:21+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 1.086}
+{"time": "2026-11-28T07:31:36+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 1.003}
+{"time": "2026-11-28T07:31:51+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 1.044}
+{"time": "2026-11-28T07:32:06+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 3.379}
+{"time": "2026-11-28T07:32:21+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 2.733}
+{"time": "2026-11-28T07:32:36+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 2.559}
+{"time": "2026-11-28T07:32:51+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 2.482}
+{"time": "2026-11-28T07:33:06+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 2.24}
+{"time": "2026-11-28T07:33:21+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 2.625}
+{"time": "2026-11-28T07:33:36+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 2.77}
+{"time": "2026-11-28T07:33:51+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 2.7}
+{"time": "2026-11-28T07:34:06+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 2.737}
+{"time": "2026-11-28T07:34:21+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 2.719}
+{"time": "2026-11-28T07:34:36+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 2.688}
+{"time": "2026-11-28T07:34:51+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 2.738}
+{"time": "2026-11-28T07:35:06+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 2.762}
+{"time": "2026-11-28T07:35:21+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 2.721}
+{"time": "2026-11-28T07:35:36+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 2.775}
+{"time": "2026-11-28T07:35:51+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 2.711}
+{"time": "2026-11-28T07:36:06+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 2.607}
+{"time": "2026-11-28T07:36:21+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 2.689}
+{"time": "2026-11-28T07:36:37+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 2.582}
+{"time": "2026-11-28T07:36:52+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 2.471}
+{"time": "2026-11-28T07:37:07+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 5.82}
+{"time": "2026-11-28T07:37:22+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 5.781}
+{"time": "2026-11-28T07:37:37+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 5.736}
+{"time": "2026-11-28T07:37:52+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 5.384}
+{"time": "2026-11-28T07:38:07+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 3.657}
+{"time": "2026-11-28T07:38:22+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 2.936}
+{"time": "2026-11-28T07:38:37+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 0.901}
+{"time": "2026-11-28T07:38:52+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 2.769}
+{"time": "2026-11-28T07:39:07+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 2.852}
+{"time": "2026-11-28T07:39:22+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 2.809}
+{"time": "2026-11-28T07:39:37+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 2.826}
+{"time": "2026-11-28T07:39:52+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 2.7}
+{"time": "2026-11-28T07:40:07+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 2.755}
+{"time": "2026-11-28T07:40:22+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 2.729}
+{"time": "2026-11-28T07:40:37+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 2.206}
+{"time": "2026-11-28T07:40:52+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 2.779}
+{"time": "2026-11-28T07:41:07+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 3.481}
+{"time": "2026-11-28T07:41:22+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 5.747}
+{"time": "2026-11-28T07:41:37+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 6.127}
+{"time": "2026-11-28T07:41:52+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 6.205}
+{"time": "2026-11-28T07:42:07+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 6.286}
+{"time": "2026-11-28T07:42:22+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 6.302}
+{"time": "2026-11-28T07:42:37+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 6.374}
+{"time": "2026-11-28T07:42:52+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 6.767}
+{"time": "2026-11-28T07:43:07+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 6.842}
+{"time": "2026-11-28T07:43:22+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 6.765}
+{"time": "2026-11-28T07:43:37+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 6.768}
+{"time": "2026-11-28T07:43:52+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 6.799}
+{"time": "2026-11-28T07:44:07+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 6.957}
+{"time": "2026-11-28T07:44:22+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 6.952}
+{"time": "2026-11-28T07:44:37+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 6.974}
+{"time": "2026-11-28T07:44:52+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 6.961}
+{"time": "2026-11-28T07:45:07+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 5.353}
+{"time": "2026-11-28T07:45:22+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 6.452}
+{"time": "2026-11-28T07:45:37+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 6.457}
+{"time": "2026-11-28T07:45:52+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 7.083}
+{"time": "2026-11-28T07:46:07+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 7.092}
+{"time": "2026-11-28T07:46:22+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 7.047}
+{"time": "2026-11-28T07:46:37+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 6.977}
+{"time": "2026-11-28T07:46:52+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 6.975}
+{"time": "2026-11-28T07:47:07+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 6.979}
+{"time": "2026-11-28T07:47:22+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 6.467}
+{"time": "2026-11-28T07:47:37+08:00", "state": "running", "progress": ["0/8", "00:00<?, ?it/s"], "available_ram_gib": 7.118}
+{"time": "2026-11-28T07:48:17+08:00", "state": "service_unreachable", "prompt_id": "f4a90930-cbbe-4dfc-b256-747ac2735c05", "error": "[WinError 10054] 远程主机强迫关闭了一个现有的连接。"}

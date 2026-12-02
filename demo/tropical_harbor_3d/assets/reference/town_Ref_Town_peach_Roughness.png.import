@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://7b6h80xn6jnq"
 path.s3tc="res://.godot/imported/town_Ref_Town_peach_Roughness.png-076a000526090d55ac638336060de668.s3tc.ctex"
+path.etc2="res://.godot/imported/town_Ref_Town_peach_Roughness.png-076a000526090d55ac638336060de668.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/town_Ref_Town_peach_Roughness.png"
-dest_files=["res://.godot/imported/town_Ref_Town_peach_Roughness.png-076a000526090d55ac638336060de668.s3tc.ctex"]
+dest_files=["res://.godot/imported/town_Ref_Town_peach_Roughness.png-076a000526090d55ac638336060de668.s3tc.ctex", "res://.godot/imported/town_Ref_Town_peach_Roughness.png-076a000526090d55ac638336060de668.etc2.ctex"]
 
 [params]
 

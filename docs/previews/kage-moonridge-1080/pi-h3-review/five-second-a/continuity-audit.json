@@ -1,0 +1,9 @@
+{
+  "frames": 120,
+  "pts_monotonic": true,
+  "max_frame_interval_error": 5.898059818321144e-16,
+  "audio_finite": true,
+  "audio_peak": 0.7797766327857971,
+  "audio_rms": 0.19896313548088074,
+  "visual_review": "pending"
+}

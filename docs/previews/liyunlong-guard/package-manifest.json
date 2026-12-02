@@ -1,0 +1,199 @@
+{
+  "prompt_id": "69ef1334-5f55-4a8e-8066-0188976e23fe",
+  "candidate_sha256": "746fdfc15adf800c638659c8e38387873f9ca28ca4bf944e18b777ec2a3a8c23",
+  "native_output_root": "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\output",
+  "local_work_folder": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\take-a",
+  "files": {
+    "LiYunlong-拔剑守关.mp4": "746fdfc15adf800c638659c8e38387873f9ca28ca4bf944e18b777ec2a3a8c23",
+    "source.png": "224faf13ea3353489d11c143e093912e9e57dc5a82bedd1a478e85a2c0605a4b",
+    "storyboard.jpg": "ae4e1dabcc5f6fc6ba22f15369cc49b9256f0083eb940ae6daad2cc70109e040",
+    "review.jpg": "f1f28e0b6c3c48641a6a38aa8e4c09a1be45a2c7cfec348423b3f8278d329b03",
+    "focus-compare.jpg": "43e72c59aaa0aed02c99bbbd91bca4e78f310f086471c5957066b24381cd0543",
+    "last-second.jpg": "561b34eeecf71f0f4438a42b98faecf80a0ccd341d516c24952425452daefc33",
+    "ending-compare.jpg": "fe3199f1fc556e3b39bb1b5da1b95eb5eb86cde2c5b74681b938b1d55ae02c77",
+    "ending.png": "0ac63c6381289e6410e913ed08df1bbeff289dc06cdb4e1915cd4964e511b67e",
+    "generation/review/all-frames-000.jpg": "2f217bda28839851122f64854f07465b83c6e6052971c6980ff1c53caa475d65",
+    "generation/review/all-frames-024.jpg": "4c7059759202a6d89388a29e4a817d8efe1038600ccc27b034f8b521d8bc9dd0",
+    "generation/review/all-frames-048.jpg": "6b0e6c7a2e0bddf5254880239069ba84d4295a4b6ae4e5f8a371ce149d51ecf8",
+    "generation/review/all-frames-072.jpg": "621def9965c013a9bc031b54adf108833549c3148b24725aa00c31e89c010c2d",
+    "generation/review/all-frames-096.jpg": "172b597f274a0e29837be7b3d277e95f945a04529adab96d58e9d571a36df8b2",
+    "generation/review/direction-review/blade-exit-41-49.jpg": "61eebbbd3412afdb4d96424d30f0fa93d23ffdf19034214e738dec8b7dffff58",
+    "generation/source.json": "765710c503bfe3348828d41e3af47545ada5a0b49df1356eaece4b08b7552872",
+    "generation/job.json": "36451d1742011afb032f20f21d31b7e9a941334889125267bae548be628786ec",
+    "generation/receipt.json": "7e63b5274ddcfae493830c917e53051d2da2e3b00e5a39f5313cfe8d314fe632",
+    "generation/history.json": "ef46e3c12393240832725fb2cd88887a2a1479af7707bc4f344aab24951c7257",
+    "generation/portrait-source.json": "469b876ec17bc3520141eccb4f8bd4fbb9f12614e9bee65cf2a793657189f430",
+    "generation/verification.json": "846da84ba53a0f392bf5d95cceb4bb052551c8be6a0e841edbbfdf1cc65c9d95",
+    "generation/visual-review.json": "16b8d80fed3e15a1b83c988a44be62d0af1bd2e5399c758ead2a41ee3de7d535",
+    "generation/direction.txt": "769885e58c0e476d3153c9eaf5200b5294ef50e2c168a2378ab5c77b994d7d15",
+    "generation/request.json": "90e5cbb9a7089016ff82939fbab21b5d8360b92ef7ad155493400d9ed7d33603",
+    "generation/opening.png": "614e106999f3d0c99d1ae2f0cd71d62f9015e6b29c6a99a2d71c9d138bddacc9",
+    "generation/identity.png": "fc6998460482b4f04dfc03acbf5d227778b0e8a48ccda41bf307bc0b10d6f7c9",
+    "generation/closing.png": "0ec9f8369a37f89e3e51248e2310acf30bb65a6d75a44b5eaec48767a908a3f9",
+    "generation/sword.png": "54fb9e1476336c75f2a988c5a07182689712311ff48917688338642ac7575bb8",
+    "generation/prompt.txt": "769885e58c0e476d3153c9eaf5200b5294ef50e2c168a2378ab5c77b994d7d15",
+    "generation/portrait-study/job.json": "896a2f1133f37a050a59eb6850fb09157a7f9d0d537fbd62f37ab125dfd84293",
+    "generation/portrait-study/receipt.json": "9913d2d40561242b5dbdd65554a44412f9c6d61cad1558c47d76d28fd9e90483",
+    "generation/portrait-study/history.json": "5f5f86a5324e02118abc1dd3b2079f810aade08df47e242f160cc138599a8b18",
+    "generation/portrait-study/direction.txt": "86d73b15389de1184715b67fc6e982545cafb3044454ae0b6d9814af14884675",
+    "generation/portrait-study/request.json": "a985f19924e93232a4db57f7127e223a69713b46135fc4e560e3d945f60e662a",
+    "generation/portrait-study/opening.png": "59762b2f0c22a2568850bdc3fb32387e6edb2712fe14de62ca2ecd13293f2298",
+    "generation/portrait-study/identity.png": "fc6998460482b4f04dfc03acbf5d227778b0e8a48ccda41bf307bc0b10d6f7c9",
+    "generation/portrait-study/prompt.txt": "86d73b15389de1184715b67fc6e982545cafb3044454ae0b6d9814af14884675",
+    "generation/portrait-study/selected-native-frame.png": "dc5d77b2f802a419ea605b37749f35922e28ef0632303080b31436aaedc5cee1",
+    "generation/portrait-study/selected-local-frame.png": "d39de795ce92c97d89feca29cd21729050d79cc0d632b85d214a3718f99ba78c",
+    "generation/audio-review.json": "2fd4e4fd3c5ddb5c5fb91284cb7262d647083af9503e3ec3155db3c781b5b0cf",
+    "render-status.json": "4d04b2ed3dc7729dbc0126a77eb811283dc6ef42a6f9ffbebaeb9ad00ce7d3c0",
+    "接续.md": "d71783f91f4340886e9e5357ed06a78eea8fe048a21b509d9894a5f872a08ae2"
+  },
+  "copied_sources": {
+    "LiYunlong-拔剑守关.mp4": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\take-a\\candidate.mp4",
+      "sha256": "746fdfc15adf800c638659c8e38387873f9ca28ca4bf944e18b777ec2a3a8c23"
+    },
+    "source.png": {
+      "source": "C:\\Users\\derwyn king\\Desktop\\87caec07-1da4-47ed-bfcb-f1f5df0632b5.png",
+      "sha256": "224faf13ea3353489d11c143e093912e9e57dc5a82bedd1a478e85a2c0605a4b"
+    },
+    "storyboard.jpg": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\take-a\\storyboard.jpg",
+      "sha256": "ae4e1dabcc5f6fc6ba22f15369cc49b9256f0083eb940ae6daad2cc70109e040"
+    },
+    "review.jpg": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\take-a\\review.jpg",
+      "sha256": "f1f28e0b6c3c48641a6a38aa8e4c09a1be45a2c7cfec348423b3f8278d329b03"
+    },
+    "focus-compare.jpg": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\take-a\\focus-compare.jpg",
+      "sha256": "43e72c59aaa0aed02c99bbbd91bca4e78f310f086471c5957066b24381cd0543"
+    },
+    "last-second.jpg": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\take-a\\last-second.jpg",
+      "sha256": "561b34eeecf71f0f4438a42b98faecf80a0ccd341d516c24952425452daefc33"
+    },
+    "ending-compare.jpg": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\take-a\\ending-compare.jpg",
+      "sha256": "fe3199f1fc556e3b39bb1b5da1b95eb5eb86cde2c5b74681b938b1d55ae02c77"
+    },
+    "ending.png": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\take-a\\ending.png",
+      "sha256": "0ac63c6381289e6410e913ed08df1bbeff289dc06cdb4e1915cd4964e511b67e"
+    },
+    "generation/review/all-frames-000.jpg": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\take-a\\all-frames-000.jpg",
+      "sha256": "2f217bda28839851122f64854f07465b83c6e6052971c6980ff1c53caa475d65"
+    },
+    "generation/review/all-frames-024.jpg": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\take-a\\all-frames-024.jpg",
+      "sha256": "4c7059759202a6d89388a29e4a817d8efe1038600ccc27b034f8b521d8bc9dd0"
+    },
+    "generation/review/all-frames-048.jpg": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\take-a\\all-frames-048.jpg",
+      "sha256": "6b0e6c7a2e0bddf5254880239069ba84d4295a4b6ae4e5f8a371ce149d51ecf8"
+    },
+    "generation/review/all-frames-072.jpg": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\take-a\\all-frames-072.jpg",
+      "sha256": "621def9965c013a9bc031b54adf108833549c3148b24725aa00c31e89c010c2d"
+    },
+    "generation/review/all-frames-096.jpg": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\take-a\\all-frames-096.jpg",
+      "sha256": "172b597f274a0e29837be7b3d277e95f945a04529adab96d58e9d571a36df8b2"
+    },
+    "generation/review/direction-review/blade-exit-41-49.jpg": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\take-a\\direction-review\\blade-exit-41-49.jpg",
+      "sha256": "61eebbbd3412afdb4d96424d30f0fa93d23ffdf19034214e738dec8b7dffff58"
+    },
+    "generation/source.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\source.json",
+      "sha256": "765710c503bfe3348828d41e3af47545ada5a0b49df1356eaece4b08b7552872"
+    },
+    "generation/job.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\take-a\\job.json",
+      "sha256": "36451d1742011afb032f20f21d31b7e9a941334889125267bae548be628786ec"
+    },
+    "generation/receipt.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\take-a\\receipt.json",
+      "sha256": "7e63b5274ddcfae493830c917e53051d2da2e3b00e5a39f5313cfe8d314fe632"
+    },
+    "generation/history.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\take-a\\history.json",
+      "sha256": "ef46e3c12393240832725fb2cd88887a2a1479af7707bc4f344aab24951c7257"
+    },
+    "generation/portrait-source.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\take-a\\portrait-source.json",
+      "sha256": "469b876ec17bc3520141eccb4f8bd4fbb9f12614e9bee65cf2a793657189f430"
+    },
+    "generation/verification.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\take-a\\verification.json",
+      "sha256": "846da84ba53a0f392bf5d95cceb4bb052551c8be6a0e841edbbfdf1cc65c9d95"
+    },
+    "generation/visual-review.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\take-a\\visual-review.json",
+      "sha256": "16b8d80fed3e15a1b83c988a44be62d0af1bd2e5399c758ead2a41ee3de7d535"
+    },
+    "generation/direction.txt": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\take-a\\direction.txt",
+      "sha256": "769885e58c0e476d3153c9eaf5200b5294ef50e2c168a2378ab5c77b994d7d15"
+    },
+    "generation/request.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\take-a\\request.json",
+      "sha256": "90e5cbb9a7089016ff82939fbab21b5d8360b92ef7ad155493400d9ed7d33603"
+    },
+    "generation/opening.png": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\take-a\\opening.png",
+      "sha256": "614e106999f3d0c99d1ae2f0cd71d62f9015e6b29c6a99a2d71c9d138bddacc9"
+    },
+    "generation/identity.png": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\take-a\\identity.png",
+      "sha256": "fc6998460482b4f04dfc03acbf5d227778b0e8a48ccda41bf307bc0b10d6f7c9"
+    },
+    "generation/closing.png": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\take-a\\closing.png",
+      "sha256": "0ec9f8369a37f89e3e51248e2310acf30bb65a6d75a44b5eaec48767a908a3f9"
+    },
+    "generation/sword.png": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\take-a\\sword.png",
+      "sha256": "54fb9e1476336c75f2a988c5a07182689712311ff48917688338642ac7575bb8"
+    },
+    "generation/portrait-study/job.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\portrait-a\\job.json",
+      "sha256": "896a2f1133f37a050a59eb6850fb09157a7f9d0d537fbd62f37ab125dfd84293"
+    },
+    "generation/portrait-study/receipt.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\portrait-a\\receipt.json",
+      "sha256": "9913d2d40561242b5dbdd65554a44412f9c6d61cad1558c47d76d28fd9e90483"
+    },
+    "generation/portrait-study/history.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\portrait-a\\history.json",
+      "sha256": "5f5f86a5324e02118abc1dd3b2079f810aade08df47e242f160cc138599a8b18"
+    },
+    "generation/portrait-study/direction.txt": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\portrait-a\\direction.txt",
+      "sha256": "86d73b15389de1184715b67fc6e982545cafb3044454ae0b6d9814af14884675"
+    },
+    "generation/portrait-study/request.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\portrait-a\\request.json",
+      "sha256": "a985f19924e93232a4db57f7127e223a69713b46135fc4e560e3d945f60e662a"
+    },
+    "generation/portrait-study/opening.png": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\portrait-a\\opening.png",
+      "sha256": "59762b2f0c22a2568850bdc3fb32387e6edb2712fe14de62ca2ecd13293f2298"
+    },
+    "generation/portrait-study/identity.png": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\portrait-a\\identity.png",
+      "sha256": "fc6998460482b4f04dfc03acbf5d227778b0e8a48ccda41bf307bc0b10d6f7c9"
+    },
+    "generation/portrait-study/selected-native-frame.png": {
+      "source": "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\output\\LiYunlong_Guard_20261127_Portrait_A\\frame_00017_.png",
+      "sha256": "dc5d77b2f802a419ea605b37749f35922e28ef0632303080b31436aaedc5cee1"
+    },
+    "generation/portrait-study/selected-local-frame.png": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\portrait-a\\frame-16.png",
+      "sha256": "d39de795ce92c97d89feca29cd21729050d79cc0d632b85d214a3718f99ba78c"
+    },
+    "generation/audio-review.json": {
+      "source": "F:\\马尼拉godot\\manila-godot\\.godot\\liyunlong-guard\\take-a\\audio-review.json",
+      "sha256": "2fd4e4fd3c5ddb5c5fb91284cb7262d647083af9503e3ec3155db3c781b5b0cf"
+    }
+  }
+}

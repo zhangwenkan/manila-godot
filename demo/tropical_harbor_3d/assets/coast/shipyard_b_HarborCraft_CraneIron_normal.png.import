@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bv3tu4ssymmif"
 path.s3tc="res://.godot/imported/shipyard_b_HarborCraft_CraneIron_normal.png-bac6dad7e7c5a79caa45469ab038c1a1.s3tc.ctex"
+path.etc2="res://.godot/imported/shipyard_b_HarborCraft_CraneIron_normal.png-bac6dad7e7c5a79caa45469ab038c1a1.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/coast/shipyard_b_HarborCraft_CraneIron_normal.png"
-dest_files=["res://.godot/imported/shipyard_b_HarborCraft_CraneIron_normal.png-bac6dad7e7c5a79caa45469ab038c1a1.s3tc.ctex"]
+dest_files=["res://.godot/imported/shipyard_b_HarborCraft_CraneIron_normal.png-bac6dad7e7c5a79caa45469ab038c1a1.s3tc.ctex", "res://.godot/imported/shipyard_b_HarborCraft_CraneIron_normal.png-bac6dad7e7c5a79caa45469ab038c1a1.etc2.ctex"]
 
 [params]
 

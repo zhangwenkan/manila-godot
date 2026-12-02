@@ -1,0 +1,210 @@
+{
+	"captures": [
+		{
+			"label": "01-jack-clean-header",
+			"selected": 0,
+			"size": "(1600, 900)",
+			"video_time": 1.03005433333333
+		},
+		{
+			"label": "02-li-action",
+			"selected": 3,
+			"size": "(1600, 900)",
+			"video_time": 0.632975333333333
+		},
+		{
+			"label": "03-li-draw-sword",
+			"selected": 3,
+			"size": "(1600, 900)",
+			"video_time": 2.41566033333333
+		},
+		{
+			"label": "04-li-ending",
+			"selected": 3,
+			"size": "(1600, 900)",
+			"video_time": 0.0
+		},
+		{
+			"label": "layout-li-2560x1440",
+			"selected": 3,
+			"size": "(2560, 1440)",
+			"video_time": 0.0
+		},
+		{
+			"label": "layout-li-960x540",
+			"selected": 3,
+			"size": "(960, 540)",
+			"video_time": 0.0
+		},
+		{
+			"label": "layout-li-390x844",
+			"selected": 3,
+			"size": "(390, 844)",
+			"video_time": 0.0
+		}
+	],
+	"checks": [
+		{
+			"label": "root harbor entry",
+			"passed": true
+		},
+		{
+			"label": "harbor button opens Jack",
+			"passed": true
+		},
+		{
+			"label": "removed controls do not exist",
+			"passed": true
+		},
+		{
+			"label": "only six choices and confirmation are focusable buttons",
+			"passed": true
+		},
+		{
+			"label": "Esc cannot skip initial confirmation",
+			"passed": true
+		},
+		{
+			"label": "capture 01-jack-clean-header",
+			"passed": true
+		},
+		{
+			"label": "Li automatically plays video",
+			"passed": true
+		},
+		{
+			"label": "Li uses new movie and matching poster",
+			"passed": true
+		},
+		{
+			"label": "Li uses lighter blue gunmetal",
+			"passed": true
+		},
+		{
+			"label": "capture 02-li-action",
+			"passed": true
+		},
+		{
+			"label": "clicking active portrait does not restart film",
+			"passed": true
+		},
+		{
+			"label": "capture 03-li-draw-sword",
+			"passed": true
+		},
+		{
+			"label": "Li completes five seconds and holds poster",
+			"passed": true
+		},
+		{
+			"label": "capture 04-li-ending",
+			"passed": true
+		},
+		{
+			"label": "desktop controls remain usable",
+			"passed": true
+		},
+		{
+			"label": "desktop film and poster aligned",
+			"passed": true
+		},
+		{
+			"label": "Esc after movie still requires confirmation",
+			"passed": true
+		},
+		{
+			"label": "switching back to Li starts intro",
+			"passed": true
+		},
+		{
+			"label": "spring selection still settles after switching",
+			"passed": true
+		},
+		{
+			"label": "all six characters have working movies 0",
+			"passed": true
+		},
+		{
+			"label": "all six characters have working movies 1",
+			"passed": true
+		},
+		{
+			"label": "all six characters have working movies 2",
+			"passed": true
+		},
+		{
+			"label": "all six characters have working movies 3",
+			"passed": true
+		},
+		{
+			"label": "all six characters have working movies 4",
+			"passed": true
+		},
+		{
+			"label": "all six characters have working movies 5",
+			"passed": true
+		},
+		{
+			"label": "2560x1440 controls remain usable",
+			"passed": true
+		},
+		{
+			"label": "2560x1440 film and poster aligned",
+			"passed": true
+		},
+		{
+			"label": "capture layout-li-2560x1440",
+			"passed": true
+		},
+		{
+			"label": "960x540 controls remain usable",
+			"passed": true
+		},
+		{
+			"label": "960x540 film and poster aligned",
+			"passed": true
+		},
+		{
+			"label": "capture layout-li-960x540",
+			"passed": true
+		},
+		{
+			"label": "390x844 controls remain usable",
+			"passed": true
+		},
+		{
+			"label": "390x844 film and poster aligned",
+			"passed": true
+		},
+		{
+			"label": "capture layout-li-390x844",
+			"passed": true
+		},
+		{
+			"label": "mouse confirmation applies Li and returns to harbor",
+			"passed": true
+		},
+		{
+			"label": "reopen remembers Li and plays movie",
+			"passed": true
+		},
+		{
+			"label": "reopened page also requires confirmation",
+			"passed": true
+		},
+		{
+			"label": "keyboard confirmation returns to harbor",
+			"passed": true
+		},
+		{
+			"label": "cash and ships unchanged",
+			"passed": true
+		},
+		{
+			"label": "video stopped after confirmation",
+			"passed": true
+		}
+	],
+	"complete": true,
+	"failures": []
+}

@@ -1,0 +1,113 @@
+{
+  "status": "technical_decode_success_visual_review_pending",
+  "decode_prompt_id": "3758ced2-75d8-4f75-87b5-1dea4a3f6ec2",
+  "sample_prompt_id": "7fbb49e4-b4a1-4bac-9e7b-ba5d6200f11c",
+  "native": [
+    1280,
+    736,
+    5,
+    24
+  ],
+  "video": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\video\\Kage_StarE_20261128_1280x736_F5_7fbb49e4-b4a1-4bac-9e7b-ba5d6200f11c_OrdinaryVAE_00001_.mp4",
+  "full_video_decode": true,
+  "exact_video_pts": true,
+  "video_duration_seconds": 0.20833333333333334,
+  "full_audio_decode": true,
+  "audio_sample_rate": 32000,
+  "audio_samples": 6400,
+  "audio_duration_seconds": 0.2,
+  "audio_pts_contiguous": true,
+  "images": [
+    {
+      "index": 0,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_StarE_20261128_1280x736_F5_7fbb49e4-b4a1-4bac-9e7b-ba5d6200f11c_OrdinaryVAE\\frame_00001_.png",
+      "sha256": "741998379772d8e9f70ae4ae899fec75d465136f76e12a810404ce7046177e1f"
+    },
+    {
+      "index": 1,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_StarE_20261128_1280x736_F5_7fbb49e4-b4a1-4bac-9e7b-ba5d6200f11c_OrdinaryVAE\\frame_00002_.png",
+      "sha256": "41caed55e258fd4747067c8c1863b29865bde48415dbd7ce85554d06b8cd1283"
+    },
+    {
+      "index": 2,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_StarE_20261128_1280x736_F5_7fbb49e4-b4a1-4bac-9e7b-ba5d6200f11c_OrdinaryVAE\\frame_00003_.png",
+      "sha256": "a2884a029ce85edadf13f9c90d84571375ce48423a47dcc2dcca72281e2b3996"
+    },
+    {
+      "index": 3,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_StarE_20261128_1280x736_F5_7fbb49e4-b4a1-4bac-9e7b-ba5d6200f11c_OrdinaryVAE\\frame_00004_.png",
+      "sha256": "c35382e04849689bcf3f9017615db8a2ce124d6b0707a16e3cad7d1f357fcf42"
+    },
+    {
+      "index": 4,
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_StarE_20261128_1280x736_F5_7fbb49e4-b4a1-4bac-9e7b-ba5d6200f11c_OrdinaryVAE\\frame_00005_.png",
+      "sha256": "dab4a793631c9afd845f6d32d5bd886572d897d24787eaf48c633fbd9d01db82"
+    }
+  ],
+  "safe_crop_xywh": [
+    0,
+    8,
+    1280,
+    720
+  ],
+  "sheet": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-shuriken-e\\review-7fbb49e4\\star-still-contact-sheet.jpg",
+  "reference_only": true,
+  "first_frame_fixed_by_guide": false,
+  "contact_sheet_frames": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "protected_sources": [
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\jobs\\posec-stare-decode\\history.json",
+      "sha256": "cc3b13a32871d7867b2d02f5330e9ffe29126ac611a8aed45e1f9c6ad60730fb",
+      "bytes": 6327
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-shuriken-e\\decode-7fbb49e4\\preparation.json",
+      "sha256": "2b6e1c0f1a7ed1996e88cd9bfbf7877669f852da2188c1aa89b984da0e1e9043",
+      "bytes": 7199
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-shuriken-e\\decode-7fbb49e4\\decode.api.json",
+      "sha256": "c3241b6f0eea969c9250107afadc2fa78358ad37d7b2afdafedddbfd823c0e14",
+      "bytes": 2050
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_StarE_20261128_1280x736_F5_7fbb49e4-b4a1-4bac-9e7b-ba5d6200f11c_OrdinaryVAE\\frame_00001_.png",
+      "sha256": "741998379772d8e9f70ae4ae899fec75d465136f76e12a810404ce7046177e1f",
+      "bytes": 1621504
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_StarE_20261128_1280x736_F5_7fbb49e4-b4a1-4bac-9e7b-ba5d6200f11c_OrdinaryVAE\\frame_00002_.png",
+      "sha256": "41caed55e258fd4747067c8c1863b29865bde48415dbd7ce85554d06b8cd1283",
+      "bytes": 1539602
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_StarE_20261128_1280x736_F5_7fbb49e4-b4a1-4bac-9e7b-ba5d6200f11c_OrdinaryVAE\\frame_00003_.png",
+      "sha256": "a2884a029ce85edadf13f9c90d84571375ce48423a47dcc2dcca72281e2b3996",
+      "bytes": 1511378
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_StarE_20261128_1280x736_F5_7fbb49e4-b4a1-4bac-9e7b-ba5d6200f11c_OrdinaryVAE\\frame_00004_.png",
+      "sha256": "c35382e04849689bcf3f9017615db8a2ce124d6b0707a16e3cad7d1f357fcf42",
+      "bytes": 1511367
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\Kage_StarE_20261128_1280x736_F5_7fbb49e4-b4a1-4bac-9e7b-ba5d6200f11c_OrdinaryVAE\\frame_00005_.png",
+      "sha256": "dab4a793631c9afd845f6d32d5bd886572d897d24787eaf48c633fbd9d01db82",
+      "bytes": 1497464
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\output\\video\\Kage_StarE_20261128_1280x736_F5_7fbb49e4-b4a1-4bac-9e7b-ba5d6200f11c_OrdinaryVAE_00001_.mp4",
+      "sha256": "cbcf6def3de39f9eac542d66d393da06ab3ce9b63ffa3e08880523c3a2b1926e",
+      "bytes": 301365
+    }
+  ],
+  "sources_unchanged": true,
+  "no_gpu_or_service_actions": true,
+  "candidate_selection": "none; parent/user must inspect pose, hand/four-point shuriken, clothing, face and safe frame"
+}

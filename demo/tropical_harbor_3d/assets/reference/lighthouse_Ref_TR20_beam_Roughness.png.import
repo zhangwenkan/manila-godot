@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://b7v8j1jo0jvkx"
 path.s3tc="res://.godot/imported/lighthouse_Ref_TR20_beam_Roughness.png-419d5bfa6c4e9d7c2ca45b74b9c0b655.s3tc.ctex"
+path.etc2="res://.godot/imported/lighthouse_Ref_TR20_beam_Roughness.png-419d5bfa6c4e9d7c2ca45b74b9c0b655.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/lighthouse_Ref_TR20_beam_Roughness.png"
-dest_files=["res://.godot/imported/lighthouse_Ref_TR20_beam_Roughness.png-419d5bfa6c4e9d7c2ca45b74b9c0b655.s3tc.ctex"]
+dest_files=["res://.godot/imported/lighthouse_Ref_TR20_beam_Roughness.png-419d5bfa6c4e9d7c2ca45b74b9c0b655.s3tc.ctex", "res://.godot/imported/lighthouse_Ref_TR20_beam_Roughness.png-419d5bfa6c4e9d7c2ca45b74b9c0b655.etc2.ctex"]
 
 [params]
 

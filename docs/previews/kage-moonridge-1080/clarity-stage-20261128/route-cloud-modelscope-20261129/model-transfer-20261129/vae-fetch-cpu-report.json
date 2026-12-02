@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-29T04:28:34.429815+08:00",
+  "tests_run": 15,
+  "failures": 0,
+  "errors": 0,
+  "passed": true,
+  "network_accessed": false,
+  "weights_downloaded": false,
+  "gpu_used": false,
+  "file_sha256": {
+    "fetch_vae_modelscope.py": "5fdcfc22352ccae87fe9c5b06d9d85b3d8af9cf705a09ae117542cc92052e071",
+    "test_fetch_vae_modelscope.py": "6283204291f29424415730a6166d03d2ff4f5c29eb1269b2f9c2f587847fdf01",
+    "VAE下载说明.md": "a44adc736a8cd5130cb00193cc633d31a63b825f969419fec40fc33ea36f6a34"
+  },
+  "output": "test_complete_partial_publishes_without_network (test_fetch_vae_modelscope.Tests.test_complete_partial_publishes_without_network) ... ok\ntest_constants_are_exact_two_fixed_sources (test_fetch_vae_modelscope.Tests.test_constants_are_exact_two_fixed_sources) ... ok\ntest_correct_resume (test_fetch_vae_modelscope.Tests.test_correct_resume) ... ok\ntest_existing_wrong_final_not_overwritten (test_fetch_vae_modelscope.Tests.test_existing_wrong_final_not_overwritten) ... ok\ntest_final_appears_never_overwritten (test_fetch_vae_modelscope.Tests.test_final_appears_never_overwritten) ... ok\ntest_full_download_hash_and_publish (test_fetch_vae_modelscope.Tests.test_full_download_hash_and_publish) ... ok\ntest_help_is_no_io (test_fetch_vae_modelscope.Tests.test_help_is_no_io) ... ok\ntest_html_rejected (test_fetch_vae_modelscope.Tests.test_html_rejected) ... ok\ntest_ignored_resume_preserves_partial (test_fetch_vae_modelscope.Tests.test_ignored_resume_preserves_partial) ... ok\ntest_plan_no_writes (test_fetch_vae_modelscope.Tests.test_plan_no_writes) ... ok\ntest_provenance_required (test_fetch_vae_modelscope.Tests.test_provenance_required) ... ok\ntest_short_response_retained (test_fetch_vae_modelscope.Tests.test_short_response_retained) ... ok\ntest_verify_never_promotes_or_networks (test_fetch_vae_modelscope.Tests.test_verify_never_promotes_or_networks) ... ok\ntest_wrong_hash_never_published (test_fetch_vae_modelscope.Tests.test_wrong_hash_never_published) ... ok\ntest_wrong_range_preserves_partial (test_fetch_vae_modelscope.Tests.test_wrong_range_preserves_partial) ... ok\n\n----------------------------------------------------------------------\nRan 15 tests in 0.270s\n\nOK\n"
+}

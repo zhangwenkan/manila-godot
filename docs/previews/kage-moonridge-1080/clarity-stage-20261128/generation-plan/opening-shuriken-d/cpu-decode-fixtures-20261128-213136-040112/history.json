@@ -1,0 +1,140 @@
+{
+  "prompt": [
+    0,
+    "star-fixture-valid",
+    {
+      "127": {
+        "class_type": "UnetLoaderGGUFAdvanced",
+        "inputs": {
+          "unet_name": "minimax_h3_fl2va_turbo_Q4_K_M.gguf",
+          "dequant_dtype": "default",
+          "patch_dtype": "default",
+          "patch_on_device": false
+        }
+      },
+      "129": {
+        "class_type": "RandomNoise",
+        "inputs": {
+          "noise_seed": 11270431
+        }
+      },
+      "126": {
+        "class_type": "BasicGuider",
+        "inputs": {
+          "model": [
+            "127",
+            0
+          ],
+          "conditioning": [
+            "302",
+            0
+          ]
+        }
+      },
+      "123": {
+        "class_type": "KSamplerSelect",
+        "inputs": {
+          "sampler_name": "res_multistep"
+        }
+      },
+      "124": {
+        "class_type": "BasicScheduler",
+        "inputs": {
+          "scheduler": "simple",
+          "steps": 8,
+          "denoise": 1,
+          "model": [
+            "127",
+            0
+          ]
+        }
+      },
+      "125": {
+        "class_type": "SamplerCustomAdvanced",
+        "inputs": {
+          "noise": [
+            "129",
+            0
+          ],
+          "guider": [
+            "126",
+            0
+          ],
+          "sampler": [
+            "123",
+            0
+          ],
+          "sigmas": [
+            "124",
+            0
+          ],
+          "latent_image": [
+            "302",
+            1
+          ]
+        }
+      },
+      "201": {
+        "class_type": "LTXVSeparateAVLatent",
+        "inputs": {
+          "av_latent": [
+            "125",
+            0
+          ]
+        }
+      },
+      "202": {
+        "class_type": "SaveLatent",
+        "inputs": {
+          "samples": [
+            "201",
+            0
+          ],
+          "filename_prefix": "latents/Kage_StarD_20261128_1280x736_F22/video"
+        }
+      },
+      "203": {
+        "class_type": "SaveLatent",
+        "inputs": {
+          "samples": [
+            "201",
+            1
+          ],
+          "filename_prefix": "latents/Kage_StarD_20261128_1280x736_F22/audio"
+        }
+      },
+      "302": {
+        "class_type": "ClarityLoadH3Encoded",
+        "inputs": {
+          "cache_manifest": "cache.h3cache.json",
+          "manifest_sha256": "f876368043603901beae8227a9613bd9a2b8d67b5b26b7fda1ec1af5baef6740"
+        }
+      }
+    }
+  ],
+  "status": {
+    "completed": true,
+    "status_str": "success",
+    "messages": []
+  },
+  "outputs": {
+    "202": {
+      "latents": [
+        {
+          "filename": "video.latent",
+          "subfolder": "",
+          "type": "output"
+        }
+      ]
+    },
+    "203": {
+      "latents": [
+        {
+          "filename": "audio.latent",
+          "subfolder": "",
+          "type": "output"
+        }
+      ]
+    }
+  }
+}

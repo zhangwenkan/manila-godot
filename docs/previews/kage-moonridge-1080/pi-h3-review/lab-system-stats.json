@@ -1,0 +1,81 @@
+{
+  "system": {
+    "os": "win32",
+    "ram_total": 33599430656,
+    "ram_free": 17047838720,
+    "comfyui_version": "0.46.0",
+    "required_frontend_version": "1.59.6",
+    "installed_templates_version": "0.11.111",
+    "required_templates_version": "0.11.111",
+    "comfy_package_versions": [
+      {
+        "name": "comfyui-frontend-package",
+        "installed": "1.59.6",
+        "required": "1.59.6"
+      },
+      {
+        "name": "comfyui-workflow-templates",
+        "installed": "0.11.111",
+        "required": "0.11.111"
+      },
+      {
+        "name": "comfyui-embedded-docs",
+        "installed": "0.5.17",
+        "required": "0.5.17"
+      },
+      {
+        "name": "comfy-aimdo",
+        "installed": "0.6.0",
+        "required": "0.6.0"
+      },
+      {
+        "name": "comfy-kitchen",
+        "installed": "0.2.41",
+        "required": "0.2.41"
+      }
+    ],
+    "python_version": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+    "pytorch_version": "2.13.0+rocm10.0.0",
+    "embedded_python": true,
+    "deploy_environment": "local-git",
+    "argv": [
+      "F:\\\u9a6c\u5c3c\u62c9godot\\manila-godot\\.godot\\pi-h3-lab\\ComfyUI\\main.py",
+      "--offline",
+      "--listen",
+      "127.0.0.1",
+      "--port",
+      "8190",
+      "--disable-dynamic-vram",
+      "--disable-pinned-memory",
+      "--disable-async-offload",
+      "--use-pytorch-cross-attention",
+      "--bf16-text-enc",
+      "--reserve-vram",
+      "3",
+      "--disable-auto-launch",
+      "--fp16-vae",
+      "--cache-none",
+      "--extra-model-paths-config",
+      "F:\\\u9a6c\u5c3c\u62c9godot\\manila-godot\\.godot\\pi-h3-lab\\extra_model_paths.yaml",
+      "--user-directory",
+      "F:\\\u9a6c\u5c3c\u62c9godot\\manila-godot\\.godot\\pi-h3-lab\\user",
+      "--output-directory",
+      "F:\\\u9a6c\u5c3c\u62c9godot\\manila-godot\\.godot\\pi-h3-lab\\output",
+      "--input-directory",
+      "F:\\\u9a6c\u5c3c\u62c9godot\\manila-godot\\.godot\\pi-h3-lab\\input",
+      "--temp-directory",
+      "F:\\\u9a6c\u5c3c\u62c9godot\\manila-godot\\.godot\\pi-h3-lab\\temp"
+    ]
+  },
+  "devices": [
+    {
+      "name": "cuda:0 AMD Radeon 780M Graphics : native",
+      "type": "cuda",
+      "index": 0,
+      "vram_total": 13136642048,
+      "vram_free": 12737642496,
+      "torch_vram_total": 2097152,
+      "torch_vram_free": 2097152
+    }
+  ]
+}

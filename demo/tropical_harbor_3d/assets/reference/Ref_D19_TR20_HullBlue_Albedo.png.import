@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dm3ukujc81w8c"
 path.s3tc="res://.godot/imported/Ref_D19_TR20_HullBlue_Albedo.png-8258ec1a97371296f991bae4721673bc.s3tc.ctex"
+path.etc2="res://.godot/imported/Ref_D19_TR20_HullBlue_Albedo.png-8258ec1a97371296f991bae4721673bc.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/Ref_D19_TR20_HullBlue_Albedo.png"
-dest_files=["res://.godot/imported/Ref_D19_TR20_HullBlue_Albedo.png-8258ec1a97371296f991bae4721673bc.s3tc.ctex"]
+dest_files=["res://.godot/imported/Ref_D19_TR20_HullBlue_Albedo.png-8258ec1a97371296f991bae4721673bc.s3tc.ctex", "res://.godot/imported/Ref_D19_TR20_HullBlue_Albedo.png-8258ec1a97371296f991bae4721673bc.etc2.ctex"]
 
 [params]
 

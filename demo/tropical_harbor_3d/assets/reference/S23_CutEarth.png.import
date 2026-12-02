@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://c45sbggcr73d8"
 path.s3tc="res://.godot/imported/S23_CutEarth.png-befebe89da0a6fa9461585eb84ae8017.s3tc.ctex"
+path.etc2="res://.godot/imported/S23_CutEarth.png-befebe89da0a6fa9461585eb84ae8017.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/S23_CutEarth.png"
-dest_files=["res://.godot/imported/S23_CutEarth.png-befebe89da0a6fa9461585eb84ae8017.s3tc.ctex"]
+dest_files=["res://.godot/imported/S23_CutEarth.png-befebe89da0a6fa9461585eb84ae8017.s3tc.ctex", "res://.godot/imported/S23_CutEarth.png-befebe89da0a6fa9461585eb84ae8017.etc2.ctex"]
 
 [params]
 

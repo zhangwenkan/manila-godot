@@ -1,0 +1,30 @@
+{
+  "reviewed_at": "2026-11-28T16:58:42.236025+08:00",
+  "technical_pass": true,
+  "model_visual_review": "needs_revision",
+  "human_acceptance": "not_accepted_user_feedback",
+  "execution_seconds": 563.76,
+  "sampling_seconds": 465.48,
+  "notes": [
+    "角色外观整体连续；未见明显重复人物或换脸。",
+    "1.25秒起身，1.75秒腾空时头部超出画面上缘，2.25秒落地；动作中段模糊明显。",
+    "约3.0至3.5秒背景渐虚，末段为含手臂和膝部的中近景，尚未达到眼神特写。",
+    "全段连续生成，无独立片段拼接；抽帧不能替代正常速度连续观看和主观听审。",
+    "512x288兼容性试片，非1080p正式交付，未替换游戏素材。"
+  ],
+  "memory": {
+    "min_available_ram_gib": 0.106,
+    "max_pagefile_used_gib": 16.831,
+    "max_sampled_process_rss_gib": 22.165,
+    "sample_interval_seconds": 15
+  },
+  "user_feedback": {
+    "issues": [
+      "原有樱花飘落消失",
+      "跳跃幅度太小，失去从一栋房屋到另一栋房屋的观感"
+    ],
+    "analysis": "quality-analysis/原因分析.md",
+    "instruction": "先分析原因，不急着重新生成",
+    "recorded_at": "2026-11-28T17:47:25.5837623+08:00"
+  }
+}

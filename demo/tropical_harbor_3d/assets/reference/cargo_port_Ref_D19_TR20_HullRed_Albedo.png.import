@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://mw35babsv5ix"
 path.s3tc="res://.godot/imported/cargo_port_Ref_D19_TR20_HullRed_Albedo.png-f1f60a23d19e7a8367cc8e71e3c4c35e.s3tc.ctex"
+path.etc2="res://.godot/imported/cargo_port_Ref_D19_TR20_HullRed_Albedo.png-f1f60a23d19e7a8367cc8e71e3c4c35e.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/cargo_port_Ref_D19_TR20_HullRed_Albedo.png"
-dest_files=["res://.godot/imported/cargo_port_Ref_D19_TR20_HullRed_Albedo.png-f1f60a23d19e7a8367cc8e71e3c4c35e.s3tc.ctex"]
+dest_files=["res://.godot/imported/cargo_port_Ref_D19_TR20_HullRed_Albedo.png-f1f60a23d19e7a8367cc8e71e3c4c35e.s3tc.ctex", "res://.godot/imported/cargo_port_Ref_D19_TR20_HullRed_Albedo.png-f1f60a23d19e7a8367cc8e71e3c4c35e.etc2.ctex"]
 
 [params]
 

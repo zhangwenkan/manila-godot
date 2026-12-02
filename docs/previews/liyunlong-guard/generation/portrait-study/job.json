@@ -1,0 +1,15 @@
+{
+  "state": "success",
+  "prefix": "LiYunlong_Guard_20261127_Portrait_A",
+  "prompt_id": "e46d7057-ef6e-4db2-a35a-d23f2df3d32c",
+  "seed": 11272841,
+  "source_sha256": "224faf13ea3353489d11c143e093912e9e57dc5a82bedd1a478e85a2c0605a4b",
+  "request_sha256": "a985f19924e93232a4db57f7127e223a69713b46135fc4e560e3d945f60e662a",
+  "inputs": {
+    "opening": "59762b2f0c22a2568850bdc3fb32387e6edb2712fe14de62ca2ecd13293f2298",
+    "identity": "fc6998460482b4f04dfc03acbf5d227778b0e8a48ccda41bf307bc0b10d6f7c9"
+  },
+  "submitted": "2026-11-27T18:36:46+08:00",
+  "log_offset": 41729,
+  "finished": "2026-11-27T18:48:45+08:00"
+}

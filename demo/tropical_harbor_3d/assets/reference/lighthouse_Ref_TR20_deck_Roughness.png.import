@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://c6dn314ugli8p"
 path.s3tc="res://.godot/imported/lighthouse_Ref_TR20_deck_Roughness.png-acdf23f997cdd61c9a295c2abd96339f.s3tc.ctex"
+path.etc2="res://.godot/imported/lighthouse_Ref_TR20_deck_Roughness.png-acdf23f997cdd61c9a295c2abd96339f.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/lighthouse_Ref_TR20_deck_Roughness.png"
-dest_files=["res://.godot/imported/lighthouse_Ref_TR20_deck_Roughness.png-acdf23f997cdd61c9a295c2abd96339f.s3tc.ctex"]
+dest_files=["res://.godot/imported/lighthouse_Ref_TR20_deck_Roughness.png-acdf23f997cdd61c9a295c2abd96339f.s3tc.ctex", "res://.godot/imported/lighthouse_Ref_TR20_deck_Roughness.png-acdf23f997cdd61c9a295c2abd96339f.etc2.ctex"]
 
 [params]
 

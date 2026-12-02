@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://rwe7m1wqfffc"
 path.s3tc="res://.godot/imported/town_Ref_Town_peach_Albedo.png-0c36399f82c27ff1271e57fb0c446d33.s3tc.ctex"
+path.etc2="res://.godot/imported/town_Ref_Town_peach_Albedo.png-0c36399f82c27ff1271e57fb0c446d33.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/town_Ref_Town_peach_Albedo.png"
-dest_files=["res://.godot/imported/town_Ref_Town_peach_Albedo.png-0c36399f82c27ff1271e57fb0c446d33.s3tc.ctex"]
+dest_files=["res://.godot/imported/town_Ref_Town_peach_Albedo.png-0c36399f82c27ff1271e57fb0c446d33.s3tc.ctex", "res://.godot/imported/town_Ref_Town_peach_Albedo.png-0c36399f82c27ff1271e57fb0c446d33.etc2.ctex"]
 
 [params]
 

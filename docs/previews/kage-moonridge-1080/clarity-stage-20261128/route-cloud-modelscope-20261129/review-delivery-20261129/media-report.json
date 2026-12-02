@@ -1,0 +1,66 @@
+{
+  "source": "C:\\Users\\derwyn king\\Downloads\\94af86d4-dcdb-4404-813e-2751164fae3e.mp4",
+  "bytes": 8475845,
+  "sha256": "756010b1f984ea4ab38f863c923fd7278c28337b8c7eef347d5e02d82414ec20",
+  "video": {
+    "codec": "h264",
+    "width": 1280,
+    "height": 720,
+    "average_rate": "24/1",
+    "time_base": "1/12288",
+    "declared_frames": 120,
+    "stream_duration": 5.0,
+    "decoded_frames": 120,
+    "pts_first": 0.0,
+    "pts_last": 4.958333333333333,
+    "pts_step_max_error": 5.898059818321144e-16,
+    "duration_at_24fps": 5.0,
+    "identical_adjacent_frames": [],
+    "largest_mean_pixel_changes": [
+      [
+        92,
+        43.403968811035156
+      ],
+      [
+        91,
+        41.70254135131836
+      ],
+      [
+        22,
+        39.78082275390625
+      ],
+      [
+        90,
+        38.316078186035156
+      ],
+      [
+        108,
+        35.45283126831055
+      ],
+      [
+        106,
+        35.40822982788086
+      ],
+      [
+        21,
+        34.547969818115234
+      ],
+      [
+        94,
+        33.8538932800293
+      ]
+    ]
+  },
+  "audio": {
+    "codec": "aac",
+    "sample_rate": 32000,
+    "layout": "stereo",
+    "duration": 5.0,
+    "decoded_samples_per_channel": 160000,
+    "decoded_seconds": 5.0,
+    "peak": 0.988800048828125,
+    "rms": 0.1688595414161682
+  },
+  "full_decode_success": true,
+  "cloud_job_provenance_not_embedded_or_verified": true
+}

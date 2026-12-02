@@ -1,0 +1,620 @@
+{
+  "prompt": [
+    2,
+    "c98fa592-3479-4472-a8b7-9a6a0f020c2c",
+    {
+      "119": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+        }
+      },
+      "122": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "125",
+            0
+          ],
+          "vae": [
+            "119",
+            0
+          ]
+        }
+      },
+      "123": {
+        "class_type": "KSamplerSelect",
+        "inputs": {
+          "sampler_name": "res_multistep"
+        }
+      },
+      "124": {
+        "class_type": "BasicScheduler",
+        "inputs": {
+          "scheduler": "simple",
+          "steps": 8,
+          "denoise": 1.0,
+          "model": [
+            "127",
+            0
+          ]
+        }
+      },
+      "125": {
+        "class_type": "SamplerCustomAdvanced",
+        "inputs": {
+          "noise": [
+            "129",
+            0
+          ],
+          "guider": [
+            "126",
+            0
+          ],
+          "sampler": [
+            "123",
+            0
+          ],
+          "sigmas": [
+            "124",
+            0
+          ],
+          "latent_image": [
+            "131",
+            1
+          ]
+        }
+      },
+      "126": {
+        "class_type": "BasicGuider",
+        "inputs": {
+          "model": [
+            "127",
+            0
+          ],
+          "conditioning": [
+            "149",
+            0
+          ]
+        }
+      },
+      "127": {
+        "class_type": "UnetLoaderGGUFAdvanced",
+        "inputs": {
+          "unet_name": "minimax_h3_fl2va_turbo_Q4_K_M.gguf",
+          "dequant_dtype": "default",
+          "patch_dtype": "default",
+          "patch_on_device": false
+        }
+      },
+      "128": {
+        "class_type": "CLIPLoader",
+        "inputs": {
+          "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+          "type": "krea2",
+          "device": "default"
+        }
+      },
+      "129": {
+        "class_type": "RandomNoise",
+        "inputs": {
+          "noise_seed": 11272731
+        }
+      },
+      "131": {
+        "class_type": "MiniMaxH3ReferenceToVideo",
+        "inputs": {
+          "clip": [
+            "141",
+            0
+          ],
+          "prompt": "<Picture 1> shows the exact composition and this young adult musician Izefia. <Picture 2> is her original face. Keep her facial proportions, warm brown skin, dotted face paint, braids, gold hoops, clothing and instrument.\nintegrated_multimodal_description: A stationary medium portrait. She sits on the right side of the frame, holding her instrument. The complete hairstyle, shoulders and instrument are visible, with soft mint-green scenery filling the left. She gently turns her face toward the camera and looks directly into the lens, as if she has noticed a friend standing in front of her. Her expression is relaxed, candid and easy. The eyebrows rest naturally, the eyelids rest in a comfortable neutral position. Her lips are softly closed with the faintest hint of a friendly smile, cheeks relaxed. Warm brown irises have subtle natural detail around dark pupils and small soft reflections of the sky. Preserve the original character's eye proportions. The head settles upright with a very slight natural angle, shoulders remain diagonal. She holds this calm direct gaze and relaxed expression, with a small residual sway of her braids and earrings. Keep the same portrait size and the camera completely still. The background stays a softly defocused blend of the original mint tree shadows and warm daylight. Keep her natural warm skin and gold details.\noverall_soundscape: Quiet afternoon leaves.\nnon_diegetic_music: None.",
+          "width": 640,
+          "height": 480,
+          "length": 39,
+          "ref_image_size": "match",
+          "ref_images.ref_image_0": [
+            "142",
+            0
+          ],
+          "ref_images.ref_image_1": [
+            "145",
+            0
+          ]
+        }
+      },
+      "141": {
+        "class_type": "ClipProjApply",
+        "inputs": {
+          "projection": "mmh3-4b-ClipProj-v3.1.safetensors",
+          "clip": [
+            "128",
+            0
+          ]
+        }
+      },
+      "142": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "Izefia_Mint_Natural_D_opening.png"
+        }
+      },
+      "143": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "filename_prefix": "Izefia_Mint_Natural_D/frame",
+          "images": [
+            "122",
+            0
+          ]
+        }
+      },
+      "145": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "Izefia_Mint_Natural_D_identity.png"
+        }
+      },
+      "149": {
+        "class_type": "MiniMaxH3AddGuide",
+        "inputs": {
+          "positive": [
+            "131",
+            0
+          ],
+          "latent": [
+            "131",
+            1
+          ],
+          "vae": [
+            "119",
+            0
+          ],
+          "image": [
+            "142",
+            0
+          ],
+          "frame_idx": 0
+        }
+      }
+    },
+    {
+      "create_time": 1795768195097
+    },
+    [
+      "143"
+    ]
+  ],
+  "outputs": {
+    "143": {
+      "images": [
+        {
+          "filename": "frame_00001_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00002_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00003_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00004_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00005_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00006_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00007_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00008_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00009_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00010_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00011_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00012_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00013_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00014_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00015_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00016_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00017_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00018_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00019_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00020_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00021_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00022_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00023_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00024_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00025_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00026_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00027_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00028_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00029_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00030_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00031_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00032_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00033_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00034_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00035_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00036_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00037_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00038_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00039_.png",
+          "subfolder": "Izefia_Mint_Natural_D",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        }
+      ]
+    }
+  },
+  "status": {
+    "status_str": "success",
+    "completed": true,
+    "messages": [
+      [
+        "execution_start",
+        {
+          "prompt_id": "c98fa592-3479-4472-a8b7-9a6a0f020c2c",
+          "timestamp": 1795768195101
+        }
+      ],
+      [
+        "execution_cached",
+        {
+          "nodes": [],
+          "prompt_id": "c98fa592-3479-4472-a8b7-9a6a0f020c2c",
+          "timestamp": 1795768195103
+        }
+      ],
+      [
+        "execution_success",
+        {
+          "prompt_id": "c98fa592-3479-4472-a8b7-9a6a0f020c2c",
+          "timestamp": 1795768906239
+        }
+      ]
+    ]
+  },
+  "meta": {
+    "143": {
+      "node_id": "143",
+      "display_node": "143",
+      "parent_node": null,
+      "real_node_id": "143"
+    }
+  }
+}

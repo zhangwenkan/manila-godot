@@ -1,0 +1,8 @@
+{
+  "status": "pending_auditory_review",
+  "sha256": "d5021387585a3755291c25348726276836d0f52140764c1b1e70b96e79e3931f",
+  "perceptual_audio_visual_sync_reviewed": false,
+  "listening_completed": false,
+  "full_decode_and_timestamp_checks_passed": true,
+  "notes": "已量测响度与真峰值，并完成音频解码和时间戳检查，未主观听审。"
+}

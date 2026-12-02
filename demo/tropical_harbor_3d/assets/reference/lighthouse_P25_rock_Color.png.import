@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://c7a281t72j3sw"
 path.s3tc="res://.godot/imported/lighthouse_P25_rock_Color.png-2a556d59250756bca31d89bf24ca4984.s3tc.ctex"
+path.etc2="res://.godot/imported/lighthouse_P25_rock_Color.png-2a556d59250756bca31d89bf24ca4984.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/lighthouse_P25_rock_Color.png"
-dest_files=["res://.godot/imported/lighthouse_P25_rock_Color.png-2a556d59250756bca31d89bf24ca4984.s3tc.ctex"]
+dest_files=["res://.godot/imported/lighthouse_P25_rock_Color.png-2a556d59250756bca31d89bf24ca4984.s3tc.ctex", "res://.godot/imported/lighthouse_P25_rock_Color.png-2a556d59250756bca31d89bf24ca4984.etc2.ctex"]
 
 [params]
 

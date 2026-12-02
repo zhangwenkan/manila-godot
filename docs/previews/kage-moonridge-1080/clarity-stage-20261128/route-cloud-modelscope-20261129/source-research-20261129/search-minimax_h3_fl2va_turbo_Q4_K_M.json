@@ -1,0 +1,15 @@
+{
+  "Code": 200,
+  "Data": {
+    "FiledAgg": null,
+    "Model": {
+      "Models": [],
+      "TotalCount": 0
+    },
+    "Source": "minimax_h3_fl2va_turbo_Q4_K_M",
+    "Target": ""
+  },
+  "Message": "success",
+  "RequestId": "d1b640e1-4f86-4d17-b51a-7b89447e2faa",
+  "Success": true
+}

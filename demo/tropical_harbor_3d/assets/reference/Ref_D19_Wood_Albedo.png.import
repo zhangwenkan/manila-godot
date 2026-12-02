@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bii4ksxkee10i"
 path.s3tc="res://.godot/imported/Ref_D19_Wood_Albedo.png-aaad167756f1ab2285d304276bf41451.s3tc.ctex"
+path.etc2="res://.godot/imported/Ref_D19_Wood_Albedo.png-aaad167756f1ab2285d304276bf41451.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/Ref_D19_Wood_Albedo.png"
-dest_files=["res://.godot/imported/Ref_D19_Wood_Albedo.png-aaad167756f1ab2285d304276bf41451.s3tc.ctex"]
+dest_files=["res://.godot/imported/Ref_D19_Wood_Albedo.png-aaad167756f1ab2285d304276bf41451.s3tc.ctex", "res://.godot/imported/Ref_D19_Wood_Albedo.png-aaad167756f1ab2285d304276bf41451.etc2.ctex"]
 
 [params]
 

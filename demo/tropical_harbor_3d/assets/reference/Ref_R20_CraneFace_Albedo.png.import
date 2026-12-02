@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dc1t5hcnt52ra"
 path.s3tc="res://.godot/imported/Ref_R20_CraneFace_Albedo.png-e1c7c012b8fc23c4d37972b792a0c9c9.s3tc.ctex"
+path.etc2="res://.godot/imported/Ref_R20_CraneFace_Albedo.png-e1c7c012b8fc23c4d37972b792a0c9c9.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/Ref_R20_CraneFace_Albedo.png"
-dest_files=["res://.godot/imported/Ref_R20_CraneFace_Albedo.png-e1c7c012b8fc23c4d37972b792a0c9c9.s3tc.ctex"]
+dest_files=["res://.godot/imported/Ref_R20_CraneFace_Albedo.png-e1c7c012b8fc23c4d37972b792a0c9c9.s3tc.ctex", "res://.godot/imported/Ref_R20_CraneFace_Albedo.png-e1c7c012b8fc23c4d37972b792a0c9c9.etc2.ctex"]
 
 [params]
 

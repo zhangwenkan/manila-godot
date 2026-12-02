@@ -1,0 +1,758 @@
+{
+	"crop": "24,432,528,98",
+	"fps": 30,
+	"frames": 150,
+	"root_scene": "res://demo/tropical_harbor_3d/fleet_harbor.tscn",
+	"samples": [
+		{
+			"frame": 0,
+			"selected": 0,
+			"spring": 1.0
+		},
+		{
+			"frame": 1,
+			"selected": 0,
+			"spring": 1.0
+		},
+		{
+			"frame": 2,
+			"selected": 0,
+			"spring": 1.0
+		},
+		{
+			"frame": 3,
+			"selected": 0,
+			"spring": 1.0
+		},
+		{
+			"frame": 4,
+			"selected": 0,
+			"spring": 1.0
+		},
+		{
+			"frame": 5,
+			"selected": 0,
+			"spring": 1.0
+		},
+		{
+			"frame": 6,
+			"selected": 0,
+			"spring": 1.0
+		},
+		{
+			"frame": 7,
+			"selected": 0,
+			"spring": 1.0
+		},
+		{
+			"frame": 8,
+			"selected": 0,
+			"spring": 1.0
+		},
+		{
+			"frame": 9,
+			"selected": 0,
+			"spring": 1.0
+		},
+		{
+			"frame": 10,
+			"selected": 0,
+			"spring": 1.0
+		},
+		{
+			"frame": 11,
+			"selected": 0,
+			"spring": 1.0
+		},
+		{
+			"frame": 12,
+			"selected": 1,
+			"spring": 0.168474301695824
+		},
+		{
+			"frame": 13,
+			"selected": 1,
+			"spring": 0.494276732206345
+		},
+		{
+			"frame": 14,
+			"selected": 1,
+			"spring": 0.795490145683289
+		},
+		{
+			"frame": 15,
+			"selected": 1,
+			"spring": 0.995500028133392
+		},
+		{
+			"frame": 16,
+			"selected": 1,
+			"spring": 1.08914148807526
+		},
+		{
+			"frame": 17,
+			"selected": 1,
+			"spring": 1.10576224327087
+		},
+		{
+			"frame": 18,
+			"selected": 1,
+			"spring": 1.08188188076019
+		},
+		{
+			"frame": 19,
+			"selected": 1,
+			"spring": 1.04643523693085
+		},
+		{
+			"frame": 20,
+			"selected": 1,
+			"spring": 1.01622521877289
+		},
+		{
+			"frame": 21,
+			"selected": 1,
+			"spring": 0.997443914413452
+		},
+		{
+			"frame": 22,
+			"selected": 1,
+			"spring": 0.989539384841919
+		},
+		{
+			"frame": 23,
+			"selected": 1,
+			"spring": 0.989012241363525
+		},
+		{
+			"frame": 24,
+			"selected": 1,
+			"spring": 0.992046773433685
+		},
+		{
+			"frame": 25,
+			"selected": 1,
+			"spring": 0.995819687843323
+		},
+		{
+			"frame": 26,
+			"selected": 1,
+			"spring": 0.998807847499847
+		},
+		{
+			"frame": 27,
+			"selected": 1,
+			"spring": 1.00054240226746
+		},
+		{
+			"frame": 28,
+			"selected": 1,
+			"spring": 1.00118100643158
+		},
+		{
+			"frame": 29,
+			"selected": 1,
+			"spring": 1.00112342834473
+		},
+		{
+			"frame": 30,
+			"selected": 2,
+			"spring": 0.168474301695824
+		},
+		{
+			"frame": 31,
+			"selected": 2,
+			"spring": 0.494276732206345
+		},
+		{
+			"frame": 32,
+			"selected": 2,
+			"spring": 0.795490145683289
+		},
+		{
+			"frame": 33,
+			"selected": 2,
+			"spring": 0.995500028133392
+		},
+		{
+			"frame": 34,
+			"selected": 2,
+			"spring": 1.08914148807526
+		},
+		{
+			"frame": 35,
+			"selected": 2,
+			"spring": 1.10576224327087
+		},
+		{
+			"frame": 36,
+			"selected": 2,
+			"spring": 1.08188188076019
+		},
+		{
+			"frame": 37,
+			"selected": 2,
+			"spring": 1.04643523693085
+		},
+		{
+			"frame": 38,
+			"selected": 2,
+			"spring": 1.01622521877289
+		},
+		{
+			"frame": 39,
+			"selected": 2,
+			"spring": 0.997443914413452
+		},
+		{
+			"frame": 40,
+			"selected": 2,
+			"spring": 0.989539384841919
+		},
+		{
+			"frame": 41,
+			"selected": 2,
+			"spring": 0.989012241363525
+		},
+		{
+			"frame": 42,
+			"selected": 2,
+			"spring": 0.992046773433685
+		},
+		{
+			"frame": 43,
+			"selected": 2,
+			"spring": 0.995819687843323
+		},
+		{
+			"frame": 44,
+			"selected": 2,
+			"spring": 0.998807847499847
+		},
+		{
+			"frame": 45,
+			"selected": 2,
+			"spring": 1.00054240226746
+		},
+		{
+			"frame": 46,
+			"selected": 2,
+			"spring": 1.00118100643158
+		},
+		{
+			"frame": 47,
+			"selected": 2,
+			"spring": 1.00112342834473
+		},
+		{
+			"frame": 48,
+			"selected": 3,
+			"spring": 0.168474301695824
+		},
+		{
+			"frame": 49,
+			"selected": 3,
+			"spring": 0.494276732206345
+		},
+		{
+			"frame": 50,
+			"selected": 3,
+			"spring": 0.795490145683289
+		},
+		{
+			"frame": 51,
+			"selected": 3,
+			"spring": 0.995500028133392
+		},
+		{
+			"frame": 52,
+			"selected": 3,
+			"spring": 1.08914148807526
+		},
+		{
+			"frame": 53,
+			"selected": 3,
+			"spring": 1.10576224327087
+		},
+		{
+			"frame": 54,
+			"selected": 3,
+			"spring": 1.08188188076019
+		},
+		{
+			"frame": 55,
+			"selected": 3,
+			"spring": 1.04643523693085
+		},
+		{
+			"frame": 56,
+			"selected": 3,
+			"spring": 1.01622521877289
+		},
+		{
+			"frame": 57,
+			"selected": 3,
+			"spring": 0.997443914413452
+		},
+		{
+			"frame": 58,
+			"selected": 3,
+			"spring": 0.989539384841919
+		},
+		{
+			"frame": 59,
+			"selected": 3,
+			"spring": 0.989012241363525
+		},
+		{
+			"frame": 60,
+			"selected": 3,
+			"spring": 0.992046773433685
+		},
+		{
+			"frame": 61,
+			"selected": 3,
+			"spring": 0.995819687843323
+		},
+		{
+			"frame": 62,
+			"selected": 3,
+			"spring": 0.998807847499847
+		},
+		{
+			"frame": 63,
+			"selected": 3,
+			"spring": 1.00054240226746
+		},
+		{
+			"frame": 64,
+			"selected": 3,
+			"spring": 1.00118100643158
+		},
+		{
+			"frame": 65,
+			"selected": 3,
+			"spring": 1.00112342834473
+		},
+		{
+			"frame": 66,
+			"selected": 4,
+			"spring": 0.168474301695824
+		},
+		{
+			"frame": 67,
+			"selected": 4,
+			"spring": 0.494276732206345
+		},
+		{
+			"frame": 68,
+			"selected": 4,
+			"spring": 0.795490145683289
+		},
+		{
+			"frame": 69,
+			"selected": 4,
+			"spring": 0.995500028133392
+		},
+		{
+			"frame": 70,
+			"selected": 4,
+			"spring": 1.08914148807526
+		},
+		{
+			"frame": 71,
+			"selected": 4,
+			"spring": 1.10576224327087
+		},
+		{
+			"frame": 72,
+			"selected": 4,
+			"spring": 1.08188188076019
+		},
+		{
+			"frame": 73,
+			"selected": 4,
+			"spring": 1.04643523693085
+		},
+		{
+			"frame": 74,
+			"selected": 4,
+			"spring": 1.01622521877289
+		},
+		{
+			"frame": 75,
+			"selected": 4,
+			"spring": 0.997443914413452
+		},
+		{
+			"frame": 76,
+			"selected": 4,
+			"spring": 0.989539384841919
+		},
+		{
+			"frame": 77,
+			"selected": 4,
+			"spring": 0.989012241363525
+		},
+		{
+			"frame": 78,
+			"selected": 4,
+			"spring": 0.992046773433685
+		},
+		{
+			"frame": 79,
+			"selected": 4,
+			"spring": 0.995819687843323
+		},
+		{
+			"frame": 80,
+			"selected": 4,
+			"spring": 0.998807847499847
+		},
+		{
+			"frame": 81,
+			"selected": 4,
+			"spring": 1.00054240226746
+		},
+		{
+			"frame": 82,
+			"selected": 4,
+			"spring": 1.00118100643158
+		},
+		{
+			"frame": 83,
+			"selected": 4,
+			"spring": 1.00112342834473
+		},
+		{
+			"frame": 84,
+			"selected": 5,
+			"spring": 0.168474301695824
+		},
+		{
+			"frame": 85,
+			"selected": 5,
+			"spring": 0.494276732206345
+		},
+		{
+			"frame": 86,
+			"selected": 5,
+			"spring": 0.795490145683289
+		},
+		{
+			"frame": 87,
+			"selected": 5,
+			"spring": 0.995500028133392
+		},
+		{
+			"frame": 88,
+			"selected": 5,
+			"spring": 1.08914148807526
+		},
+		{
+			"frame": 89,
+			"selected": 5,
+			"spring": 1.10576224327087
+		},
+		{
+			"frame": 90,
+			"selected": 5,
+			"spring": 1.08188188076019
+		},
+		{
+			"frame": 91,
+			"selected": 5,
+			"spring": 1.04643523693085
+		},
+		{
+			"frame": 92,
+			"selected": 5,
+			"spring": 1.01622521877289
+		},
+		{
+			"frame": 93,
+			"selected": 5,
+			"spring": 0.997443914413452
+		},
+		{
+			"frame": 94,
+			"selected": 5,
+			"spring": 0.989539384841919
+		},
+		{
+			"frame": 95,
+			"selected": 5,
+			"spring": 0.989012241363525
+		},
+		{
+			"frame": 96,
+			"selected": 5,
+			"spring": 0.992046773433685
+		},
+		{
+			"frame": 97,
+			"selected": 5,
+			"spring": 0.995819687843323
+		},
+		{
+			"frame": 98,
+			"selected": 5,
+			"spring": 0.998807847499847
+		},
+		{
+			"frame": 99,
+			"selected": 5,
+			"spring": 1.00054240226746
+		},
+		{
+			"frame": 100,
+			"selected": 5,
+			"spring": 1.00118100643158
+		},
+		{
+			"frame": 101,
+			"selected": 5,
+			"spring": 1.00112342834473
+		},
+		{
+			"frame": 102,
+			"selected": 0,
+			"spring": 0.168474301695824
+		},
+		{
+			"frame": 103,
+			"selected": 0,
+			"spring": 0.494276732206345
+		},
+		{
+			"frame": 104,
+			"selected": 0,
+			"spring": 0.795490145683289
+		},
+		{
+			"frame": 105,
+			"selected": 0,
+			"spring": 0.995500028133392
+		},
+		{
+			"frame": 106,
+			"selected": 0,
+			"spring": 1.08914148807526
+		},
+		{
+			"frame": 107,
+			"selected": 0,
+			"spring": 1.10576224327087
+		},
+		{
+			"frame": 108,
+			"selected": 0,
+			"spring": 1.08188188076019
+		},
+		{
+			"frame": 109,
+			"selected": 0,
+			"spring": 1.04643523693085
+		},
+		{
+			"frame": 110,
+			"selected": 0,
+			"spring": 1.01622521877289
+		},
+		{
+			"frame": 111,
+			"selected": 0,
+			"spring": 0.997443914413452
+		},
+		{
+			"frame": 112,
+			"selected": 0,
+			"spring": 0.989539384841919
+		},
+		{
+			"frame": 113,
+			"selected": 0,
+			"spring": 0.989012241363525
+		},
+		{
+			"frame": 114,
+			"selected": 0,
+			"spring": 0.992046773433685
+		},
+		{
+			"frame": 115,
+			"selected": 1,
+			"spring": 0.168474301695824
+		},
+		{
+			"frame": 116,
+			"selected": 1,
+			"spring": 0.494276732206345
+		},
+		{
+			"frame": 117,
+			"selected": 1,
+			"spring": 0.795490145683289
+		},
+		{
+			"frame": 118,
+			"selected": 1,
+			"spring": 0.995500028133392
+		},
+		{
+			"frame": 119,
+			"selected": 0,
+			"spring": 0.0804563015699387
+		},
+		{
+			"frame": 120,
+			"selected": 0,
+			"spring": 0.389276295900345
+		},
+		{
+			"frame": 121,
+			"selected": 0,
+			"spring": 0.71397590637207
+		},
+		{
+			"frame": 122,
+			"selected": 0,
+			"spring": 0.949140906333923
+		},
+		{
+			"frame": 123,
+			"selected": 1,
+			"spring": 0.0955580398440361
+		},
+		{
+			"frame": 124,
+			"selected": 1,
+			"spring": 0.38595849275589
+		},
+		{
+			"frame": 125,
+			"selected": 1,
+			"spring": 0.703147768974304
+		},
+		{
+			"frame": 126,
+			"selected": 1,
+			"spring": 0.93807715177536
+		},
+		{
+			"frame": 127,
+			"selected": 0,
+			"spring": 0.103479884564877
+		},
+		{
+			"frame": 128,
+			"selected": 0,
+			"spring": 0.390135496854782
+		},
+		{
+			"frame": 129,
+			"selected": 0,
+			"spring": 0.704350531101227
+		},
+		{
+			"frame": 130,
+			"selected": 0,
+			"spring": 0.937548637390137
+		},
+		{
+			"frame": 131,
+			"selected": 0,
+			"spring": 1.06379318237305
+		},
+		{
+			"frame": 132,
+			"selected": 0,
+			"spring": 1.10302114486694
+		},
+		{
+			"frame": 133,
+			"selected": 0,
+			"spring": 1.09039103984833
+		},
+		{
+			"frame": 134,
+			"selected": 0,
+			"spring": 1.05759763717651
+		},
+		{
+			"frame": 135,
+			"selected": 0,
+			"spring": 1.02528214454651
+		},
+		{
+			"frame": 136,
+			"selected": 0,
+			"spring": 1.00282740592957
+		},
+		{
+			"frame": 137,
+			"selected": 0,
+			"spring": 0.991621732711792
+		},
+		{
+			"frame": 138,
+			"selected": 0,
+			"spring": 0.988949954509735
+		},
+		{
+			"frame": 139,
+			"selected": 0,
+			"spring": 0.991013407707214
+		},
+		{
+			"frame": 140,
+			"selected": 0,
+			"spring": 0.994646489620209
+		},
+		{
+			"frame": 141,
+			"selected": 0,
+			"spring": 0.997920095920563
+		},
+		{
+			"frame": 142,
+			"selected": 0,
+			"spring": 1.00005125999451
+		},
+		{
+			"frame": 143,
+			"selected": 0,
+			"spring": 1.00101947784424
+		},
+		{
+			"frame": 144,
+			"selected": 0,
+			"spring": 1.00116217136383
+		},
+		{
+			"frame": 145,
+			"selected": 0,
+			"spring": 1.0
+		},
+		{
+			"frame": 146,
+			"selected": 0,
+			"spring": 1.0
+		},
+		{
+			"frame": 147,
+			"selected": 0,
+			"spring": 1.0
+		},
+		{
+			"frame": 148,
+			"selected": 0,
+			"spring": 1.0
+		},
+		{
+			"frame": 149,
+			"selected": 0,
+			"spring": 1.0
+		}
+	]
+}

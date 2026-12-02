@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bgtnf2uxs8vm6"
 path.s3tc="res://.godot/imported/E16_Bark_albedo.png-8f8c237d172f092e4cb7ff50668278fd.s3tc.ctex"
+path.etc2="res://.godot/imported/E16_Bark_albedo.png-8f8c237d172f092e4cb7ff50668278fd.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/coast/textures/E16_Bark_albedo.png"
-dest_files=["res://.godot/imported/E16_Bark_albedo.png-8f8c237d172f092e4cb7ff50668278fd.s3tc.ctex"]
+dest_files=["res://.godot/imported/E16_Bark_albedo.png-8f8c237d172f092e4cb7ff50668278fd.s3tc.ctex", "res://.godot/imported/E16_Bark_albedo.png-8f8c237d172f092e4cb7ff50668278fd.etc2.ctex"]
 
 [params]
 

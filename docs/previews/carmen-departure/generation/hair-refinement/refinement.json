@@ -1,0 +1,729 @@
+{
+  "source_frame": "F:\\马尼拉godot\\manila-godot\\.godot\\carmen-departure\\portrait-a\\frame-16.png",
+  "source_frame_sha256": "ffce72351b9ff35ab2bc016a7e1aa3503e2c437d2d67cd7482532ff68320ebd7",
+  "method": "Eleven manually localized scenery regions, closed-form alpha blending in a 2-pixel outer transition band, protected curl ridges and lower-hook core, defocused original-scene replacement, and a 12-pixel transition restricted to definite exterior pink background",
+  "provenance": "All preserved hair comes directly from selected A16. The prior hair-alternative candidate mistakenly treated the real lower hook as scenery. V2 restored the original hook. This v3 starts again from A16, adds the reviewed residual background triangles, and separately edits the cavity and exterior background. No hair pixels were copied from the opening or source image.",
+  "limitations": "Local alpha blending, not full foreground-color decontamination. Core preservation is a measurable check and does not alone establish contour correctness.",
+  "regions": [
+    {
+      "region": "upper_curl_gap",
+      "polygon": [
+        [
+          234,
+          190
+        ],
+        [
+          241,
+          182
+        ],
+        [
+          251,
+          177
+        ],
+        [
+          268,
+          173
+        ],
+        [
+          258,
+          182
+        ],
+        [
+          256,
+          188
+        ],
+        [
+          255,
+          196
+        ],
+        [
+          256,
+          203
+        ],
+        [
+          259,
+          212
+        ],
+        [
+          247,
+          211
+        ],
+        [
+          238,
+          207
+        ],
+        [
+          232,
+          200
+        ]
+      ],
+      "background_seed_pixels": 592,
+      "support_pixels": 1079
+    },
+    {
+      "region": "small_curl_gap",
+      "polygon": [
+        [
+          209,
+          239
+        ],
+        [
+          216,
+          236
+        ],
+        [
+          226,
+          235
+        ],
+        [
+          228,
+          237
+        ],
+        [
+          219,
+          240
+        ],
+        [
+          211,
+          243
+        ]
+      ],
+      "background_seed_pixels": 40,
+      "support_pixels": 225
+    },
+    {
+      "region": "middle_curl_gap",
+      "polygon": [
+        [
+          165,
+          278
+        ],
+        [
+          171,
+          270
+        ],
+        [
+          178,
+          265
+        ],
+        [
+          186,
+          267
+        ],
+        [
+          191,
+          270
+        ],
+        [
+          201,
+          273
+        ],
+        [
+          204,
+          276
+        ],
+        [
+          191,
+          278
+        ],
+        [
+          180,
+          283
+        ],
+        [
+          171,
+          288
+        ],
+        [
+          164,
+          287
+        ]
+      ],
+      "background_seed_pixels": 384,
+      "support_pixels": 785
+    },
+    {
+      "region": "lower_curl_gap",
+      "polygon": [
+        [
+          174,
+          315
+        ],
+        [
+          181,
+          308
+        ],
+        [
+          191,
+          305
+        ],
+        [
+          204,
+          305
+        ],
+        [
+          199,
+          312
+        ],
+        [
+          196,
+          322
+        ],
+        [
+          196,
+          330
+        ],
+        [
+          186,
+          330
+        ],
+        [
+          179,
+          325
+        ],
+        [
+          174,
+          320
+        ]
+      ],
+      "background_seed_pixels": 420,
+      "support_pixels": 773
+    },
+    {
+      "region": "outer_scenery_patch",
+      "polygon": [
+        [
+          160,
+          242
+        ],
+        [
+          168,
+          230
+        ],
+        [
+          181,
+          221
+        ],
+        [
+          196,
+          216
+        ],
+        [
+          207,
+          209
+        ],
+        [
+          213,
+          206
+        ],
+        [
+          217,
+          210
+        ],
+        [
+          223,
+          220
+        ],
+        [
+          213,
+          222
+        ],
+        [
+          204,
+          227
+        ],
+        [
+          200,
+          233
+        ],
+        [
+          198,
+          239
+        ],
+        [
+          185,
+          240
+        ],
+        [
+          174,
+          243
+        ],
+        [
+          161,
+          248
+        ]
+      ],
+      "background_seed_pixels": 892,
+      "support_pixels": 2391
+    },
+    {
+      "region": "upper_scenery_tip",
+      "polygon": [
+        [
+          254,
+          154
+        ],
+        [
+          259,
+          151
+        ],
+        [
+          265,
+          151
+        ],
+        [
+          270,
+          155
+        ],
+        [
+          271,
+          159
+        ],
+        [
+          254,
+          159
+        ]
+      ],
+      "background_seed_pixels": 84,
+      "support_pixels": 697
+    },
+    {
+      "region": "upper_inner_background_tip",
+      "polygon": [
+        [
+          262,
+          174
+        ],
+        [
+          268,
+          173
+        ],
+        [
+          268,
+          174
+        ],
+        [
+          265,
+          177
+        ],
+        [
+          262,
+          179
+        ],
+        [
+          260,
+          181
+        ],
+        [
+          259,
+          181
+        ],
+        [
+          260,
+          178
+        ]
+      ],
+      "background_seed_pixels": 42,
+      "support_pixels": 127
+    },
+    {
+      "region": "middle_exterior_triangle",
+      "polygon": [
+        [
+          153,
+          288
+        ],
+        [
+          157,
+          291
+        ],
+        [
+          161,
+          294
+        ],
+        [
+          161,
+          297
+        ],
+        [
+          157,
+          300
+        ],
+        [
+          154,
+          304
+        ],
+        [
+          151,
+          305
+        ],
+        [
+          151,
+          297
+        ]
+      ],
+      "background_seed_pixels": 69,
+      "support_pixels": 589
+    },
+    {
+      "region": "lower_hook_cavity",
+      "polygon": [
+        [
+          160,
+          352
+        ],
+        [
+          164,
+          350
+        ],
+        [
+          173,
+          354
+        ],
+        [
+          181,
+          355
+        ],
+        [
+          187,
+          354
+        ],
+        [
+          193,
+          352
+        ],
+        [
+          193,
+          357
+        ],
+        [
+          190,
+          360
+        ],
+        [
+          185,
+          363
+        ],
+        [
+          179,
+          366
+        ],
+        [
+          173,
+          368
+        ],
+        [
+          165,
+          367
+        ],
+        [
+          159,
+          365
+        ],
+        [
+          156,
+          362
+        ],
+        [
+          157,
+          357
+        ]
+      ],
+      "background_seed_pixels": 350,
+      "support_pixels": 638
+    },
+    {
+      "region": "lower_hook_tip_gap",
+      "polygon": [
+        [
+          161,
+          349
+        ],
+        [
+          163,
+          349
+        ],
+        [
+          165,
+          351
+        ],
+        [
+          164,
+          354
+        ],
+        [
+          160,
+          354
+        ],
+        [
+          160,
+          352
+        ]
+      ],
+      "background_seed_pixels": 29,
+      "support_pixels": 89
+    },
+    {
+      "region": "lower_hook_exterior",
+      "polygon": [
+        [
+          140,
+          331
+        ],
+        [
+          150,
+          330
+        ],
+        [
+          153,
+          337
+        ],
+        [
+          158,
+          343
+        ],
+        [
+          163,
+          347
+        ],
+        [
+          162,
+          350
+        ],
+        [
+          158,
+          348
+        ],
+        [
+          155,
+          348
+        ],
+        [
+          150,
+          353
+        ],
+        [
+          150,
+          359
+        ],
+        [
+          151,
+          365
+        ],
+        [
+          153,
+          371
+        ],
+        [
+          156,
+          377
+        ],
+        [
+          158,
+          381
+        ],
+        [
+          154,
+          383
+        ],
+        [
+          149,
+          377
+        ],
+        [
+          142,
+          369
+        ],
+        [
+          138,
+          360
+        ],
+        [
+          137,
+          348
+        ]
+      ],
+      "background_seed_pixels": 551,
+      "support_pixels": 1909
+    }
+  ],
+  "pixel_preservation_checks": {
+    "face": true,
+    "crown": true,
+    "right_curls": true,
+    "shoulder_armor": true,
+    "outside_allowed_mask": true,
+    "protected_strands": true,
+    "lower_hook_core": true
+  },
+  "protection_statistics": {
+    "face": {
+      "box": [
+        340,
+        105,
+        500,
+        255
+      ],
+      "pixels": 24000,
+      "changed_pixels": 0
+    },
+    "crown": {
+      "box": [
+        315,
+        45,
+        510,
+        140
+      ],
+      "pixels": 18525,
+      "changed_pixels": 0
+    },
+    "right_curls": {
+      "box": [
+        505,
+        140,
+        565,
+        280
+      ],
+      "pixels": 8400,
+      "changed_pixels": 0
+    },
+    "shoulder_armor": {
+      "box": [
+        244,
+        278,
+        355,
+        341
+      ],
+      "pixels": 6993,
+      "changed_pixels": 0
+    },
+    "protected_strands_and_highlights": {
+      "pixels": 2379,
+      "changed_pixels": 0
+    },
+    "outside_allowed_mask": {
+      "pixels": 298135,
+      "changed_pixels": 0
+    },
+    "lower_hook_core": {
+      "polygon": [
+        [
+          157,
+          351
+        ],
+        [
+          158,
+          350
+        ],
+        [
+          158,
+          353
+        ],
+        [
+          156,
+          356
+        ],
+        [
+          154,
+          360
+        ],
+        [
+          155,
+          365
+        ],
+        [
+          158,
+          369
+        ],
+        [
+          162,
+          371
+        ],
+        [
+          169,
+          371
+        ],
+        [
+          176,
+          368
+        ],
+        [
+          184,
+          365
+        ],
+        [
+          192,
+          361
+        ],
+        [
+          196,
+          357
+        ],
+        [
+          197,
+          360
+        ],
+        [
+          190,
+          364
+        ],
+        [
+          183,
+          367
+        ],
+        [
+          176,
+          370
+        ],
+        [
+          169,
+          374
+        ],
+        [
+          163,
+          375
+        ],
+        [
+          158,
+          376
+        ],
+        [
+          155,
+          372
+        ],
+        [
+          153,
+          369
+        ],
+        [
+          152,
+          364
+        ],
+        [
+          152,
+          359
+        ],
+        [
+          154,
+          355
+        ]
+      ],
+      "pixels": 237,
+      "changed_pixels": 0
+    }
+  },
+  "changed_pixels": 8317,
+  "crop": [
+    60,
+    0,
+    580,
+    390
+  ],
+  "resize": [
+    640,
+    480
+  ],
+  "resampling": "Pillow Lanczos",
+  "closing_sha256": "8a9ac7e553433b2b2e6d1d6237822f375e3c3ae2dbdf258cbddc51a5ed225368",
+  "visual_acceptance": "pending"
+}

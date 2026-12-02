@@ -1,0 +1,15 @@
+{
+  "path": "C:\\Users\\derwyn king\\Downloads\\7f765582-b78f-43f6-a50c-45cc36a612cf.png",
+  "sha256": "c1c2c26bfe48a19d847dfa2579f211c0de889e298e42858f47355594ef505243",
+  "size": [
+    1254,
+    1254
+  ],
+  "runtime": "res://character_preview/cinematic/media/jack.webp",
+  "runtime_sha256": "eef7a5ab2af6f63f40c7701e1f0bbd1967b3f1937d970d24c6577effe542105e",
+  "lossless_rgba_pixel_match": true,
+  "other_15_media_unchanged": true,
+  "only_changed_media": [
+    "jack.webp"
+  ]
+}

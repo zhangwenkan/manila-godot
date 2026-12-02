@@ -1,0 +1,38 @@
+{
+  "source": "docs\\previews\\liyunlong-guard\\LiYunlong-拔剑守关.mp4",
+  "source_sha256": "746fdfc15adf800c638659c8e38387873f9ca28ca4bf944e18b777ec2a3a8c23",
+  "video": "character_preview\\cinematic\\media\\li_intro.ogv",
+  "video_sha256": "fc52b3a22b38a26b55a1bb54b208bf8387820aa08c0911ea28ac4330689f1394",
+  "ending": "character_preview\\cinematic\\media\\li_end.webp",
+  "ending_sha256": "238e50771c9deaf862bbad647eb725e6e14459cc0d5cc6135db2f4bea0596565",
+  "width": 640,
+  "height": 480,
+  "frames": 120,
+  "fps": 24,
+  "duration_seconds": 5,
+  "source_translation_px": [
+    0,
+    0
+  ],
+  "source_geometry_unchanged_before_encode": true,
+  "extension": "none",
+  "frame_geometry": "Original complete 640x480 frames passed directly to encoder",
+  "video_codec": "theora",
+  "video_quality": 8,
+  "pixel_format": "yuv420p",
+  "encode_yuv_matrix": "bt601",
+  "audio_codec": "vorbis",
+  "audio_quality": 5,
+  "audio_hz": 48000,
+  "audio_channels": 2,
+  "audio_decoded_samples_per_channel": 240000,
+  "audio_gain_applied": false,
+  "maximum_audio_frame_pts_offset_samples": 448,
+  "audio_pts_note": "Decoded Vorbis frame offsets are bounded by the same 448-sample offset observed in the existing Jack OGV; stream duration and total decoded samples are exactly five seconds.",
+  "complete_decode_and_timestamps_passed": true,
+  "poster_equals_decoded_video_last_frame": true,
+  "source_area_mean_absolute_rgb_error_after_encode": 2.0563549995422363,
+  "limitations": [
+    "Theora and Vorbis are lossy transcodes"
+  ]
+}

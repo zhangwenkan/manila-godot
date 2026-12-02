@@ -1,0 +1,60 @@
+{
+  "source_size": [
+    1254,
+    1254
+  ],
+  "source_sha256": "f70a69f87ea6c4d5dfbc2e122d13764d3c0278f69e8f69c4756147d8e73754e8",
+  "source_alpha_range": [
+    0,
+    255
+  ],
+  "source_nonzero_bounds": [
+    31,
+    33,
+    1253,
+    1254
+  ],
+  "visible_bounds_alpha_above_1": [
+    48,
+    188,
+    1236,
+    1091
+  ],
+  "isolated_alpha_1_pixels_removed": 1585,
+  "crop_bounds": [
+    40,
+    180,
+    1244,
+    1099
+  ],
+  "scaled_piece_size": [
+    224,
+    171
+  ],
+  "tile_placement": [
+    16,
+    42
+  ],
+  "tile_nonzero_bounds": [
+    16,
+    42,
+    240,
+    213
+  ],
+  "tile_alpha_range": [
+    0,
+    255
+  ],
+  "tile_transparent_pixels": 39854,
+  "tile_nonzero_pixels": 25682,
+  "tile_border_alpha_max": 0,
+  "first_three_tiles_pixel_identical": true,
+  "first_three_tiles_changed_channels": 0,
+  "atlas_size": [
+    1024,
+    256
+  ],
+  "atlas_bytes": 197361,
+  "atlas_sha256": "814688182a535703899c4ee4d59c3ff6860b77c82229e2fad1c0fbfefbb99761",
+  "backup": "C:\\Users\\derwyn king\\AppData\\Local\\Temp\\manila-nutmeg-icon-20261201\\cargo_tokens.before.png"
+}

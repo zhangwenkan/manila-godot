@@ -1,0 +1,238 @@
+{
+  "prompt_id": "630e45ce-1d42-43a3-b730-13579025732b",
+  "client_id": "29649ba0-fee1-46fb-85b6-598a883c27b6",
+  "prompt": {
+    "127": {
+      "class_type": "UnetLoaderGGUFAdvanced",
+      "inputs": {
+        "unet_name": "minimax_h3_fl2va_turbo_Q4_K_M.gguf",
+        "dequant_dtype": "default",
+        "patch_dtype": "default",
+        "patch_on_device": false
+      }
+    },
+    "128": {
+      "class_type": "CLIPLoader",
+      "inputs": {
+        "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+        "type": "krea2",
+        "device": "default"
+      }
+    },
+    "119": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+      }
+    },
+    "131": {
+      "class_type": "MiniMaxH3ReferenceToVideo",
+      "inputs": {
+        "clip": [
+          "141",
+          0
+        ],
+        "prompt": "<Picture 1> is the exact original scene and character. <Picture 2> is the same ninja's face detail. Extend the existing moonlit rooftop scene horizontally into one coherent wide composition. The crouching ninja, brown eyes, angular brows, charcoal hood, mask, leather harness, planted fingers, boots and sheathed sword remain perfectly still in their original positions and proportions. The locked camera does not move. Continue the foreground curved ceramic ridge tiles naturally beyond both sides with exactly the same perspective, scale, lighting and depth of field. Continue the cherry blossom trees and distant moonlit architecture on the left, and the existing wooden roof eave and lantern-lit building on the right. One moon and one ninja only. Preserve the original stylized three-dimensional character illustration, soft cinematic night illumination and fine cloth texture. No new central subjects, no second castle, no mirrored shapes, no text, no frame or borders. Quiet night air, no speech or music.",
+        "width": 1920,
+        "height": 1088,
+        "length": 5,
+        "ref_image_size": "match",
+        "ref_images.ref_image_0": [
+          "142",
+          0
+        ],
+        "ref_images.ref_image_1": [
+          "145",
+          0
+        ]
+      }
+    },
+    "129": {
+      "class_type": "RandomNoise",
+      "inputs": {
+        "noise_seed": 11270431
+      }
+    },
+    "126": {
+      "class_type": "BasicGuider",
+      "inputs": {
+        "model": [
+          "127",
+          0
+        ],
+        "conditioning": [
+          "131",
+          0
+        ]
+      }
+    },
+    "123": {
+      "class_type": "KSamplerSelect",
+      "inputs": {
+        "sampler_name": "res_multistep"
+      }
+    },
+    "124": {
+      "class_type": "BasicScheduler",
+      "inputs": {
+        "scheduler": "simple",
+        "steps": 8,
+        "denoise": 1,
+        "model": [
+          "127",
+          0
+        ]
+      }
+    },
+    "125": {
+      "class_type": "SamplerCustomAdvanced",
+      "inputs": {
+        "noise": [
+          "129",
+          0
+        ],
+        "guider": [
+          "126",
+          0
+        ],
+        "sampler": [
+          "123",
+          0
+        ],
+        "sigmas": [
+          "124",
+          0
+        ],
+        "latent_image": [
+          "207",
+          0
+        ]
+      }
+    },
+    "122": {
+      "class_type": "VAEDecode",
+      "inputs": {
+        "samples": [
+          "125",
+          0
+        ],
+        "vae": [
+          "119",
+          0
+        ]
+      }
+    },
+    "141": {
+      "class_type": "ClipProjApply",
+      "inputs": {
+        "projection": "mmh3-4b-ClipProj-v3.1.safetensors",
+        "clip": [
+          "128",
+          0
+        ]
+      }
+    },
+    "142": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "Kage_Moonridge_1080_20261128_Outpaint_A_source.png"
+      }
+    },
+    "143": {
+      "class_type": "SaveImage",
+      "inputs": {
+        "filename_prefix": "Kage_Moonridge_1080_20261128_Outpaint_A/frame",
+        "images": [
+          "122",
+          0
+        ]
+      }
+    },
+    "145": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "Kage_Moonridge_1080_20261128_Outpaint_A_identity.png"
+      }
+    },
+    "200": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "Kage_Moonridge_1080_20261128_Outpaint_A_padded.png"
+      }
+    },
+    "201": {
+      "class_type": "RepeatImageBatch",
+      "inputs": {
+        "image": [
+          "200",
+          0
+        ],
+        "amount": 5
+      }
+    },
+    "202": {
+      "class_type": "VAEEncode",
+      "inputs": {
+        "pixels": [
+          "201",
+          0
+        ],
+        "vae": [
+          "119",
+          0
+        ]
+      }
+    },
+    "203": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "Kage_Moonridge_1080_20261128_Outpaint_A_mask.png"
+      }
+    },
+    "204": {
+      "class_type": "ImageToMask",
+      "inputs": {
+        "image": [
+          "203",
+          0
+        ],
+        "channel": "red"
+      }
+    },
+    "205": {
+      "class_type": "SetLatentNoiseMask",
+      "inputs": {
+        "samples": [
+          "202",
+          0
+        ],
+        "mask": [
+          "204",
+          0
+        ]
+      }
+    },
+    "206": {
+      "class_type": "LTXVSeparateAVLatent",
+      "inputs": {
+        "av_latent": [
+          "131",
+          1
+        ]
+      }
+    },
+    "207": {
+      "class_type": "LTXVConcatAVLatent",
+      "inputs": {
+        "video_latent": [
+          "205",
+          0
+        ],
+        "audio_latent": [
+          "206",
+          1
+        ]
+      }
+    }
+  }
+}

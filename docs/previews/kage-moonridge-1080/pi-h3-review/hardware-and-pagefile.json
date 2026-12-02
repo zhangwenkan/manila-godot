@@ -1,0 +1,60 @@
+{
+  "computer": {
+    "Manufacturer": "MECHREVO",
+    "Model": "WUJIE14XA",
+    "TotalPhysicalMemory": 33599430656,
+    "AutomaticManagedPagefile": true
+  },
+  "memory": [
+    {
+      "Capacity": 17179869184,
+      "Speed": 5600,
+      "ConfiguredClockSpeed": 5600,
+      "DeviceLocator": "DIMM 0",
+      "PartNumber": "CT16G56C46S5.C8D    "
+    },
+    {
+      "Capacity": 17179869184,
+      "Speed": 5600,
+      "ConfiguredClockSpeed": 5600,
+      "DeviceLocator": "DIMM 0",
+      "PartNumber": "CT16G56C46S5.C8D    "
+    }
+  ],
+  "pagefile": [
+    {
+      "Name": "C:\\pagefile.sys",
+      "AllocatedBaseSize": 32768,
+      "CurrentUsage": 1054,
+      "PeakUsage": 1093
+    }
+  ],
+  "slots": [
+    {
+      "MemoryDevices": 2,
+      "MaxCapacity": 67108864,
+      "MaxCapacityEx": 67108864
+    }
+  ],
+  "disks": [
+    {
+      "FriendlyName": "CT1000P3PSSD8",
+      "MediaType": "SSD",
+      "Size": 1000204886016,
+      "BusType": "NVMe"
+    },
+    {
+      "FriendlyName": "Generic STORAGE DEVICE",
+      "MediaType": "Unspecified",
+      "Size": 127865454592,
+      "BusType": "USB"
+    }
+  ],
+  "graphics": [
+    {
+      "Name": "AMD Radeon 780M Graphics",
+      "AdapterRAM": 536870912,
+      "DriverVersion": "32.0.11022.13003"
+    }
+  ]
+}

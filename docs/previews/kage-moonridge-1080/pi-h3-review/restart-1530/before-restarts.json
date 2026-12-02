@@ -1,0 +1,128 @@
+[
+  {
+    "Time": "2026-11-28T15:30:19.7334396+08:00",
+    "Provider": "Microsoft-Windows-Kernel-General",
+    "Id": 13,
+    "Message": "操作系统将在系统时间 ‎2026‎-‎11‎-‎28T07:30:19.733437400Z 关闭。"
+  },
+  {
+    "Time": "2026-11-28T15:30:19.5708610+08:00",
+    "Provider": "Microsoft-Windows-Kernel-Power",
+    "Id": 577,
+    "Message": "系统已准备好从 Active 启动的系统。 "
+  },
+  {
+    "Time": "2026-11-28T15:30:18.3874598+08:00",
+    "Provider": "Microsoft-Windows-Kernel-Power",
+    "Id": 109,
+    "Message": "内核电源管理器已启动关闭转换。\r\n\r\nAction： Power Action Reboot \r\n事件代码： 0x0 \r\n原因： Kernel API"
+  },
+  {
+    "Time": "2026-11-28T15:30:14.5228570+08:00",
+    "Provider": "Microsoft-Windows-HttpService",
+    "Id": 117,
+    "Message": "删除 URL 组0xFE00000A20000001。状态0x0。用户 S-1-5-19 \\Device\\HarddiskVolume3\\Windows\\System32\\svchost.exe0x4464可执行文件路径的进程 ID"
+  },
+  {
+    "Time": "2026-11-28T15:30:14.5227428+08:00",
+    "Provider": "Microsoft-Windows-HttpService",
+    "Id": 114,
+    "Message": "已从 URL 组(0xFE00000A20000001)中删除 URL (http://*:5357/709b5411-acf5-4fb5-b7dd-e1a7ca86f6e5/)。进程 ID 0x4464可执行文件路径\\Device\\HarddiskVolume3\\Windows\\System32\\svchost.exe，用户 S-1-5-19"
+  },
+  {
+    "Time": "2026-11-28T15:30:14.2108244+08:00",
+    "Provider": "Microsoft-Windows-WLAN-AutoConfig",
+    "Id": 4001,
+    "Message": "已成功停止 WLAN 自动配置服务。\r\n"
+  },
+  {
+    "Time": "2026-11-28T15:30:14.0794546+08:00",
+    "Provider": "Microsoft-Windows-WLAN-AutoConfig",
+    "Id": 10002,
+    "Message": "WLAN 扩展模块已停止。\r\n\r\n模块路径: C:\\Windows\\system32\\mtkihvx.dll\r\n"
+  },
+  {
+    "Time": "2026-11-28T15:30:13.4281130+08:00",
+    "Provider": "Microsoft-Windows-Dhcp-Client",
+    "Id": 50037,
+    "Message": "DHCPv4 客户端服务已停止。关机标记值为 1"
+  },
+  {
+    "Time": "2026-11-28T15:30:13.4281067+08:00",
+    "Provider": "Microsoft-Windows-Dhcp-Client",
+    "Id": 50106,
+    "Message": "DHCPv4 正在等待 DHCPv6 服务停止"
+  },
+  {
+    "Time": "2026-11-28T15:30:13.4264485+08:00",
+    "Provider": "Microsoft-Windows-DHCPv6-Client",
+    "Id": 51047,
+    "Message": "DHCPv6 客户端服务已停止。关闭标记值为 1"
+  },
+  {
+    "Time": "2026-11-28T15:30:13.4250380+08:00",
+    "Provider": "Microsoft-Windows-Dhcp-Client",
+    "Id": 50105,
+    "Message": "DHCPv4 客户端 ProcessDHCPRequestForever 收到 TERMINATE_EVENT"
+  },
+  {
+    "Time": "2026-11-28T15:30:13.4249322+08:00",
+    "Provider": "Microsoft-Windows-Dhcp-Client",
+    "Id": 50104,
+    "Message": "DHCPv4 客户端收到关闭通知"
+  },
+  {
+    "Time": "2026-11-28T15:30:13.4290244+08:00",
+    "Provider": "EventLog",
+    "Id": 6006,
+    "Message": "事件日志服务已停止。"
+  },
+  {
+    "Time": "2026-11-28T15:30:11.3499877+08:00",
+    "Provider": "Microsoft-Windows-Winlogon",
+    "Id": 7002,
+    "Message": "客户体验改善计划的用户注销通知"
+  },
+  {
+    "Time": "2026-11-28T15:30:11.3458659+08:00",
+    "Provider": "User32",
+    "Id": 1074,
+    "Message": "进程 C:\\Windows\\system32\\winlogon.exe (DERWYN) 由于以下原因已代表用户 NT AUTHORITY\\SYSTEM 启动计算机 DERWYN 的 重启: 没有找到这个原因的标题\r\n 原因代码: 0x500ff\r\n 关机类型: 重启\r\n 注释: "
+  },
+  {
+    "Time": "2026-11-28T15:30:10.4304569+08:00",
+    "Provider": "Microsoft-Windows-Kernel-General",
+    "Id": 16,
+    "Message": "已经清除配置单元 \\??\\D:\\360杀毒\\360safe\\ipc\\filecache\\FileCache.dat 中的访问历史记录，更新 0 个项并创建 0 个已修改的页面。"
+  },
+  {
+    "Time": "2026-11-28T15:30:10.0628416+08:00",
+    "Provider": "winsrvext",
+    "Id": 100,
+    "Message": "进程 D:\\搜狗输入法\\15.3.0.1781\\SogouCloud.exe 在 3015 毫秒后延迟系统关闭。"
+  },
+  {
+    "Time": "2026-11-28T15:30:06.7227758+08:00",
+    "Provider": "Microsoft-Windows-IsolatedUserMode",
+    "Id": 2,
+    "Message": "Secure Trustlet Id 0 and Pid 0 stopped with status STATUS_SUCCESS."
+  },
+  {
+    "Time": "2026-11-28T15:29:22.8263141+08:00",
+    "Provider": "Microsoft-Windows-IsolatedUserMode",
+    "Id": 2,
+    "Message": "Secure Trustlet Id 6 and Pid 5328 stopped with status STATUS_SUCCESS."
+  },
+  {
+    "Time": "2026-11-28T15:25:57.9196242+08:00",
+    "Provider": "Service Control Manager",
+    "Id": 7000,
+    "Message": "由于下列错误，360Safe HVM 服务启动失败: \r\n不支持该请求。"
+  },
+  {
+    "Time": "2026-11-28T15:25:57.9136250+08:00",
+    "Provider": "Service Control Manager",
+    "Id": 7000,
+    "Message": "由于下列错误，360Safe HVM 服务启动失败: \r\n不支持该请求。"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "state": "prepared_for_visual_review",
+  "pages": [
+    "F:\\\u9a6c\u5c3c\u62c9godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\upscale\\original-general-sequence\\all-frames-01.jpg",
+    "F:\\\u9a6c\u5c3c\u62c9godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\upscale\\original-general-sequence\\all-frames-02.jpg",
+    "F:\\\u9a6c\u5c3c\u62c9godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\upscale\\original-general-sequence\\all-frames-03.jpg",
+    "F:\\\u9a6c\u5c3c\u62c9godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\upscale\\original-general-sequence\\all-frames-04.jpg",
+    "F:\\\u9a6c\u5c3c\u62c9godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\upscale\\original-general-sequence\\all-frames-05.jpg",
+    "F:\\\u9a6c\u5c3c\u62c9godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\upscale\\original-general-sequence\\all-frames-06.jpg",
+    "F:\\\u9a6c\u5c3c\u62c9godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\upscale\\original-general-sequence\\all-frames-07.jpg",
+    "F:\\\u9a6c\u5c3c\u62c9godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\upscale\\original-general-sequence\\all-frames-08.jpg",
+    "F:\\\u9a6c\u5c3c\u62c9godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\upscale\\original-general-sequence\\late-detail-01.jpg",
+    "F:\\\u9a6c\u5c3c\u62c9godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\upscale\\original-general-sequence\\late-detail-02.jpg"
+  ],
+  "frames_covered": 120,
+  "fps": 24,
+  "limitations": [
+    "No high-resolution ground truth.",
+    "Contact sheets do not substitute for normal-speed playback.",
+    "No scalar score establishes sharpness or temporal stability."
+  ]
+}

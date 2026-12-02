@@ -1,0 +1,18 @@
+{
+  "state": "success",
+  "prompt_id": "911ecd90-4113-4afe-9316-c55b02831569",
+  "prefix": "Jack_ManilaSunset_496c03",
+  "source_sha256": "b900846ddfaebdc20443ef867da6f535e6358988ceb95eed6d16fa27399d5c59",
+  "submitted": "2026-11-26T21:11:19.988478+08:00",
+  "finished": "2026-11-26T21:51:11.728205+08:00",
+  "delivered_file": "Jack-夕阳街口.mp4",
+  "frames": 120,
+  "fps": 24,
+  "seconds": 5.0,
+  "dimensions": [
+    640,
+    480
+  ],
+  "audio_rms": 0.10394,
+  "output_sha256": "58dd57f5badcd5dc0c7e5375e48fb6491b43ac42083e3bbe2fba7882d650c182"
+}

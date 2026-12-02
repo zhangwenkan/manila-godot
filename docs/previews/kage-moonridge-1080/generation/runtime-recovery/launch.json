@@ -1,0 +1,26 @@
+{
+  "old_pid": 5684,
+  "new_pid": 13896,
+  "args": [
+    "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\python_embeded\\python.exe",
+    "-s",
+    "main.py",
+    "--offline",
+    "--listen",
+    "127.0.0.1",
+    "--port",
+    "8188",
+    "--disable-dynamic-vram",
+    "--disable-pinned-memory",
+    "--disable-async-offload",
+    "--use-pytorch-cross-attention",
+    "--bf16-text-enc",
+    "--reserve-vram",
+    "3.058612823486328",
+    "--disable-auto-launch",
+    "--fp16-vae",
+    "--cache-none"
+  ],
+  "changed_option": "--disable-async-offload",
+  "reason": "Previous process aborted inside wait_event/get_offload_stream after an OOM attempt; root cause unconfirmed."
+}

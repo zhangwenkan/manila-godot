@@ -1,0 +1,62 @@
+{
+  "Time": "2026-11-28T18:20:48.4835705+08:00",
+  "OperatingSystem": {
+    "LastBootUpTime": "2026-11-28T17:37:59.5+08:00",
+    "TotalVisibleMemorySize": 32811944,
+    "FreePhysicalMemory": 18314576,
+    "TotalVirtualMemorySize": 68463528,
+    "FreeVirtualMemory": 51015164
+  },
+  "CPU": [
+    {
+      "Name": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics     ",
+      "LoadPercentage": 3,
+      "NumberOfCores": 8,
+      "NumberOfLogicalProcessors": 16
+    }
+  ],
+  "Computer": {
+    "TotalPhysicalMemory": 33599430656,
+    "AutomaticManagedPagefile": false
+  },
+  "ComfyProcesses": [],
+  "Ports": [],
+  "Queues": [
+    {
+      "Port": 8188,
+      "Reachable": false,
+      "Queue": null,
+      "Error": "由于目标计算机积极拒绝，无法连接。 (127.0.0.1:8188)"
+    },
+    {
+      "Port": 8190,
+      "Reachable": false,
+      "Queue": null,
+      "Error": "由于目标计算机积极拒绝，无法连接。 (127.0.0.1:8190)"
+    }
+  ],
+  "Volumes": [
+    {
+      "Name": "C",
+      "Free": 45156171776,
+      "Used": 148139372544
+    },
+    {
+      "Name": "D",
+      "Free": 14156185600,
+      "Used": 325991378944
+    },
+    {
+      "Name": "E",
+      "Free": 44791730176,
+      "Used": 292052819968
+    },
+    {
+      "Name": "F",
+      "Free": 14112321536,
+      "Used": 114735644672
+    }
+  ],
+  "SystemModified": false,
+  "GenerationStarted": false
+}

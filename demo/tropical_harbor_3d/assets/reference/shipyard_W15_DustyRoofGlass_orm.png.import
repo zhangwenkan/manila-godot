@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://e3a3d21khpgr"
 path.s3tc="res://.godot/imported/shipyard_W15_DustyRoofGlass_orm.png-4afe7d8abba3f4618e18c6b20ea9058d.s3tc.ctex"
+path.etc2="res://.godot/imported/shipyard_W15_DustyRoofGlass_orm.png-4afe7d8abba3f4618e18c6b20ea9058d.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/shipyard_W15_DustyRoofGlass_orm.png"
-dest_files=["res://.godot/imported/shipyard_W15_DustyRoofGlass_orm.png-4afe7d8abba3f4618e18c6b20ea9058d.s3tc.ctex"]
+dest_files=["res://.godot/imported/shipyard_W15_DustyRoofGlass_orm.png-4afe7d8abba3f4618e18c6b20ea9058d.s3tc.ctex", "res://.godot/imported/shipyard_W15_DustyRoofGlass_orm.png-4afe7d8abba3f4618e18c6b20ea9058d.etc2.ctex"]
 
 [params]
 

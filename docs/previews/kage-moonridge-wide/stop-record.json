@@ -1,0 +1,43 @@
+{
+  "state": "paused_by_user",
+  "prompt_id": "733fcbd7-d994-4160-aca2-e09cc9553363",
+  "stop_confirmed": "2026-11-28T05:13:53+08:00",
+  "interrupted_at": "2026-11-28T05:10:56+08:00",
+  "execution_interrupted": {
+    "prompt_id": "733fcbd7-d994-4160-aca2-e09cc9553363",
+    "node_id": "149",
+    "node_type": "MiniMaxH3AddGuide",
+    "executed": [
+      "127",
+      "123",
+      "146",
+      "142",
+      "119",
+      "124",
+      "131",
+      "128",
+      "145",
+      "141",
+      "120"
+    ],
+    "timestamp": 1795813856668
+  },
+  "main_outputs": {},
+  "queue_running_ids": [],
+  "queue_pending_ids": [],
+  "user_feedback": "画面看起来不太对劲，先停，目标设定为1080p。",
+  "opening_reference_status": "rejected_do_not_reuse",
+  "delivery_target": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "frames": 120,
+    "seconds": 5
+  },
+  "planned_native_dimensions": [
+    2048,
+    1152
+  ],
+  "new_generation_submitted": false,
+  "native_1080_target_feasibility": "untested"
+}

@@ -1,0 +1,8 @@
+{
+  "status": "pending",
+  "sha256": "21d24eb8587b509effcbd02bfc0974f155315c5ca22eb5c3382b534513cb041c",
+  "actual_listening_reviewed": false,
+  "perceptual_audio_visual_sync_reviewed": false,
+  "technical_audio_checks_passed": true,
+  "note": "已核对完整音频解码、时长、采样数与电平，实际听音待完成。"
+}

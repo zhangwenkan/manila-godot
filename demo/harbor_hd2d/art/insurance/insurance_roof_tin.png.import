@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://o1he85qr4xys"
 path.s3tc="res://.godot/imported/insurance_roof_tin.png-b5d32d9c5a94f028ff111d238554486a.s3tc.ctex"
+path.etc2="res://.godot/imported/insurance_roof_tin.png-b5d32d9c5a94f028ff111d238554486a.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/harbor_hd2d/art/insurance/insurance_roof_tin.png"
-dest_files=["res://.godot/imported/insurance_roof_tin.png-b5d32d9c5a94f028ff111d238554486a.s3tc.ctex"]
+dest_files=["res://.godot/imported/insurance_roof_tin.png-b5d32d9c5a94f028ff111d238554486a.s3tc.ctex", "res://.godot/imported/insurance_roof_tin.png-b5d32d9c5a94f028ff111d238554486a.etc2.ctex"]
 
 [params]
 

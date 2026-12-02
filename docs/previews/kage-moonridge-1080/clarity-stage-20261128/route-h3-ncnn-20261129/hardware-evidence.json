@@ -1,0 +1,84 @@
+{
+  "observed_at": "2026-11-29T00:47:40.2028640+08:00",
+  "method": "Read-only Get-CimInstance Win32_Processor, Win32_OperatingSystem, Win32_VideoController, Win32_LogicalDisk plus Get-PhysicalDisk and Get-Partition. CIM required approved unsandboxed read. No inference or GPU probe.",
+  "cpu": {
+    "name": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics",
+    "physical_cores": 8,
+    "logical_processors": 16
+  },
+  "os": {
+    "caption": "Microsoft Windows 11 家庭版 中文版",
+    "last_boot_up_time": "2026-11-28T17:37:59.5+08:00"
+  },
+  "memory": {
+    "total_visible_kib": 32811944,
+    "free_physical_kib": 23033240,
+    "total_visible_gib": 31.291908264160156,
+    "free_physical_gib": 21.966209411621094,
+    "shared_gpu_memory_warning": "RAM and integrated GPU shared memory draw from the same physical pool; do not add them."
+  },
+  "gpu": {
+    "name": "AMD Radeon 780M Graphics",
+    "cim_adapter_ram_bytes": 536870912,
+    "driver_version": "32.0.11022.13003",
+    "driver_date": "2024-09-24T08:00:00+08:00",
+    "cim_adapter_ram_warning": "AdapterRAM is not total usable Vulkan or ROCm shared-memory capacity.",
+    "historical_rocm_probe": {
+      "source": "E:/AI/minimax-h3-minimal/deployment/backend-probe.json",
+      "device_total_gib": 12.234451293945312,
+      "architecture": "gfx1103",
+      "backend": "ROCm",
+      "torch_version": "2.13.0+rocm10.0.0",
+      "hip_version": "7.15.26333",
+      "not_rerun": true
+    }
+  },
+  "physical_disks": [
+    {
+      "device_id": 0,
+      "friendly_name": "CT1000P3PSSD8",
+      "media_type": "SSD",
+      "bus_type": "NVMe",
+      "size_bytes": 1000204886016,
+      "health_status": "Healthy"
+    }
+  ],
+  "volumes": [
+    {
+      "drive": "C:",
+      "bytes": 193295544320,
+      "free_bytes": 44263403520,
+      "size_gib": 180.02050399780273,
+      "free_gib": 41.223506927490234,
+      "disk_number": 0
+    },
+    {
+      "drive": "D:",
+      "bytes": 340147564544,
+      "free_bytes": 14153965568,
+      "size_gib": 316.78710556030273,
+      "free_gib": 13.181907653808594,
+      "disk_number": 0
+    },
+    {
+      "drive": "E:",
+      "bytes": 336844550144,
+      "free_bytes": 44791730176,
+      "size_gib": 313.71093368530273,
+      "free_gib": 41.71554946899414,
+      "disk_number": 0
+    },
+    {
+      "drive": "F:",
+      "bytes": 128847966208,
+      "free_bytes": 12598595584,
+      "size_gib": 119.99901962280273,
+      "free_gib": 11.733356475830078,
+      "disk_number": 0
+    }
+  ],
+  "all_volume_free_gib": 107.85432052612305,
+  "storage_conclusion": "Only one physical NVMe SSD is reported. C/D/E/F are partitions of disk 0, not independent SSDs. Maximum single-volume free space is about 41.716 GiB. No separate large empty disk is present in this inventory.",
+  "write_scope": "Only this report directory. No installation, download of model weights, system configuration changes, or generation."
+}
+

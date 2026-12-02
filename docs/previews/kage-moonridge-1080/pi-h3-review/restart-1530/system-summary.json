@@ -1,0 +1,25 @@
+{
+  "Collected": "2026-11-28T15:34:50.8989730+08:00",
+  "LastBoot": "2026-11-28T15:30:41.5000000+08:00",
+  "FreeMemoryKiB": 19296668,
+  "PythonProcesses": [
+    {
+      "ProcessId": 10964,
+      "CommandLine": "\"C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\python.exe\"  \"C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\mcp-for-blender.exe\" "
+    },
+    {
+      "ProcessId": 15700,
+      "CommandLine": "\"C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\python\\python.exe\" \"C:\\Users\\derwyn king\\AppData\\Local\\ManilaBlenderMCP\\venv\\Scripts\\mcp-for-blender.exe\" "
+    }
+  ],
+  "Dumps": [],
+  "Pagefile": [
+    {
+      "Name": "C:\\pagefile.sys",
+      "AllocatedBaseSize": 32768,
+      "CurrentUsage": 0,
+      "PeakUsage": 0
+    }
+  ],
+  "EventCount": 22
+}

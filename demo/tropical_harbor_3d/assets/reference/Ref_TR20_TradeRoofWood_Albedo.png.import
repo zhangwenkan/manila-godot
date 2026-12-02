@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bb6sdskblokpe"
 path.s3tc="res://.godot/imported/Ref_TR20_TradeRoofWood_Albedo.png-c6e3f13d0894e19f9d71a6b45b4b553b.s3tc.ctex"
+path.etc2="res://.godot/imported/Ref_TR20_TradeRoofWood_Albedo.png-c6e3f13d0894e19f9d71a6b45b4b553b.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/Ref_TR20_TradeRoofWood_Albedo.png"
-dest_files=["res://.godot/imported/Ref_TR20_TradeRoofWood_Albedo.png-c6e3f13d0894e19f9d71a6b45b4b553b.s3tc.ctex"]
+dest_files=["res://.godot/imported/Ref_TR20_TradeRoofWood_Albedo.png-c6e3f13d0894e19f9d71a6b45b4b553b.s3tc.ctex", "res://.godot/imported/Ref_TR20_TradeRoofWood_Albedo.png-c6e3f13d0894e19f9d71a6b45b4b553b.etc2.ctex"]
 
 [params]
 

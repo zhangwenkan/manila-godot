@@ -1,0 +1,30 @@
+{
+  "source_image": "C:\\Users\\derwyn king\\Downloads\\eb628131-f7fa-4218-9525-4183256d1428.png",
+  "source_sha256": "6b695563141c025dd31aeb5aca591e9125c7515d3a2add3e4a114d9528f9d20c",
+  "source_size": [
+    1448,
+    1086
+  ],
+  "opening_crop": [
+    0,
+    0,
+    1448,
+    1086
+  ],
+  "portrait_crop": [
+    0,
+    0,
+    1120,
+    840
+  ],
+  "identity_crop": [
+    628,
+    155,
+    891,
+    418
+  ],
+  "theme": "#D8A9B6",
+  "source_cleanup": "Only the white viewer chevron on the background was inpainted using source-cleanup-mask.png.",
+  "clean_reference_sha256": "fc2df5202e277bc6aee5cdfa5dc4632b8df509880cf3d0cc6c84a1f99904acc0",
+  "portrait_preparation": "Original subject pixels retained with GrabCut matte; original background separately blurred and graded to dusty rose."
+}

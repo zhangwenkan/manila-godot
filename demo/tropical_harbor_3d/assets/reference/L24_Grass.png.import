@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://d2jhi2q21gupu"
 path.s3tc="res://.godot/imported/L24_Grass.png-0a53d8363e0c9e66996a60544de0ab55.s3tc.ctex"
+path.etc2="res://.godot/imported/L24_Grass.png-0a53d8363e0c9e66996a60544de0ab55.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/L24_Grass.png"
-dest_files=["res://.godot/imported/L24_Grass.png-0a53d8363e0c9e66996a60544de0ab55.s3tc.ctex"]
+dest_files=["res://.godot/imported/L24_Grass.png-0a53d8363e0c9e66996a60544de0ab55.s3tc.ctex", "res://.godot/imported/L24_Grass.png-0a53d8363e0c9e66996a60544de0ab55.etc2.ctex"]
 
 [params]
 

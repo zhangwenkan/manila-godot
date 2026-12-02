@@ -1,0 +1,6 @@
+{
+  "Time": "2026-11-28T13:23:51.9806564+08:00",
+  "Provider": "Windows Error Reporting",
+  "Id": 1001,
+  "Message": "故障存储段 LKD_0x141_Tdr:6_IMAGE_amdkmdag.sys，类型 0\r\n事件名称: LiveKernelEvent\r\n响应: 不可用\r\nCab ID: 5dada569-8eec-4547-b36a-2d8babe83273\r\n\r\n问题签名:\r\nP1: 141\r\nP2: aaaaaaaaaaaaaaaa\r\nP3: aaaaaaaaaaaaaaaa\r\nP4: aaaaaaaaaaaaaaaa\r\nP5: aaaaaaaaaaaaaaaa\r\nP6: 10_0_26300\r\nP7: 0_0\r\nP8: 768_1\r\nP9: \r\nP10: \r\n\r\n附加文件:\r\n\\\\?\\C:\\Windows\\LiveKernelReports\\WATCHDOG\\WATCHDOG-20261128-0746.dmp\r\n\\\\?\\C:\\Windows\\SystemTemp\\WER-59388953-0.sysdata.xml\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.df4daea8-e5fb-446d-a868-cb2f600cae01.tmp.xml\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.8f7fb003-324c-466a-a3e5-a9935c192558.tmp.WERInternalMetadata.xml\r\n\\\\?\\C:\\Windows\\SystemTemp\\WER.f65ffeea-a285-475c-b149-3fe96fb0f838.tmp.WERDataCollectionStatus.txt\r\n\r\n可在此处获取这些文件:\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\ReportArchive\\Kernel_141_ebede1e047c51701ab8703019792016fa93f753_00000000_cab_e29cf048-1ff8-42ef-8ed5-f6af2674bd59\r\n\r\n分析符号: \r\n重新检查解决方案: 0\r\n报告 ID: e29cf048-1ff8-42ef-8ed5-f6af2674bd59\r\n报告状态: 268451844\r\n哈希存储段: \r\nCab GUID: 0"
+}

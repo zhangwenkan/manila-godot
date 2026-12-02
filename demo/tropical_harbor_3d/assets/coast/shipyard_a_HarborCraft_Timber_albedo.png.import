@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://6nagectr50vx"
 path.s3tc="res://.godot/imported/shipyard_a_HarborCraft_Timber_albedo.png-ada05cd1eca35a6af3e42cff77da449f.s3tc.ctex"
+path.etc2="res://.godot/imported/shipyard_a_HarborCraft_Timber_albedo.png-ada05cd1eca35a6af3e42cff77da449f.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/coast/shipyard_a_HarborCraft_Timber_albedo.png"
-dest_files=["res://.godot/imported/shipyard_a_HarborCraft_Timber_albedo.png-ada05cd1eca35a6af3e42cff77da449f.s3tc.ctex"]
+dest_files=["res://.godot/imported/shipyard_a_HarborCraft_Timber_albedo.png-ada05cd1eca35a6af3e42cff77da449f.s3tc.ctex", "res://.godot/imported/shipyard_a_HarborCraft_Timber_albedo.png-ada05cd1eca35a6af3e42cff77da449f.etc2.ctex"]
 
 [params]
 

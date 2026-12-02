@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://hyb2ev8roejw"
 path.s3tc="res://.godot/imported/cargo_port_Ref_D19_TR20_HullRed_Roughness.png-d48b0e29b56a20a2410513943a247c63.s3tc.ctex"
+path.etc2="res://.godot/imported/cargo_port_Ref_D19_TR20_HullRed_Roughness.png-d48b0e29b56a20a2410513943a247c63.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/cargo_port_Ref_D19_TR20_HullRed_Roughness.png"
-dest_files=["res://.godot/imported/cargo_port_Ref_D19_TR20_HullRed_Roughness.png-d48b0e29b56a20a2410513943a247c63.s3tc.ctex"]
+dest_files=["res://.godot/imported/cargo_port_Ref_D19_TR20_HullRed_Roughness.png-d48b0e29b56a20a2410513943a247c63.s3tc.ctex", "res://.godot/imported/cargo_port_Ref_D19_TR20_HullRed_Roughness.png-d48b0e29b56a20a2410513943a247c63.etc2.ctex"]
 
 [params]
 

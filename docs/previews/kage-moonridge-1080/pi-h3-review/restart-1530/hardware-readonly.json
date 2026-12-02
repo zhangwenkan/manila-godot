@@ -1,0 +1,63 @@
+{
+  "Collected": "2026-11-28T15:37:10.8616099+08:00",
+  "Disks": [
+    {
+      "Number": 0,
+      "FriendlyName": "CT1000P3PSSD8",
+      "BusType": "NVMe",
+      "HealthStatus": "Healthy",
+      "OperationalStatus": "Online",
+      "Size": 1000204886016
+    }
+  ],
+  "Partitions": [
+    {
+      "DiskNumber": 0,
+      "PartitionNumber": 3,
+      "DriveLetter": "C",
+      "Size": 193295548416
+    },
+    {
+      "DiskNumber": 0,
+      "PartitionNumber": 4,
+      "DriveLetter": "F",
+      "Size": 128847970304
+    },
+    {
+      "DiskNumber": 0,
+      "PartitionNumber": 5,
+      "DriveLetter": "D",
+      "Size": 340147568640
+    },
+    {
+      "DiskNumber": 0,
+      "PartitionNumber": 6,
+      "DriveLetter": "E",
+      "Size": 336844554240
+    }
+  ],
+  "Reliability": [
+    {
+      "Name": "CT1000P3PSSD8",
+      "Health": {
+        "Error": "无法从客户端中访问 CIM 资源。"
+      }
+    }
+  ],
+  "CrashControl": {
+    "CrashDumpEnabled": 2,
+    "AutoReboot": 0,
+    "LogEvent": 1,
+    "DumpFile": "C:\\Windows\\MEMORY.DMP",
+    "MinidumpDir": "C:\\Windows\\Minidump"
+  },
+  "Bios": {
+    "Manufacturer": "American Megatrends International, LLC.",
+    "SMBIOSBIOSVersion": "N.1.14MRO17",
+    "ReleaseDate": "2024-12-02T08:00:00+08:00"
+  },
+  "Battery": {
+    "BatteryStatus": 2,
+    "EstimatedChargeRemaining": 100
+  }
+}

@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dg6nvsttmr76r"
 path.s3tc="res://.godot/imported/shipyard_SP13_ForgedEdgeIron_orm_51.png-ab3690ec56443429f2d8d5399261f50e.s3tc.ctex"
+path.etc2="res://.godot/imported/shipyard_SP13_ForgedEdgeIron_orm_51.png-ab3690ec56443429f2d8d5399261f50e.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/shipyard_SP13_ForgedEdgeIron_orm_51.png"
-dest_files=["res://.godot/imported/shipyard_SP13_ForgedEdgeIron_orm_51.png-ab3690ec56443429f2d8d5399261f50e.s3tc.ctex"]
+dest_files=["res://.godot/imported/shipyard_SP13_ForgedEdgeIron_orm_51.png-ab3690ec56443429f2d8d5399261f50e.s3tc.ctex", "res://.godot/imported/shipyard_SP13_ForgedEdgeIron_orm_51.png-ab3690ec56443429f2d8d5399261f50e.etc2.ctex"]
 
 [params]
 

@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://uts21qmfl064"
 path.bptc="res://.godot/imported/shipyard_combined_SP13_CompactedAccess_normal.png-12a19b170075c1001d97b55531b12066.bptc.ctex"
+path.astc="res://.godot/imported/shipyard_combined_SP13_CompactedAccess_normal.png-12a19b170075c1001d97b55531b12066.astc.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/coast/shipyard_combined_SP13_CompactedAccess_normal.png"
-dest_files=["res://.godot/imported/shipyard_combined_SP13_CompactedAccess_normal.png-12a19b170075c1001d97b55531b12066.bptc.ctex"]
+dest_files=["res://.godot/imported/shipyard_combined_SP13_CompactedAccess_normal.png-12a19b170075c1001d97b55531b12066.bptc.ctex", "res://.godot/imported/shipyard_combined_SP13_CompactedAccess_normal.png-12a19b170075c1001d97b55531b12066.astc.ctex"]
 
 [params]
 

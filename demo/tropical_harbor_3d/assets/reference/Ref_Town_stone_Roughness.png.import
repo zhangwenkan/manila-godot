@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://c0pin6j51rfw3"
 path.s3tc="res://.godot/imported/Ref_Town_stone_Roughness.png-a60c2f4250c0db4a7caf2731b5eb57a3.s3tc.ctex"
+path.etc2="res://.godot/imported/Ref_Town_stone_Roughness.png-a60c2f4250c0db4a7caf2731b5eb57a3.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/Ref_Town_stone_Roughness.png"
-dest_files=["res://.godot/imported/Ref_Town_stone_Roughness.png-a60c2f4250c0db4a7caf2731b5eb57a3.s3tc.ctex"]
+dest_files=["res://.godot/imported/Ref_Town_stone_Roughness.png-a60c2f4250c0db4a7caf2731b5eb57a3.s3tc.ctex", "res://.godot/imported/Ref_Town_stone_Roughness.png-a60c2f4250c0db4a7caf2731b5eb57a3.etc2.ctex"]
 
 [params]
 

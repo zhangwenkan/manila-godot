@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://clfvkowv87p41"
 path.s3tc="res://.godot/imported/shipyard_B15_CoursedStone_3_albedo.png-eab7d51bb06dfd4fa4e91d458444097e.s3tc.ctex"
+path.etc2="res://.godot/imported/shipyard_B15_CoursedStone_3_albedo.png-eab7d51bb06dfd4fa4e91d458444097e.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/shipyard_B15_CoursedStone_3_albedo.png"
-dest_files=["res://.godot/imported/shipyard_B15_CoursedStone_3_albedo.png-eab7d51bb06dfd4fa4e91d458444097e.s3tc.ctex"]
+dest_files=["res://.godot/imported/shipyard_B15_CoursedStone_3_albedo.png-eab7d51bb06dfd4fa4e91d458444097e.s3tc.ctex", "res://.godot/imported/shipyard_B15_CoursedStone_3_albedo.png-eab7d51bb06dfd4fa4e91d458444097e.etc2.ctex"]
 
 [params]
 

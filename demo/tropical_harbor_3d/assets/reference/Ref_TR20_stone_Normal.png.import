@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bqwdddue36yla"
 path.s3tc="res://.godot/imported/Ref_TR20_stone_Normal.png-55c859f551a8f5a4fc98e27e33ffc95e.s3tc.ctex"
+path.etc2="res://.godot/imported/Ref_TR20_stone_Normal.png-55c859f551a8f5a4fc98e27e33ffc95e.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/Ref_TR20_stone_Normal.png"
-dest_files=["res://.godot/imported/Ref_TR20_stone_Normal.png-55c859f551a8f5a4fc98e27e33ffc95e.s3tc.ctex"]
+dest_files=["res://.godot/imported/Ref_TR20_stone_Normal.png-55c859f551a8f5a4fc98e27e33ffc95e.s3tc.ctex", "res://.godot/imported/Ref_TR20_stone_Normal.png-55c859f551a8f5a4fc98e27e33ffc95e.etc2.ctex"]
 
 [params]
 

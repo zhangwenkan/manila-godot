@@ -1,0 +1,52 @@
+{
+  "status": "passed",
+  "cases": [
+    {
+      "case": "wrapper-valid",
+      "passed": true
+    },
+    {
+      "case": "single-valid-existing-identical",
+      "passed": true
+    },
+    {
+      "case": "failed-history",
+      "rejected": "Sampling must have completed with status_str=success"
+    },
+    {
+      "case": "incomplete-history",
+      "rejected": "Sampling must have completed with status_str=success"
+    },
+    {
+      "case": "ambiguous-wrapper",
+      "rejected": "History wrapper must contain exactly one record, or supply --prompt-id"
+    },
+    {
+      "case": "path-traversal",
+      "rejected": "Unsafe video subfolder"
+    },
+    {
+      "case": "wrong-shape",
+      "rejected": "video shape differs from (1, 24, 37, 24, 40)"
+    },
+    {
+      "case": "wrong-tail-guide",
+      "rejected": "Closing guide is not frame 119"
+    },
+    {
+      "case": "nonfinite",
+      "rejected": "video contains NaN or Infinity"
+    },
+    {
+      "case": "integer-dtype",
+      "rejected": "Unsupported video dtype torch.int32"
+    },
+    {
+      "case": "different-hash-name-collision",
+      "rejected": "Input collision: F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\compatibility-audit\\staging-selftest-20261128-191213-177292\\runtime\\input\\Kage_Clarity_640x384_video_7642193692c8a063.latent"
+    }
+  ],
+  "case_count": 11,
+  "scope": "Synthetic CPU staging fixtures only, no real history/output staging, server, GPU, model or submission",
+  "fixture_root": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\compatibility-audit\\staging-selftest-20261128-191213-177292"
+}

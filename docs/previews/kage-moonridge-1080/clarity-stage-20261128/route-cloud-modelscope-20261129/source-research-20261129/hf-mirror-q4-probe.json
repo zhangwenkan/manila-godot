@@ -1,0 +1,87 @@
+{
+  "checked_at_utc": "2026-11-28T20:22:18.051509+00:00",
+  "third_party_mirror": true,
+  "initial_url": "https://hf-mirror.com/ChrisColeTech/minimax-h3-turbo-GGUF/resolve/490f6dca88bd4ee9aac76a0055e5ee5793a18237/split/diffusion_models/minimax_h3_fl2va_turbo_Q4_K_M.gguf",
+  "expected_size": 11388228544,
+  "expected_original_sha256": "bda3ab221a917b5b6e7ec82011438cf6ed2d1e7ea579cf4f69297c7e3eaa2ba2",
+  "full_file_hash_verified": false,
+  "credentials_used": false,
+  "proxy_environment_used": false,
+  "attempts": [
+    {
+      "method": "HEAD",
+      "requested_range": null,
+      "model_body_bytes_read": 0,
+      "status": 200,
+      "content_length": "11388228544",
+      "content_range": null,
+      "content_type": "application/octet-stream",
+      "content_encoding": null,
+      "etag": "\"2622429309874b474dbe04f6506f55099f14be6e1b754a1efdc3e896864dca55\"",
+      "final_url_without_query": {
+        "scheme": "https",
+        "host": "us.aws.cdn.hf.co",
+        "path": "/xet-bridge-us/6a7b3388f5a19db56e3bfdb8/2622429309874b474dbe04f6506f55099f14be6e1b754a1efdc3e896864dca55"
+      },
+      "redirects": [
+        {
+          "status": 308,
+          "url_without_query": {
+            "scheme": "https",
+            "host": "hf-mirror.com",
+            "path": "/ChrisColeTech/minimax-h3-turbo-GGUF/resolve/490f6dca88bd4ee9aac76a0055e5ee5793a18237/split/diffusion_models/minimax_h3_fl2va_turbo_Q4_K_M.gguf"
+          }
+        },
+        {
+          "status": 302,
+          "url_without_query": {
+            "scheme": "https",
+            "host": "huggingface.co",
+            "path": "/ChrisColeTech/minimax-h3-turbo-GGUF/resolve/490f6dca88bd4ee9aac76a0055e5ee5793a18237/split/diffusion_models/minimax_h3_fl2va_turbo_Q4_K_M.gguf"
+          }
+        }
+      ],
+      "elapsed_seconds": 2.496
+    },
+    {
+      "method": "GET",
+      "requested_range": "bytes=0-15",
+      "model_body_bytes_read": 16,
+      "status": 206,
+      "content_length": "16",
+      "content_range": "bytes 0-15/11388228544",
+      "content_type": "application/octet-stream",
+      "content_encoding": null,
+      "etag": "\"2622429309874b474dbe04f6506f55099f14be6e1b754a1efdc3e896864dca55\"",
+      "final_url_without_query": {
+        "scheme": "https",
+        "host": "us.aws.cdn.hf.co",
+        "path": "/xet-bridge-us/6a7b3388f5a19db56e3bfdb8/2622429309874b474dbe04f6506f55099f14be6e1b754a1efdc3e896864dca55"
+      },
+      "redirects": [
+        {
+          "status": 308,
+          "url_without_query": {
+            "scheme": "https",
+            "host": "hf-mirror.com",
+            "path": "/ChrisColeTech/minimax-h3-turbo-GGUF/resolve/490f6dca88bd4ee9aac76a0055e5ee5793a18237/split/diffusion_models/minimax_h3_fl2va_turbo_Q4_K_M.gguf"
+          }
+        },
+        {
+          "status": 302,
+          "url_without_query": {
+            "scheme": "https",
+            "host": "huggingface.co",
+            "path": "/ChrisColeTech/minimax-h3-turbo-GGUF/resolve/490f6dca88bd4ee9aac76a0055e5ee5793a18237/split/diffusion_models/minimax_h3_fl2va_turbo_Q4_K_M.gguf"
+          }
+        }
+      ],
+      "prefix_hex": "4747554603000000aa02000000000000",
+      "gguf_magic": true,
+      "bounded_range_probe_passed": true,
+      "elapsed_seconds": 1.557
+    }
+  ],
+  "model_body_bytes_read_total": 16,
+  "usable_bounded_probe": true
+}

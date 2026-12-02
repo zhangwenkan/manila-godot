@@ -1,0 +1,107 @@
+{
+  "observed_at": "2026-11-29T15:44:20.0732681+08:00",
+  "models": [
+    {
+      "path": "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\models\\unet\\minimax_h3_fl2va_turbo_Q4_K_M.gguf",
+      "exists": true,
+      "bytes": 11388228544,
+      "expected_bytes": 11388228544,
+      "size_matches": true,
+      "expected_sha256": "bda3ab221a917b5b6e7ec82011438cf6ed2d1e7ea579cf4f69297c7e3eaa2ba2",
+      "sha256_recomputed": false
+    },
+    {
+      "path": "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\models\\vae\\minimax_h3_video_vae_int8_convrot.safetensors",
+      "exists": true,
+      "bytes": 2811065184,
+      "expected_bytes": 2811065184,
+      "size_matches": true,
+      "expected_sha256": "52a2c8c73583c86e4f41cdcce3a6ad0ea562987bc0bf3d60a0cef5f5c8e60c0e",
+      "sha256_recomputed": false
+    },
+    {
+      "path": "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\models\\vae\\minimax_h3_audio_vae_fp32.safetensors",
+      "exists": true,
+      "bytes": 605254808,
+      "expected_bytes": 605254808,
+      "size_matches": true,
+      "expected_sha256": "8e505d95dd1561d47abd43d4238fd40d9bb1ae9e147ed0a4cba778d76ae4db48",
+      "sha256_recomputed": false
+    },
+    {
+      "path": "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\models\\text_encoders\\qwen3vl_4b_int8_convrot.safetensors",
+      "exists": true,
+      "bytes": 4858559240,
+      "expected_bytes": 4858559240,
+      "size_matches": true,
+      "expected_sha256": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+      "sha256_recomputed": false
+    },
+    {
+      "path": "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\models\\clip_projections\\mmh3-4b-ClipProj-v3.1.safetensors",
+      "exists": true,
+      "bytes": 26256128,
+      "expected_bytes": 26256128,
+      "size_matches": true,
+      "expected_sha256": "0184e5c8d666a131962506d21949c2d8a8c6f33445b7b5e347e9a7e0a5baa819",
+      "sha256_recomputed": false
+    }
+  ],
+  "dependencies": [
+    {
+      "path": "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\python_embeded\\python.exe",
+      "exists": true
+    },
+    {
+      "path": "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\main.py",
+      "exists": true
+    },
+    {
+      "path": "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\custom_nodes\\ComfyUI-ClipProj",
+      "exists": true
+    },
+    {
+      "path": "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\custom_nodes\\ComfyUI-GGUF-Loader",
+      "exists": true
+    },
+    {
+      "path": ".godot/clarity-lab/runtime/custom_nodes/clarity_h3_cache/__init__.py",
+      "exists": true
+    },
+    {
+      "path": ".godot/clarity-lab/runtime/custom_nodes/clarity_h3_cache/cache_format.py",
+      "exists": true
+    },
+    {
+      "path": ".godot/clarity-lab/main720_candidate.py",
+      "exists": true
+    },
+    {
+      "path": ".godot/clarity-lab/runtime/extra_model_paths.yaml",
+      "exists": true
+    }
+  ],
+  "reference_files": [
+    {
+      "role": "opening C zero-based frame24",
+      "path": "docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\Kage_MainF_20261128_1280x736_F124_opening.png",
+      "exists": true,
+      "expected_sha256": "d0cb434bb0129a0f337b9af8694a5bd8ebee49162cd02e37d36bd68ad3c6b573",
+      "actual_sha256": "d0cb434bb0129a0f337b9af8694a5bd8ebee49162cd02e37d36bd68ad3c6b573"
+    },
+    {
+      "role": "identity",
+      "path": "docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\Kage_MainF_20261128_1280x736_F124_identity.png",
+      "exists": true,
+      "expected_sha256": "43236a54aef60a3b1f23412b06ef544e9174b456ae9726f544ebacce7f5a75d5",
+      "actual_sha256": "43236a54aef60a3b1f23412b06ef544e9174b456ae9726f544ebacce7f5a75d5"
+    },
+    {
+      "role": "closing guide119",
+      "path": "docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\Kage_MainF_20261128_1280x736_F124_closing.png",
+      "exists": true,
+      "expected_sha256": "f81d8a183386f51461cf7d7de5d4ac923b5cd813bf8340f86d67a8560347b079",
+      "actual_sha256": "f81d8a183386f51461cf7d7de5d4ac923b5cd813bf8340f86d67a8560347b079"
+    }
+  ]
+}

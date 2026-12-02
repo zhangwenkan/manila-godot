@@ -1,0 +1,117 @@
+{
+  "Samples": [
+    {
+      "Time": "2026-11-28T19:29:45.1635231+08:00",
+      "TotalGiB": 31.292,
+      "AvailableGiB": 22.966,
+      "UsedGiB": 8.326,
+      "CommitGiB": 14.217,
+      "CommitLimitGiB": 65.292,
+      "CommitHeadroomGiB": 51.075
+    },
+    {
+      "Time": "2026-11-28T19:29:48.6870873+08:00",
+      "TotalGiB": 31.292,
+      "AvailableGiB": 23.14,
+      "UsedGiB": 8.152,
+      "CommitGiB": 13.974,
+      "CommitLimitGiB": 65.292,
+      "CommitHeadroomGiB": 51.318
+    },
+    {
+      "Time": "2026-11-28T19:29:52.1856769+08:00",
+      "TotalGiB": 31.292,
+      "AvailableGiB": 23.191,
+      "UsedGiB": 8.101,
+      "CommitGiB": 13.919,
+      "CommitLimitGiB": 65.292,
+      "CommitHeadroomGiB": 51.373
+    }
+  ],
+  "RemainingTargets": [
+    {
+      "Name": "wallpaper32.exe",
+      "ProcessId": 15004,
+      "CreationDate": "2026-11-28T17:38:34.812614+08:00",
+      "ExecutablePath": "D:\\Wallpaper Engine\\wallpaper32.exe",
+      "WorkingSetSize": 18124800
+    }
+  ],
+  "TopProcesses": [
+    {
+      "ProcessName": "ChatGPT",
+      "Id": 17848,
+      "WorkingSetGiB": 0.506
+    },
+    {
+      "ProcessName": "ChatGPT",
+      "Id": 8952,
+      "WorkingSetGiB": 0.474
+    },
+    {
+      "ProcessName": "ChatGPT",
+      "Id": 12868,
+      "WorkingSetGiB": 0.377
+    },
+    {
+      "ProcessName": "explorer",
+      "Id": 7692,
+      "WorkingSetGiB": 0.238
+    },
+    {
+      "ProcessName": "SystemSettings",
+      "Id": 17156,
+      "WorkingSetGiB": 0.18
+    },
+    {
+      "ProcessName": "codex",
+      "Id": 15284,
+      "WorkingSetGiB": 0.168
+    },
+    {
+      "ProcessName": "ChatGPT",
+      "Id": 11608,
+      "WorkingSetGiB": 0.127
+    },
+    {
+      "ProcessName": "StartMenuExperienceHost",
+      "Id": 9584,
+      "WorkingSetGiB": 0.126
+    },
+    {
+      "ProcessName": "dwm",
+      "Id": 1900,
+      "WorkingSetGiB": 0.115
+    },
+    {
+      "ProcessName": "pwsh",
+      "Id": 17744,
+      "WorkingSetGiB": 0.108
+    },
+    {
+      "ProcessName": "Secure System",
+      "Id": 236,
+      "WorkingSetGiB": 0.107
+    },
+    {
+      "ProcessName": "ApplicationFrameHost",
+      "Id": 13540,
+      "WorkingSetGiB": 0.107
+    }
+  ],
+  "Disks": [
+    {
+      "DeviceID": "C:",
+      "FreeGiB": 41.734
+    },
+    {
+      "DeviceID": "D:",
+      "FreeGiB": 13.191
+    },
+    {
+      "DeviceID": "F:",
+      "FreeGiB": 12.335
+    }
+  ],
+  "Listeners": []
+}

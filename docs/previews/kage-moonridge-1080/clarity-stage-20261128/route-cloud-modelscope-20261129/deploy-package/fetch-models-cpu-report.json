@@ -1,0 +1,15 @@
+{
+  "time": "2026-11-29T02:35:02.893728+08:00",
+  "tests_run": 34,
+  "success": true,
+  "failures": [],
+  "errors": [],
+  "network": "mock HTTP only, no sockets or downloads",
+  "gpu_used": false,
+  "files": {
+    "fetch_models.py": "c3ee3f640d86229ad2e1cbd58dd6bd09022a84480272aae54eaaf8ce4c312f08",
+    "models.json": "608d00cc78cf7026e40bd3c6c3c90988252a02305958f0fc5f381908571c9ad4",
+    "test_fetch_models.py": "44b1bf6e2d3322e34c97b85cc611ca2370d95fbc7dea2532dd201cb8a9a2d23e",
+    "FETCH_MODELS.md": "a1dd98bf9822626655421d9fb5e74a3ddc00339131ad216ada679d3c208c90ac"
+  }
+}

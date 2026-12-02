@@ -1,0 +1,20 @@
+{
+  "validation": "static graph/config/source-preservation checks only; no inference or live API validation",
+  "sources_unchanged": {
+    "F:\\马尼拉godot\\manila-godot\\.godot\\kage-moonridge\\graph.json": "89b6b66b93d04619cd92e1368abd8bb1ed96e884107f7b25412fb74b2a8c322d",
+    "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\generation\\opening.png": "bdf0d55316b543feb80d6ad8e9b7fc0d135ffd45e7226f49d9559fd89a112c3c",
+    "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\generation\\closing.png": "937d7f2e9201e1e26123b07697d10e7c595e3d217b97ba2e540cc9e850294a7f",
+    "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\generation\\identity.png": "43236a54aef60a3b1f23412b06ef544e9174b456ae9726f544ebacce7f5a75d5"
+  },
+  "candidate_count": 2,
+  "all_32_step_dimensions": true,
+  "all_source_frames": 124,
+  "all_tail_guides": 119,
+  "latent_storage": "SeparateAVLatent -> SaveLatent(video) + SaveLatent(audio)",
+  "official_source_files": {
+    "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\nodes.py": "4cfd9be3754f9dc25213febdf96b690d6e32007c2e539d37e799d82226d758c5",
+    "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\comfy_extras\\nodes_lt.py": "09ddb30d42244d64ae72e9c64261d1a6b4c512afe0570372222c43dbebd64243",
+    "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\comfy_extras\\nodes_minimax_h3.py": "75514fe9093c589da231938287ef0ceeb2dcf31179143a1de9a269fb2f7bb626",
+    "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\comfy\\nested_tensor.py": "d4d1f56e90bbf1b758de069a0949d6c26c0329cd3894188124a65235aa704aeb"
+  }
+}

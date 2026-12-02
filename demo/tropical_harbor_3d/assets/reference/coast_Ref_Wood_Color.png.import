@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://3v08ej27d56e"
 path.s3tc="res://.godot/imported/coast_Ref_Wood_Color.png-c3d9715c482e59c2d93ee0eacac8000a.s3tc.ctex"
+path.etc2="res://.godot/imported/coast_Ref_Wood_Color.png-c3d9715c482e59c2d93ee0eacac8000a.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/coast_Ref_Wood_Color.png"
-dest_files=["res://.godot/imported/coast_Ref_Wood_Color.png-c3d9715c482e59c2d93ee0eacac8000a.s3tc.ctex"]
+dest_files=["res://.godot/imported/coast_Ref_Wood_Color.png-c3d9715c482e59c2d93ee0eacac8000a.s3tc.ctex", "res://.godot/imported/coast_Ref_Wood_Color.png-c3d9715c482e59c2d93ee0eacac8000a.etc2.ctex"]
 
 [params]
 

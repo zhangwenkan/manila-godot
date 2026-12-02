@@ -1,0 +1,295 @@
+{
+  "prompt_id": "69ef1334-5f55-4a8e-8066-0188976e23fe",
+  "prompt": {
+    "92": {
+      "class_type": "SaveVideo",
+      "inputs": {
+        "filename_prefix": "video/LiYunlong_Guard_20261127_Take_A",
+        "format": "mp4",
+        "format.codec": "h264",
+        "video": [
+          "130",
+          0
+        ]
+      }
+    },
+    "119": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+      }
+    },
+    "120": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+      }
+    },
+    "121": {
+      "class_type": "VAEDecodeAudio",
+      "inputs": {
+        "samples": [
+          "125",
+          0
+        ],
+        "vae": [
+          "120",
+          0
+        ]
+      }
+    },
+    "122": {
+      "class_type": "VAEDecode",
+      "inputs": {
+        "samples": [
+          "125",
+          0
+        ],
+        "vae": [
+          "119",
+          0
+        ]
+      }
+    },
+    "123": {
+      "class_type": "KSamplerSelect",
+      "inputs": {
+        "sampler_name": "res_multistep"
+      }
+    },
+    "124": {
+      "class_type": "BasicScheduler",
+      "inputs": {
+        "scheduler": "simple",
+        "steps": 8,
+        "denoise": 1,
+        "model": [
+          "127",
+          0
+        ]
+      }
+    },
+    "125": {
+      "class_type": "SamplerCustomAdvanced",
+      "inputs": {
+        "noise": [
+          "129",
+          0
+        ],
+        "guider": [
+          "126",
+          0
+        ],
+        "sampler": [
+          "123",
+          0
+        ],
+        "sigmas": [
+          "124",
+          0
+        ],
+        "latent_image": [
+          "131",
+          1
+        ]
+      }
+    },
+    "126": {
+      "class_type": "BasicGuider",
+      "inputs": {
+        "model": [
+          "127",
+          0
+        ],
+        "conditioning": [
+          "147",
+          0
+        ]
+      }
+    },
+    "127": {
+      "class_type": "UnetLoaderGGUFAdvanced",
+      "inputs": {
+        "unet_name": "minimax_h3_fl2va_turbo_Q4_K_M.gguf",
+        "dequant_dtype": "default",
+        "patch_dtype": "default",
+        "patch_on_device": false
+      }
+    },
+    "128": {
+      "class_type": "CLIPLoader",
+      "inputs": {
+        "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+        "type": "krea2",
+        "device": "default"
+      }
+    },
+    "129": {
+      "class_type": "RandomNoise",
+      "inputs": {
+        "noise_seed": 11272847
+      }
+    },
+    "130": {
+      "class_type": "CreateVideo",
+      "inputs": {
+        "fps": 24,
+        "bit_depth": 8,
+        "images": [
+          "122",
+          0
+        ],
+        "audio": [
+          "121",
+          0
+        ]
+      }
+    },
+    "131": {
+      "class_type": "MiniMaxH3ReferenceToVideo",
+      "inputs": {
+        "clip": [
+          "141",
+          0
+        ],
+        "prompt": "<Picture 1> is the exact opening composition and mountain fortress for Li Yunlong. <Picture 2> is the original face of the SAME mature Chinese warrior. Preserve his swept-back black hair and high topknot with bronze ornament, strong dark eyebrows, original brown eyes, mustache, short pointed beard, charcoal dragon-decorated armor, bronze shoulder clasps, red cords and deep red cape. <Picture 3> shows his existing single straight sword and decorated scabbard at his LEFT hip, seen on the right side of the opening picture. The sword, guard, hilt and scabbard retain this design.\n\nintegrated_multimodal_description: One continuous five-second stylized 3D character-select shot of a courageous fortress defender stepping forward to meet danger. Begin in the exact original pose under grey cloud light, with weathered stone and a torn dark-red banner on the left, and the same distant mountain gate on the right. Wind pulls the banner and cape sideways. His eyes first focus toward the approaching threat in front of him. His LEFT hand remains wrapped around the decorated scabbard just below its mouth, firmly stabilizing it as his RIGHT hand crosses his body to the exposed sword grip at his left waist. His right fingers close firmly around that grip. Both hands have clear, distinct contact with their own parts of the weapon. He advances a deliberate half-step toward the camera, weight moving forward into a planted stance. In the same decisive movement his RIGHT hand pulls the single straight blade cleanly along the scabbard axis until the blade is fully clear, the LEFT hand keeping the empty scabbard attached to his left hip. The emerging metal catches a short reflection of the cloudy sky. His right forearm then settles into a low ready position beside his body, the blade angled outward and downward, always below his face. This is one readable draw and a grounded forward step. His chest and shoulders settle firmly while the heavy cape follows and swings once behind him.\n\nThe camera begins slightly below chest level, follows his short forward movement, then eases closer and sideways into a chest-and-shoulder portrait with him on the RIGHT. As the sword lowers below the bottom of the closer framing, his head turns toward the lens, nose almost straight toward the viewer and both eyes making natural direct eye contact. Finish the movement by about 3.45 seconds. The whole topknot, both eyes, beard, shoulder armor and upper dragon breastplate remain visible in the ending reference composition. His face stays at roughly two-thirds of the frame width, with ample soft scenery to the left. His brows retain their strong original form and a restrained concentrated set, eyelids comfortably open. His mouth is gently closed, jaw composed. Preserve the original adult eye size and warm brown iris color, clear dark pupils and small cool reflected sky highlights. Hold the resolute expression with a level chin and steady head through the last beat. Quiet breathing and the cape's final small movement keep him alive in the frame.\n\nAs the camera closes, the original cloudy sky, stone silhouette, red banner and distant fortress progressively soften in place into gunmetal grey. Keep the sky as a broad cool glow, the left stonework as a dark soft mass, and the red banner as a subdued warm trace. The character's warm skin, bronze armor details and red cape retain their own colors. The ending is a living portrait with soft scene depth and sharply readable eyes. Keep this one warrior and his one existing sword throughout the continuous shot, with the original clothing and a clean picture.\n\noverall_soundscape: Sparse mountain wind with the torn banner and heavy cape moving. One clear, restrained metallic friction sound follows the blade leaving its scabbard, accompanied by a firm stone footstep and a brief soft armor-and-cloth rustle. The draw resolves once and the ending returns to wind with slight cape movement. His lips remain closed throughout.\nnon_diegetic_music: None.",
+        "width": 640,
+        "height": 480,
+        "length": 124,
+        "ref_image_size": "match",
+        "ref_images.ref_image_0": [
+          "142",
+          0
+        ],
+        "ref_images.ref_image_1": [
+          "145",
+          0
+        ],
+        "ref_images.ref_image_2": [
+          "148",
+          0
+        ]
+      }
+    },
+    "141": {
+      "class_type": "ClipProjApply",
+      "inputs": {
+        "projection": "mmh3-4b-ClipProj-v3.1.safetensors",
+        "clip": [
+          "128",
+          0
+        ]
+      }
+    },
+    "142": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "LiYunlong_Guard_20261127_Take_A_opening.png"
+      }
+    },
+    "143": {
+      "class_type": "SaveImage",
+      "inputs": {
+        "filename_prefix": "LiYunlong_Guard_20261127_Take_A/frame",
+        "images": [
+          "122",
+          0
+        ]
+      }
+    },
+    "144": {
+      "class_type": "SaveAudio",
+      "inputs": {
+        "filename_prefix": "audio/LiYunlong_Guard_20261127_Take_A",
+        "audio": [
+          "121",
+          0
+        ]
+      }
+    },
+    "145": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "LiYunlong_Guard_20261127_Take_A_identity.png"
+      }
+    },
+    "146": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "LiYunlong_Guard_20261127_Take_A_closing.png"
+      }
+    },
+    "147": {
+      "class_type": "MiniMaxH3AddGuide",
+      "inputs": {
+        "positive": [
+          "150",
+          0
+        ],
+        "latent": [
+          "131",
+          1
+        ],
+        "vae": [
+          "119",
+          0
+        ],
+        "image": [
+          "146",
+          0
+        ],
+        "frame_idx": 119
+      }
+    },
+    "149": {
+      "class_type": "MiniMaxH3AddGuide",
+      "inputs": {
+        "positive": [
+          "131",
+          0
+        ],
+        "latent": [
+          "131",
+          1
+        ],
+        "vae": [
+          "119",
+          0
+        ],
+        "image": [
+          "142",
+          0
+        ],
+        "frame_idx": 0
+      }
+    },
+    "148": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "LiYunlong_Guard_20261127_Take_A_sword.png"
+      }
+    },
+    "150": {
+      "class_type": "MiniMaxH3AddGuide",
+      "inputs": {
+        "positive": [
+          "149",
+          0
+        ],
+        "latent": [
+          "131",
+          1
+        ],
+        "vae": [
+          "119",
+          0
+        ],
+        "image": [
+          "146",
+          0
+        ],
+        "frame_idx": 83
+      }
+    }
+  }
+}

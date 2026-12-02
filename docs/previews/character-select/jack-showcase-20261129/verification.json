@@ -1,0 +1,33 @@
+{
+  "game_media_unchanged": true,
+  "preserved_media_count": 16,
+  "runtime_checks": 31,
+  "runtime_failures": [],
+  "output_files": [
+    {
+      "name": "Jack-2K实机.png",
+      "bytes": 1280349,
+      "sha256": "f128e35cd64437d4c796f191a919f8412540077245397ed59a3229f160aada31"
+    },
+    {
+      "name": "Jack-前后对比.jpg",
+      "bytes": 172636,
+      "sha256": "49368262f629eb669009889054dd6866b8d5acd128349814833ea197d682182f"
+    },
+    {
+      "name": "Jack-动作阶段.png",
+      "bytes": 1147131,
+      "sha256": "251d4d6e1e0c84df3e75952c364ec8b6a7f3f2a32f9c1ae33e1ade73b81b8a76"
+    },
+    {
+      "name": "Jack-动态实机预览.mp4",
+      "bytes": 8364948,
+      "sha256": "e245842e7d44a0f592e2ba8e763ced1fbc0be21b22bf26aea1881ab053013664"
+    },
+    {
+      "name": "Jack-新版实机.png",
+      "bytes": 660167,
+      "sha256": "a8f2c382ff40c4cc0068f7051c93a369ee3043527b885b6c0a82c7c4e287a807"
+    }
+  ]
+}

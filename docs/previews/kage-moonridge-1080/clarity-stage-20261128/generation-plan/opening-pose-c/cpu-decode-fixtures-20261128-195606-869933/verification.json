@@ -1,0 +1,58 @@
+{
+  "state": "success",
+  "fixture_only": true,
+  "no_gpu_or_service_actions": true,
+  "checks": [
+    {
+      "name": "valid_56_pose_preparation",
+      "result": {
+        "status": "prepared_not_submitted",
+        "decode_graph": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-pose-c\\cpu-decode-fixtures-20261128-195606-869933\\valid\\decode.api.json",
+        "report": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-pose-c\\cpu-decode-fixtures-20261128-195606-869933\\valid\\preparation.json"
+      }
+    },
+    {
+      "name": "repeat_evidence_refused",
+      "rejected": true,
+      "reason": "Evidence directory already exists; never overwrite: F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-pose-c\\cpu-decode-fixtures-20261128-195606-869933\\valid"
+    },
+    {
+      "name": "wrong_cache_hash",
+      "rejected": true,
+      "reason": "Cache manifest SHA256 mismatch"
+    },
+    {
+      "name": "cache_path_escape",
+      "rejected": true,
+      "reason": "Unsafe cache path or extension"
+    },
+    {
+      "name": "changed_sampler_steps",
+      "rejected": true,
+      "reason": "Unexpected sampling schedule"
+    },
+    {
+      "name": "52_mislabeled_as_56",
+      "rejected": true,
+      "reason": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "name": "sampled_shape_mismatch",
+      "rejected": true,
+      "reason": "Sampled video latent shape mismatch"
+    },
+    {
+      "name": "sampled_nonfinite",
+      "rejected": true,
+      "reason": "Sampled audio contains NaN/Infinity"
+    },
+    {
+      "name": "failed_sample_history",
+      "rejected": true,
+      "reason": "Sampling must have completed with status_str=success"
+    }
+  ],
+  "real_sample_prepared": false,
+  "tool_sha256": "4e58421b9ad0eb977980497ad4e9fa5fc43181b4e4d2cc351a0287e4f13b1b1c",
+  "cache_validator_sha256": "ea212a83155bfcd6510d11d3b76074deaf11ad4e5a540b9307de1b6eeab0fcae"
+}

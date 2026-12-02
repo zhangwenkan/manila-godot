@@ -1,0 +1,109 @@
+{
+  "Time": "2026-11-28T17:35:47.0684854+08:00",
+  "ConfigurationVerified": true,
+  "NewBoot": true,
+  "ActivePagefilesMatch": false,
+  "DedicatedDumpFile": {
+    "Path": "D:\\DedicatedDump.sys",
+    "Exists": false,
+    "Length": null,
+    "ExpectedBytes": 34629222400,
+    "SizeMatches": false,
+    "ReadError": "Cannot find path 'D:\\DedicatedDump.sys' because it does not exist."
+  },
+  "RebootRequired": false,
+  "NeedsInvestigation": true,
+  "State": {
+    "Time": "2026-11-28T17:35:44.8812103+08:00",
+    "BootTime": "2026-11-28T15:30:41.5000000+08:00",
+    "AutomaticManagedPagefile": false,
+    "TotalPhysicalMemory": 33599430656,
+    "Values": [
+      {
+        "Path": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management",
+        "Name": "PagingFiles",
+        "Exists": true,
+        "Kind": "MultiString",
+        "Value": [
+          "C:\\pagefile.sys 2048 2048",
+          "D:\\pagefile.sys 32768 32768"
+        ]
+      },
+      {
+        "Path": "SYSTEM\\CurrentControlSet\\Control\\CrashControl",
+        "Name": "DedicatedDumpFile",
+        "Exists": true,
+        "Kind": "String",
+        "Value": "D:\\DedicatedDump.sys"
+      },
+      {
+        "Path": "SYSTEM\\CurrentControlSet\\Control\\CrashControl",
+        "Name": "DumpFileSize",
+        "Exists": true,
+        "Kind": "DWord",
+        "Value": 33025
+      }
+    ],
+    "CrashDumpEnabled": {
+      "Path": "SYSTEM\\CurrentControlSet\\Control\\CrashControl",
+      "Name": "CrashDumpEnabled",
+      "Exists": true,
+      "Kind": "DWord",
+      "Value": 2
+    },
+    "DumpFile": {
+      "Path": "SYSTEM\\CurrentControlSet\\Control\\CrashControl",
+      "Name": "DumpFile",
+      "Exists": true,
+      "Kind": "ExpandString",
+      "Value": "%SystemRoot%\\MEMORY.DMP"
+    },
+    "ExistingPageFiles": {
+      "Path": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management",
+      "Name": "ExistingPageFiles",
+      "Exists": true,
+      "Kind": "MultiString",
+      "Value": [
+        "\\??\\C:\\pagefile.sys"
+      ]
+    },
+    "ActiveUsage": [
+      {
+        "Name": "C:\\pagefile.sys",
+        "AllocatedBaseSize": 35206,
+        "CurrentUsage": 5678,
+        "PeakUsage": 17311
+      }
+    ],
+    "ConfiguredSettings": [
+      {
+        "Name": "C:\\pagefile.sys",
+        "InitialSize": 2048,
+        "MaximumSize": 2048
+      },
+      {
+        "Name": "D:\\pagefile.sys",
+        "InitialSize": 32768,
+        "MaximumSize": 32768
+      }
+    ],
+    "Volumes": [
+      {
+        "DriveLetter": "C",
+        "FileSystem": "NTFS",
+        "DriveType": "Fixed",
+        "HealthStatus": "Healthy",
+        "SizeRemaining": 10408890368,
+        "Size": 193295544320
+      },
+      {
+        "DriveLetter": "D",
+        "FileSystem": "NTFS",
+        "DriveType": "Fixed",
+        "HealthStatus": "Healthy",
+        "SizeRemaining": 83141804032,
+        "Size": 340147564544
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "state": "success",
+  "prefix": "Carmen_Departure_20261127_Portrait_A",
+  "prompt_id": "8f9e3011-02cf-4c01-aa4b-80ef4c5d121f",
+  "seed": 11272941,
+  "source_sha256": "6b695563141c025dd31aeb5aca591e9125c7515d3a2add3e4a114d9528f9d20c",
+  "request_sha256": "6a6c995a0423d2197bf4cc4abe81fe1c37a32faadbd0eb58c44d9db8da7a2e9e",
+  "inputs": {
+    "opening": "6cbbd5598633035523481b8d41a7633890f2df25b8e799bfc4079f6d05186e75",
+    "identity": "578375a7c511a223a7439c6ae6f32cea7f70badcd241b04671b6f0a63d7f0992"
+  },
+  "submitted": "2026-11-27T19:58:59+08:00",
+  "log_offset": 58763,
+  "finished": "2026-11-27T20:11:04+08:00"
+}

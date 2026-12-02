@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cuth1xh0mef58"
 path.s3tc="res://.godot/imported/E16_DarkTimber_albedo.png-a3d3e9f340ffe4bf5b0c1b7d8962040f.s3tc.ctex"
+path.etc2="res://.godot/imported/E16_DarkTimber_albedo.png-a3d3e9f340ffe4bf5b0c1b7d8962040f.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/coast/textures/E16_DarkTimber_albedo.png"
-dest_files=["res://.godot/imported/E16_DarkTimber_albedo.png-a3d3e9f340ffe4bf5b0c1b7d8962040f.s3tc.ctex"]
+dest_files=["res://.godot/imported/E16_DarkTimber_albedo.png-a3d3e9f340ffe4bf5b0c1b7d8962040f.s3tc.ctex", "res://.godot/imported/E16_DarkTimber_albedo.png-a3d3e9f340ffe4bf5b0c1b7d8962040f.etc2.ctex"]
 
 [params]
 

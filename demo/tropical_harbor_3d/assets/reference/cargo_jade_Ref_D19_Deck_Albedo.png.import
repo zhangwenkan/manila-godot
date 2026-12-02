@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://uq7w7xgejup7"
 path.s3tc="res://.godot/imported/cargo_jade_Ref_D19_Deck_Albedo.png-2bcd39e0f50cd325b2019561d09aba0c.s3tc.ctex"
+path.etc2="res://.godot/imported/cargo_jade_Ref_D19_Deck_Albedo.png-2bcd39e0f50cd325b2019561d09aba0c.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/cargo_jade_Ref_D19_Deck_Albedo.png"
-dest_files=["res://.godot/imported/cargo_jade_Ref_D19_Deck_Albedo.png-2bcd39e0f50cd325b2019561d09aba0c.s3tc.ctex"]
+dest_files=["res://.godot/imported/cargo_jade_Ref_D19_Deck_Albedo.png-2bcd39e0f50cd325b2019561d09aba0c.s3tc.ctex", "res://.godot/imported/cargo_jade_Ref_D19_Deck_Albedo.png-2bcd39e0f50cd325b2019561d09aba0c.etc2.ctex"]
 
 [params]
 

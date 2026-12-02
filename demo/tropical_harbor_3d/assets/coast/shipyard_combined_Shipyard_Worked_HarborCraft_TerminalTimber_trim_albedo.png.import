@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://r3kkric2nu33"
 path.bptc="res://.godot/imported/shipyard_combined_Shipyard_Worked_HarborCraft_TerminalTimber_trim_albedo.png-0813e25a2383ef364d3b7708b4619b70.bptc.ctex"
+path.astc="res://.godot/imported/shipyard_combined_Shipyard_Worked_HarborCraft_TerminalTimber_trim_albedo.png-0813e25a2383ef364d3b7708b4619b70.astc.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/coast/shipyard_combined_Shipyard_Worked_HarborCraft_TerminalTimber_trim_albedo.png"
-dest_files=["res://.godot/imported/shipyard_combined_Shipyard_Worked_HarborCraft_TerminalTimber_trim_albedo.png-0813e25a2383ef364d3b7708b4619b70.bptc.ctex"]
+dest_files=["res://.godot/imported/shipyard_combined_Shipyard_Worked_HarborCraft_TerminalTimber_trim_albedo.png-0813e25a2383ef364d3b7708b4619b70.bptc.ctex", "res://.godot/imported/shipyard_combined_Shipyard_Worked_HarborCraft_TerminalTimber_trim_albedo.png-0813e25a2383ef364d3b7708b4619b70.astc.ctex"]
 
 [params]
 

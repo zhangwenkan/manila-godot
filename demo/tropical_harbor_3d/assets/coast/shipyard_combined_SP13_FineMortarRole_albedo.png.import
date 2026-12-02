@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://61rfjyf2pjfg"
 path.bptc="res://.godot/imported/shipyard_combined_SP13_FineMortarRole_albedo.png-e1c6a3f315daa466fcefb87339937af2.bptc.ctex"
+path.astc="res://.godot/imported/shipyard_combined_SP13_FineMortarRole_albedo.png-e1c6a3f315daa466fcefb87339937af2.astc.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/coast/shipyard_combined_SP13_FineMortarRole_albedo.png"
-dest_files=["res://.godot/imported/shipyard_combined_SP13_FineMortarRole_albedo.png-e1c6a3f315daa466fcefb87339937af2.bptc.ctex"]
+dest_files=["res://.godot/imported/shipyard_combined_SP13_FineMortarRole_albedo.png-e1c6a3f315daa466fcefb87339937af2.bptc.ctex", "res://.godot/imported/shipyard_combined_SP13_FineMortarRole_albedo.png-e1c6a3f315daa466fcefb87339937af2.astc.ctex"]
 
 [params]
 

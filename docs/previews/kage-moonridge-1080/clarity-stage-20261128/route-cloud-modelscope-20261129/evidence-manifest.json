@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-29",
+  "scope": "Official documentation research; no cloud instance actions",
+  "files": [
+    {
+      "file": "研究.md",
+      "bytes": 6255,
+      "sha256": "98f99c0bf18e96cfa7b1472d404185da781a89ea979be1a5becef6acf3b0dd87"
+    },
+    {
+      "file": "amd-developer-plan-437059-metadata.json",
+      "bytes": 417,
+      "sha256": "63e9d7f23d307e18a59b2d3e53b22fa014d9b8dff1e6c7a0f1c0c8c4c4c1c3e3"
+    },
+    {
+      "file": "amd-developer-plan-437059.md",
+      "bytes": 8069,
+      "sha256": "0b3be1a0656a273a6307982d221b6567fac6b93cb0e6a1109d16c377e10e53cd"
+    },
+    {
+      "file": "faq-notebooks.md",
+      "bytes": 6945,
+      "sha256": "d3994e337497e3986ccd69df80307c91c9261be85da58bfbc35aeba84e6b4a11"
+    },
+    {
+      "file": "migration-manifest.json",
+      "bytes": 7039,
+      "sha256": "cf5a490f651d74bea97afb6bb3ce017a83b005fa9d98eb43d5c72a68b38d13e8"
+    },
+    {
+      "file": "notebook-data-storage.md",
+      "bytes": 6105,
+      "sha256": "7ff779911cf0a53e2d4ce6b677b08f992131c813eac9904015bca47a477c45cb"
+    },
+    {
+      "file": "notebook-environment-setup.md",
+      "bytes": 6440,
+      "sha256": "fb0da6c725f392f1480a99b21d54372ac45a539fe2574fc2b45fcbbb1dfdf09f"
+    },
+    {
+      "file": "notebook-instance-management.md",
+      "bytes": 4860,
+      "sha256": "6ff600f891c9a319cd03cb387a35795dd54fdd2a2a35329e0a4b44b77f137510"
+    },
+    {
+      "file": "notebook-intro.md",
+      "bytes": 11715,
+      "sha256": "14afb233d9501bfbebe6da5a390b9960116563810706be6574a7132936d8d344"
+    },
+    {
+      "file": "notebook-new-editor.md",
+      "bytes": 3342,
+      "sha256": "a8a8e6e1c421dd2ca08b0bcdebde05f9f5c738428e3ae56f0d8cc1f5df733c66"
+    },
+    {
+      "file": "notebook-web-ide.md",
+      "bytes": 1671,
+      "sha256": "2c79a5b5df8213f8e6d7a439234187c592b0002adc352c5e5b0250a414bff6f7"
+    }
+  ]
+}

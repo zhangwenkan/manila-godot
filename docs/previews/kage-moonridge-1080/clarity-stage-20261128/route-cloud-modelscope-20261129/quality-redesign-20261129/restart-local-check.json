@@ -1,0 +1,139 @@
+{
+  "schema": "kage-restart-local-check-v1",
+  "observed_range_local": [
+    "2026-11-29T15:43:51+08:00",
+    "2026-11-29T15:46:48+08:00"
+  ],
+  "scope": "Local CPU/read-only system and file checks; only audit evidence written. No network or GPU generation.",
+  "boot_time": "2026-11-29T15:38:40.5000000+08:00",
+  "memory": {
+    "observed_at": "2026-11-29T15:43:51.1277669+08:00",
+    "visible_ram_gib": 31.292,
+    "available_ram_gib": 17.775,
+    "commit_used_gib": 15.596,
+    "commit_limit_gib": 65.292,
+    "note": "Commit is not physical RAM or extra VRAM. Snapshot is not an execution-time guarantee."
+  },
+  "services": {
+    "checked_ports": [
+      8188,
+      8190,
+      8191
+    ],
+    "listening": [],
+    "comfy_processes_found": 0,
+    "other_relevant_processes": [
+      {
+        "pid": 24856,
+        "name": "python.exe",
+        "identity": "Blender related",
+        "created": "2026-11-29T15:41:38.536435+08:00"
+      },
+      {
+        "pid": 25268,
+        "name": "python.exe",
+        "identity": "Blender related",
+        "created": "2026-11-29T15:41:38.592749+08:00"
+      }
+    ],
+    "processes_started_or_killed": false
+  },
+  "pagefile": {
+    "mode": "Verify",
+    "configuration_verified": true,
+    "active_match": true,
+    "active_mib": [
+      {
+        "path": "C:\\pagefile.sys",
+        "size_mib": 2048
+      },
+      {
+        "path": "D:\\pagefile.sys",
+        "size_mib": 32768
+      }
+    ],
+    "dedicated_dump_path": "D:\\DedicatedDump.sys",
+    "dedicated_dump_bytes": 34629222400,
+    "dedicated_dump_size_matches": true,
+    "reboot_required": false,
+    "needs_investigation": false,
+    "settings_modified": false,
+    "evidence": "restart-check-evidence/pagefile-migration-20261128/verification.json",
+    "verify_script_sha256": "71bffe556f4ea70aa1dc5fa6d907d46d086b496a9538d9274fef797c3b755ccb"
+  },
+  "storage": [
+    {
+      "Name": "C",
+      "FreeGiB": 28.714
+    },
+    {
+      "Name": "D",
+      "FreeGiB": 13.178
+    },
+    {
+      "Name": "E",
+      "FreeGiB": 48.584
+    },
+    {
+      "Name": "F",
+      "FreeGiB": 10.13
+    }
+  ],
+  "models": {
+    "root": "E:/AI/minimax-h3-minimal/ComfyUI_windows_portable/ComfyUI/models",
+    "existing_required_models": [
+      {
+        "file": "minimax_h3_fl2va_turbo_Q4_K_M.gguf",
+        "exists": true,
+        "size_matches": true,
+        "bytes": 11388228544
+      },
+      {
+        "file": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "exists": true,
+        "size_matches": true,
+        "bytes": 2811065184
+      },
+      {
+        "file": "minimax_h3_audio_vae_fp32.safetensors",
+        "exists": true,
+        "size_matches": true,
+        "bytes": 605254808
+      },
+      {
+        "file": "qwen3vl_4b_int8_convrot.safetensors",
+        "exists": true,
+        "size_matches": true,
+        "bytes": 4858559240
+      },
+      {
+        "file": "mmh3-4b-ClipProj-v3.1.safetensors",
+        "exists": true,
+        "size_matches": true,
+        "bytes": 26256128
+      }
+    ],
+    "large_model_sha256_recomputed": false,
+    "dependency_paths_present": true,
+    "dependency_paths_checked": 8,
+    "fp16_video_vae": "Not found in the checked original models/vae directory; no global absence claim. Optional candidate not installed or verified by this audit.",
+    "runtime_import_or_model_load_performed": false,
+    "evidence": "restart-check-evidence/assets.json"
+  },
+  "references": {
+    "existing_identity_opening_closing_sha256_match": true,
+    "old_c24_opening_allowed_for_new_formal_video": false,
+    "user_action_reference_count": 6,
+    "all_user_action_references_exist": true,
+    "design_files_present": true,
+    "new_opening_and_closing_generated": false,
+    "new_encoded_cache_generated": false,
+    "evidence": "restart-check-evidence/design-and-references.json"
+  },
+  "cloud": {
+    "checked_this_audit": false,
+    "state": "User reports cloud was shut down. Current service, model persistence, cache, disk quota and resources remain unverified.",
+    "must_not_assume": "Do not re-run installation, redownload or submit previous jobs based on local records alone."
+  },
+  "evidence": "restart-check-evidence/local-resources.json"
+}

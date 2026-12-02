@@ -1,0 +1,24 @@
+{
+  "portrait_prompt_id": "e46d7057-ef6e-4db2-a35a-d23f2df3d32c",
+  "frame_index_zero_based": 16,
+  "native_frame": "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\output\\LiYunlong_Guard_20261127_Portrait_A\\frame_00017_.png",
+  "native_frame_sha256": "dc5d77b2f802a419ea605b37749f35922e28ef0632303080b31436aaedc5cee1",
+  "local_frame": ".godot\\liyunlong-guard\\portrait-a\\frame-16.png",
+  "local_frame_sha256": "d39de795ce92c97d89feca29cd21729050d79cc0d632b85d214a3718f99ba78c",
+  "crop": [
+    120,
+    0,
+    572,
+    339
+  ],
+  "resize": [
+    640,
+    480
+  ],
+  "resampling": "Pillow Lanczos",
+  "guide_indices": [
+    83,
+    119
+  ],
+  "closing_sha256": "0ec9f8369a37f89e3e51248e2310acf30bb65a6d75a44b5eaec48767a908a3f9"
+}

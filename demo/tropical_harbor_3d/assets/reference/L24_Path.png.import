@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cyns0gntgx0ig"
 path.s3tc="res://.godot/imported/L24_Path.png-5f754de3bfa17927551c080359b8cca6.s3tc.ctex"
+path.etc2="res://.godot/imported/L24_Path.png-5f754de3bfa17927551c080359b8cca6.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/L24_Path.png"
-dest_files=["res://.godot/imported/L24_Path.png-5f754de3bfa17927551c080359b8cca6.s3tc.ctex"]
+dest_files=["res://.godot/imported/L24_Path.png-5f754de3bfa17927551c080359b8cca6.s3tc.ctex", "res://.godot/imported/L24_Path.png-5f754de3bfa17927551c080359b8cca6.etc2.ctex"]
 
 [params]
 

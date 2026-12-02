@@ -1,0 +1,25 @@
+{
+  "time": "2026-11-28T19:17:09+08:00",
+  "state": "verified_ready_to_release",
+  "session": "20261128-185805-79a2798b",
+  "pid": 16684,
+  "creation_time": 1795863485.648204,
+  "queue_before": {
+    "queue_running": [],
+    "queue_pending": []
+  },
+  "resources_before": {
+    "available_ram_gib": 19.544,
+    "commit_headroom_gib": 42.335,
+    "disk_free_gib": {
+      "C:/": 41.984,
+      "D:/": 13.192,
+      "E:/": 41.716,
+      "F:\\": 12.335
+    },
+    "workspace_free_gib": 12.335
+  },
+  "mode": "Windows targeted TerminateProcess; not graceful shutdown",
+  "authorization": "User requested releasing unused memory before the next generation",
+  "automatic_restart": false
+}

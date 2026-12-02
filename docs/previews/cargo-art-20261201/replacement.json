@@ -1,0 +1,224 @@
+{
+  "atlas_size": [
+    1024,
+    256
+  ],
+  "atlas_bytes": 250968,
+  "atlas_sha256": "038dc9eb4f539472d3c5a7814606c656c1ae19bb51f7823637147f0311540e35",
+  "nutmeg_pixel_identical": true,
+  "nutmeg_changed_channels": 0,
+  "shared_preparation_matches_previous_nutmeg": true,
+  "jade_hole_samples": [
+    {
+      "source_point": [
+        520,
+        685
+      ],
+      "tile_point": [
+        103,
+        138
+      ],
+      "alpha": 0
+    },
+    {
+      "source_point": [
+        785,
+        260
+      ],
+      "tile_point": [
+        156,
+        51
+      ],
+      "alpha": 0
+    },
+    {
+      "source_point": [
+        1010,
+        540
+      ],
+      "tile_point": [
+        202,
+        108
+      ],
+      "alpha": 0
+    },
+    {
+      "source_point": [
+        1022,
+        930
+      ],
+      "tile_point": [
+        204,
+        187
+      ],
+      "alpha": 0
+    }
+  ],
+  "tiles": [
+    {
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_sha256": "c5003591c5d81d77a94eb5bfadb69f7285d8199b5e08b362c9e92998431dcc2c",
+      "source_alpha_range": [
+        0,
+        255
+      ],
+      "source_nonzero_bounds": [
+        0,
+        43,
+        1248,
+        1254
+      ],
+      "visible_bounds_alpha_above_1": [
+        100,
+        108,
+        1190,
+        1162
+      ],
+      "isolated_alpha_1_pixels_removed": 3538,
+      "crop_bounds": [
+        92,
+        100,
+        1198,
+        1170
+      ],
+      "scaled_piece_size": [
+        224,
+        217
+      ],
+      "tile_placement": [
+        16,
+        19
+      ],
+      "tile_nonzero_bounds": [
+        16,
+        19,
+        240,
+        236
+      ],
+      "tile_alpha_range": [
+        0,
+        255
+      ],
+      "tile_transparent_pixels": 32936,
+      "tile_nonzero_pixels": 32600,
+      "tile_border_alpha_max": 0,
+      "cargo": "jade",
+      "source": "C:\\Users\\derwyn king\\Downloads\\38b9fb93-6bd2-4d4c-a58b-c9712d81568c.png",
+      "source_transparent_pixels": 803355,
+      "source_low_alpha_pixels_1_to_4": 15284
+    },
+    {
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_sha256": "c27af5e5d14624a68fd83d4e1d205d173b200da223d26b5a9428eb1f0141fab3",
+      "source_alpha_range": [
+        0,
+        255
+      ],
+      "source_nonzero_bounds": [
+        0,
+        55,
+        1239,
+        1230
+      ],
+      "visible_bounds_alpha_above_1": [
+        16,
+        200,
+        1239,
+        1124
+      ],
+      "isolated_alpha_1_pixels_removed": 94,
+      "crop_bounds": [
+        8,
+        192,
+        1247,
+        1132
+      ],
+      "scaled_piece_size": [
+        224,
+        170
+      ],
+      "tile_placement": [
+        16,
+        43
+      ],
+      "tile_nonzero_bounds": [
+        16,
+        43,
+        240,
+        213
+      ],
+      "tile_alpha_range": [
+        0,
+        255
+      ],
+      "tile_transparent_pixels": 38334,
+      "tile_nonzero_pixels": 27202,
+      "tile_border_alpha_max": 0,
+      "cargo": "silk",
+      "source": "C:\\Users\\derwyn king\\Downloads\\3e6f2c49-0b4d-400f-b951-99c3c4c3a391.png",
+      "source_transparent_pixels": 762413,
+      "source_low_alpha_pixels_1_to_4": 5435
+    },
+    {
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_sha256": "12c77e6574e2e14e45036589f8b78deae20c1a6b819dc7bf4e048bdc5f6a79cc",
+      "source_alpha_range": [
+        0,
+        255
+      ],
+      "source_nonzero_bounds": [
+        0,
+        9,
+        1253,
+        1254
+      ],
+      "visible_bounds_alpha_above_1": [
+        135,
+        31,
+        1103,
+        1228
+      ],
+      "isolated_alpha_1_pixels_removed": 4506,
+      "crop_bounds": [
+        127,
+        23,
+        1111,
+        1236
+      ],
+      "scaled_piece_size": [
+        182,
+        224
+      ],
+      "tile_placement": [
+        37,
+        16
+      ],
+      "tile_nonzero_bounds": [
+        37,
+        16,
+        219,
+        240
+      ],
+      "tile_alpha_range": [
+        0,
+        255
+      ],
+      "tile_transparent_pixels": 42667,
+      "tile_nonzero_pixels": 22869,
+      "tile_border_alpha_max": 0,
+      "cargo": "ginseng",
+      "source": "C:\\Users\\derwyn king\\Downloads\\3ebe9932-1e64-40e7-a3c9-c282a6138a6d.png",
+      "source_transparent_pixels": 929332,
+      "source_low_alpha_pixels_1_to_4": 19113
+    }
+  ]
+}

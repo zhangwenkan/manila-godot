@@ -1,0 +1,320 @@
+{
+	"captures": [
+		{
+			"label": "Jack-slanted-roster",
+			"selected": 0,
+			"size": "(1600, 900)",
+			"video_time": 0.0
+		},
+		{
+			"label": "Jack-aura-second-phase",
+			"selected": 0,
+			"size": "(1600, 900)",
+			"video_time": 0.0
+		},
+		{
+			"label": "selected-0",
+			"selected": 0,
+			"size": "(1600, 900)",
+			"video_time": 0.802659444444444
+		},
+		{
+			"label": "selected-1",
+			"selected": 1,
+			"size": "(1600, 900)",
+			"video_time": 0.847055333333333
+		},
+		{
+			"label": "selected-2",
+			"selected": 2,
+			"size": "(1600, 900)",
+			"video_time": 0.830992000000001
+		},
+		{
+			"label": "selected-3",
+			"selected": 3,
+			"size": "(1600, 900)",
+			"video_time": 0.838731333333333
+		},
+		{
+			"label": "selected-4",
+			"selected": 4,
+			"size": "(1600, 900)",
+			"video_time": 0.837418238095239
+		},
+		{
+			"label": "selected-5",
+			"selected": 5,
+			"size": "(1600, 900)",
+			"video_time": 0.828267090909091
+		},
+		{
+			"label": "layout-2560x1440",
+			"selected": 0,
+			"size": "(2560, 1440)",
+			"video_time": 0.0
+		},
+		{
+			"label": "layout-960x540",
+			"selected": 0,
+			"size": "(960, 540)",
+			"video_time": 0.371522333333333
+		},
+		{
+			"label": "layout-1024x850",
+			"selected": 0,
+			"size": "(1024, 850)",
+			"video_time": 0.289276000000001
+		},
+		{
+			"label": "layout-390x844",
+			"selected": 0,
+			"size": "(390, 844)",
+			"video_time": 0.270525
+		}
+	],
+	"checks": [
+		{
+			"label": "root harbor entry",
+			"passed": true
+		},
+		{
+			"label": "harbor button opens Jack",
+			"passed": true
+		},
+		{
+			"label": "Jack holds ending",
+			"passed": true
+		},
+		{
+			"label": "capture Jack-slanted-roster",
+			"passed": true
+		},
+		{
+			"label": "capture Jack-aura-second-phase",
+			"passed": true
+		},
+		{
+			"label": "desktop controls usable and separated",
+			"passed": true
+		},
+		{
+			"label": "desktop movie and poster aligned",
+			"passed": true
+		},
+		{
+			"label": "initial Jack spring settled; only selected aura updates",
+			"passed": true
+		},
+		{
+			"label": "switch keeps spring overshoot",
+			"passed": true
+		},
+		{
+			"label": "Carmen spring settled; only selected aura updates",
+			"passed": true
+		},
+		{
+			"label": "hit areas stay still during switch",
+			"passed": true
+		},
+		{
+			"label": "rapid reversal keeps intended character",
+			"passed": true
+		},
+		{
+			"label": "after reversal spring settled; only selected aura updates",
+			"passed": true
+		},
+		{
+			"label": "portrait click selects and plays 0",
+			"passed": true
+		},
+		{
+			"label": "character 0 spring settled; only selected aura updates",
+			"passed": true
+		},
+		{
+			"label": "capture selected-0",
+			"passed": true
+		},
+		{
+			"label": "portrait click selects and plays 1",
+			"passed": true
+		},
+		{
+			"label": "character 1 spring settled; only selected aura updates",
+			"passed": true
+		},
+		{
+			"label": "capture selected-1",
+			"passed": true
+		},
+		{
+			"label": "portrait click selects and plays 2",
+			"passed": true
+		},
+		{
+			"label": "character 2 spring settled; only selected aura updates",
+			"passed": true
+		},
+		{
+			"label": "capture selected-2",
+			"passed": true
+		},
+		{
+			"label": "portrait click selects and plays 3",
+			"passed": true
+		},
+		{
+			"label": "character 3 spring settled; only selected aura updates",
+			"passed": true
+		},
+		{
+			"label": "capture selected-3",
+			"passed": true
+		},
+		{
+			"label": "portrait click selects and plays 4",
+			"passed": true
+		},
+		{
+			"label": "character 4 spring settled; only selected aura updates",
+			"passed": true
+		},
+		{
+			"label": "capture selected-4",
+			"passed": true
+		},
+		{
+			"label": "portrait click selects and plays 5",
+			"passed": true
+		},
+		{
+			"label": "character 5 spring settled; only selected aura updates",
+			"passed": true
+		},
+		{
+			"label": "capture selected-5",
+			"passed": true
+		},
+		{
+			"label": "right wraps Kage to Jack",
+			"passed": true
+		},
+		{
+			"label": "left wraps Jack to Kage",
+			"passed": true
+		},
+		{
+			"label": "2560x1440 controls usable and separated",
+			"passed": true
+		},
+		{
+			"label": "2560x1440 movie and poster aligned",
+			"passed": true
+		},
+		{
+			"label": "capture layout-2560x1440",
+			"passed": true
+		},
+		{
+			"label": "2560x1440 last card selectable",
+			"passed": true
+		},
+		{
+			"label": "2560x1440 first card selectable",
+			"passed": true
+		},
+		{
+			"label": "960x540 controls usable and separated",
+			"passed": true
+		},
+		{
+			"label": "960x540 movie and poster aligned",
+			"passed": true
+		},
+		{
+			"label": "capture layout-960x540",
+			"passed": true
+		},
+		{
+			"label": "960x540 last card selectable",
+			"passed": true
+		},
+		{
+			"label": "960x540 first card selectable",
+			"passed": true
+		},
+		{
+			"label": "1024x850 controls usable and separated",
+			"passed": true
+		},
+		{
+			"label": "1024x850 movie and poster aligned",
+			"passed": true
+		},
+		{
+			"label": "capture layout-1024x850",
+			"passed": true
+		},
+		{
+			"label": "1024x850 last card selectable",
+			"passed": true
+		},
+		{
+			"label": "1024x850 first card selectable",
+			"passed": true
+		},
+		{
+			"label": "390x844 controls usable and separated",
+			"passed": true
+		},
+		{
+			"label": "390x844 movie and poster aligned",
+			"passed": true
+		},
+		{
+			"label": "capture layout-390x844",
+			"passed": true
+		},
+		{
+			"label": "390x844 last card selectable",
+			"passed": true
+		},
+		{
+			"label": "390x844 first card selectable",
+			"passed": true
+		},
+		{
+			"label": "Esc still requires confirmation",
+			"passed": true
+		},
+		{
+			"label": "LOCK IN applies Jack and returns to harbor",
+			"passed": true
+		},
+		{
+			"label": "all effects stop when selector closes",
+			"passed": true
+		},
+		{
+			"label": "reopen remembers and plays Jack",
+			"passed": true
+		},
+		{
+			"label": "reopened Jack spring settled; only selected aura updates",
+			"passed": true
+		},
+		{
+			"label": "keyboard confirmation still works",
+			"passed": true
+		},
+		{
+			"label": "cash and ships unchanged",
+			"passed": true
+		}
+	],
+	"complete": true,
+	"failures": []
+}

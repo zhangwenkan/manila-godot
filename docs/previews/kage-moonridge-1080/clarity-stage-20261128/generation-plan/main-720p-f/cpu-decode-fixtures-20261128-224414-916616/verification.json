@@ -1,0 +1,103 @@
+{
+  "state": "success",
+  "fixture_only": true,
+  "no_gpu_or_service_actions": true,
+  "checks": [
+    {
+      "name": "valid_124_main_f_preparation",
+      "result": {
+        "status": "prepared_not_submitted",
+        "decode_graph": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\valid\\decode.api.json",
+        "report": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\valid\\preparation.json"
+      }
+    },
+    {
+      "name": "repeat_evidence_refused",
+      "rejected": true,
+      "reason": "Evidence directory already exists; never overwrite: F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\valid"
+    },
+    {
+      "name": "wrong_cache_hash",
+      "rejected": true,
+      "reason": "Cache manifest SHA256 mismatch"
+    },
+    {
+      "name": "cache_path_escape",
+      "rejected": true,
+      "reason": "Unsafe cache path or extension"
+    },
+    {
+      "name": "changed_sampler_steps",
+      "rejected": true,
+      "reason": "Main F sample node differs: 124"
+    },
+    {
+      "name": "120_mislabeled_as_124",
+      "rejected": true,
+      "reason": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "name": "old_56_sampled_shape_rejected",
+      "rejected": true,
+      "reason": "Sampled video latent shape mismatch"
+    },
+    {
+      "name": "sampled_nonfinite",
+      "rejected": true,
+      "reason": "Sampled audio contains NaN/Infinity"
+    },
+    {
+      "name": "failed_sample_history",
+      "rejected": true,
+      "reason": "Sampling must have completed with status_str=success"
+    },
+    {
+      "name": "valid_56_cache_rejected",
+      "rejected": true,
+      "reason": "Cache is not 1280x736/124"
+    },
+    {
+      "name": "source_provenance_hash_rejected",
+      "rejected": true,
+      "reason": "Encoded source prompt SHA256 mismatch"
+    },
+    {
+      "name": "full_cpu_decode_and_contact_sheet",
+      "result": {
+        "status": "technical_decode_success_visual_review_pending",
+        "report": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\review\\inspection.json",
+        "sheet": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\review\\main720-source-contact-sheet.jpg"
+      }
+    },
+    {
+      "name": "full_720p_export_original_audio_preserved",
+      "result": {
+        "status": "technical_720p_export_success_visual_review_pending",
+        "video": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\delivery\\preview-1280x720-5s.mp4",
+        "report": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\delivery\\export.json"
+      }
+    },
+    {
+      "name": "first_and_last_exact_crops",
+      "passed": true
+    },
+    {
+      "name": "repeat_export_refused",
+      "rejected": true,
+      "reason": "Evidence directory already exists; never overwrite: F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\delivery"
+    },
+    {
+      "name": "changed_window_overlap_rejected",
+      "rejected": true,
+      "reason": "Main F sample node differs: 303"
+    },
+    {
+      "name": "missing_tail_guide_rejected",
+      "rejected": true,
+      "reason": "Expected reviewed H3 keyframes [0, 119]"
+    }
+  ],
+  "real_sample_prepared": false,
+  "tool_sha256": "00c24ccf2318204530eee9780d7f51bfac07465766844d682beab92275514506",
+  "cache_validator_sha256": "9a303efa22c5f0ccb31570b177f54d065f14a0609106262422d8079a939b4b70"
+}

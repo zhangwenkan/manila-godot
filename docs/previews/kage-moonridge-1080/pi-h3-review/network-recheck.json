@@ -1,0 +1,17 @@
+{
+  "time": "2026-11-28T15:14:31.192750+08:00",
+  "checks": [
+    {
+      "url": "https://huggingface.co/",
+      "status": 200
+    },
+    {
+      "url": "https://pypi.org/",
+      "status": 200
+    },
+    {
+      "url": "https://learn.microsoft.com/",
+      "status": 302
+    }
+  ]
+}

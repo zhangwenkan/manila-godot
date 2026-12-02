@@ -1,0 +1,97 @@
+{
+  "format": 1,
+  "purpose": "Kage F encoded cache deployment; no installed models or cloud job",
+  "local_checks_do_not_establish_cloud_success": true,
+  "files": [
+    {
+      "path": "cache/Kage_MainF_20261128_1280x736_F124_encoded_00001_.h3cache.json",
+      "bytes": 14203,
+      "sha256": "3f8e9e609921248d64931cc4d8fa53864a1c22833a545311746f48e11e067e25"
+    },
+    {
+      "path": "cache/Kage_MainF_20261128_1280x736_F124_encoded_00001_.safetensors",
+      "bytes": 59027984,
+      "sha256": "28044de60f759b5d695244cffb349df8392d3bdc3d786a27c76baf1aa2cf8255"
+    },
+    {
+      "path": "custom_nodes/clarity_h3_cache/__init__.py",
+      "bytes": 4372,
+      "sha256": "f3e7f34a19a3c471cb5ff527c668cb6c8f150f7f4c3e17c3e82bf713a6ddb48f"
+    },
+    {
+      "path": "custom_nodes/clarity_h3_cache/cache_format.py",
+      "bytes": 19293,
+      "sha256": "9a303efa22c5f0ccb31570b177f54d065f14a0609106262422d8079a939b4b70"
+    },
+    {
+      "path": "FETCH_MODELS.md",
+      "bytes": 3145,
+      "sha256": "a1dd98bf9822626655421d9fb5e74a3ddc00339131ad216ada679d3c208c90ac"
+    },
+    {
+      "path": "fetch_models.py",
+      "bytes": 17054,
+      "sha256": "c3ee3f640d86229ad2e1cbd58dd6bd09022a84480272aae54eaaf8ce4c312f08"
+    },
+    {
+      "path": "models.json",
+      "bytes": 2139,
+      "sha256": "608d00cc78cf7026e40bd3c6c3c90988252a02305958f0fc5f381908571c9ad4"
+    },
+    {
+      "path": "preflight.py",
+      "bytes": 12638,
+      "sha256": "238f52e5261ac4614d8878cbef1dcec6a729655794b7c13a13364d4eac981859"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6638,
+      "sha256": "4b47050630ee9af62fb3f045b64382108b3cf43e29e8828671758c186acfb779"
+    },
+    {
+      "path": "references/Kage_MainF_20261128_1280x736_F124_closing.png",
+      "bytes": 617327,
+      "sha256": "f81d8a183386f51461cf7d7de5d4ac923b5cd813bf8340f86d67a8560347b079"
+    },
+    {
+      "path": "references/Kage_MainF_20261128_1280x736_F124_identity.png",
+      "bytes": 220875,
+      "sha256": "43236a54aef60a3b1f23412b06ef544e9174b456ae9726f544ebacce7f5a75d5"
+    },
+    {
+      "path": "references/Kage_MainF_20261128_1280x736_F124_opening.png",
+      "bytes": 1351398,
+      "sha256": "d0cb434bb0129a0f337b9af8694a5bd8ebee49162cd02e37d36bd68ad3c6b573"
+    },
+    {
+      "path": "requirements-cloud.txt",
+      "bytes": 959,
+      "sha256": "74a96d09cf896b3bd80502255f2c5b4bedc5d57ba666ea0852f897b78d5df26e"
+    },
+    {
+      "path": "run_cloud.py",
+      "bytes": 46625,
+      "sha256": "aa2f342d24b7832764bceed027b8960f6fbb6c8951153b00de6a634f9442c7c2"
+    },
+    {
+      "path": "setup_cloud.py",
+      "bytes": 17879,
+      "sha256": "7fe46baae321cb9ceb8e9bd15b4d857067a71766dacb5b486389dcf65309b078"
+    },
+    {
+      "path": "source/director.txt",
+      "bytes": 5329,
+      "sha256": "ebd2226676a9351a4b650e380c1d317d2e1fd3668fdb36fbd9cc1b85c589ebe0"
+    },
+    {
+      "path": "source/encode.api.json",
+      "bytes": 7605,
+      "sha256": "c57e53a8f4f393881a3693d577696595de89aab3e7024948d6ec6f7e03984603"
+    },
+    {
+      "path": "source/sample.TEMPLATE.api.json",
+      "bytes": 2311,
+      "sha256": "28f522ebaab15e2c7fd9138067e4a3c12bbf3d953f434a473cd77b5b39d634bd"
+    }
+  ]
+}

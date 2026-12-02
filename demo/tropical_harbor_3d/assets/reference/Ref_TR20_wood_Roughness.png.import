@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://6qxenalf8lau"
 path.s3tc="res://.godot/imported/Ref_TR20_wood_Roughness.png-20d116f82b1c8b042251585f27d4818d.s3tc.ctex"
+path.etc2="res://.godot/imported/Ref_TR20_wood_Roughness.png-20d116f82b1c8b042251585f27d4818d.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/Ref_TR20_wood_Roughness.png"
-dest_files=["res://.godot/imported/Ref_TR20_wood_Roughness.png-20d116f82b1c8b042251585f27d4818d.s3tc.ctex"]
+dest_files=["res://.godot/imported/Ref_TR20_wood_Roughness.png-20d116f82b1c8b042251585f27d4818d.s3tc.ctex", "res://.godot/imported/Ref_TR20_wood_Roughness.png-20d116f82b1c8b042251585f27d4818d.etc2.ctex"]
 
 [params]
 

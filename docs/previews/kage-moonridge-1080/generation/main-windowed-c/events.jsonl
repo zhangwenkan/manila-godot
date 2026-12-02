@@ -1,0 +1,12 @@
+{"type": "executing", "data": {"node": "131"}, "time": "2026-11-28T06:53:38+08:00"}
+{"type": "executing", "data": {"node": "127", "display_node": "127", "prompt_id": "59e8310d-7a44-4a96-8b10-eaf2a96f71c1"}, "time": "2026-11-28T06:56:09+08:00"}
+{"type": "executing", "data": {"node": "200", "display_node": "200", "prompt_id": "59e8310d-7a44-4a96-8b10-eaf2a96f71c1"}, "time": "2026-11-28T06:56:09+08:00"}
+{"type": "executing", "data": {"node": "124", "display_node": "124", "prompt_id": "59e8310d-7a44-4a96-8b10-eaf2a96f71c1"}, "time": "2026-11-28T06:56:09+08:00"}
+{"type": "executing", "data": {"node": "123", "display_node": "123", "prompt_id": "59e8310d-7a44-4a96-8b10-eaf2a96f71c1"}, "time": "2026-11-28T06:56:09+08:00"}
+{"type": "executing", "data": {"node": "146", "display_node": "146", "prompt_id": "59e8310d-7a44-4a96-8b10-eaf2a96f71c1"}, "time": "2026-11-28T06:56:09+08:00"}
+{"type": "executing", "data": {"node": "149", "display_node": "149", "prompt_id": "59e8310d-7a44-4a96-8b10-eaf2a96f71c1"}, "time": "2026-11-28T06:56:09+08:00"}
+{"type": "executing", "data": {"node": "147", "display_node": "147", "prompt_id": "59e8310d-7a44-4a96-8b10-eaf2a96f71c1"}, "time": "2026-11-28T06:56:28+08:00"}
+{"type": "executing", "data": {"node": "126", "display_node": "126", "prompt_id": "59e8310d-7a44-4a96-8b10-eaf2a96f71c1"}, "time": "2026-11-28T06:56:45+08:00"}
+{"type": "executing", "data": {"node": "129", "display_node": "129", "prompt_id": "59e8310d-7a44-4a96-8b10-eaf2a96f71c1"}, "time": "2026-11-28T06:56:45+08:00"}
+{"type": "executing", "data": {"node": "125", "display_node": "125", "prompt_id": "59e8310d-7a44-4a96-8b10-eaf2a96f71c1"}, "time": "2026-11-28T06:56:45+08:00"}
+{"type": "execution_interrupted", "data": {"prompt_id": "59e8310d-7a44-4a96-8b10-eaf2a96f71c1", "node_id": "125", "node_type": "SamplerCustomAdvanced", "executed": ["147", "123", "124", "120", "127", "200", "141", "119", "145", "128", "126", "131", "146", "129", "142", "149"], "timestamp": 1795820946235}, "time": "2026-11-28T07:09:06+08:00"}

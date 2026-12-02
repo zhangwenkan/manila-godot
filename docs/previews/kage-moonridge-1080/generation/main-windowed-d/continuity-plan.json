@@ -1,0 +1,75 @@
+{
+  "native_dimensions": [
+    1920,
+    1088
+  ],
+  "native_frames": 124,
+  "fps": 24,
+  "delivery_frames": 120,
+  "context_length_frames": 56,
+  "context_overlap_frames": 22,
+  "latent_total": 37,
+  "latent_windows_half_open": [
+    [
+      0,
+      17
+    ],
+    [
+      10,
+      27
+    ],
+    [
+      20,
+      37
+    ]
+  ],
+  "frame_windows_half_open": [
+    [
+      0,
+      56
+    ],
+    [
+      34,
+      90
+    ],
+    [
+      68,
+      124
+    ]
+  ],
+  "fuse_method": "pyramid",
+  "freenoise": false,
+  "interpretation": "Three overlapping windows predict and fuse the same AV latent trajectory per denoising step. No post-render temporal splice.",
+  "limitations": "Experimental installed node. Motion, brightness and audio continuity require review; no advance guarantee of seamless perception.",
+  "previous_failed_prompt_id": "a4679b10-d8d7-4645-b76f-837d09508271",
+  "previous_error": "CUDA out of memory. Tried to allocate 2.21 GiB. GPU 0 has a total capacity of 12.23 GiB of which 0 bytes is free. Of the allocated memory 11.11 GiB is allocated by PyTorch, and 1.41 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\nThis error means you ran out of memory on your GPU.\n\n",
+  "runtime_recovery": {
+    "old_pid": 5684,
+    "new_pid": 13896,
+    "args": [
+      "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\python_embeded\\python.exe",
+      "-s",
+      "main.py",
+      "--offline",
+      "--listen",
+      "127.0.0.1",
+      "--port",
+      "8188",
+      "--disable-dynamic-vram",
+      "--disable-pinned-memory",
+      "--disable-async-offload",
+      "--use-pytorch-cross-attention",
+      "--bf16-text-enc",
+      "--reserve-vram",
+      "3.058612823486328",
+      "--disable-auto-launch",
+      "--fp16-vae",
+      "--cache-none"
+    ],
+    "changed_option": "--disable-async-offload",
+    "reason": "Previous process aborted inside wait_event/get_offload_stream after an OOM attempt; root cause unconfirmed."
+  },
+  "preceding_crashed_prompt_id": "8148dcfd-8635-48aa-bd53-5451247f2e2a",
+  "preceding_interrupted_prompt_id": "59e8310d-7a44-4a96-8b10-eaf2a96f71c1",
+  "reason": "90-frame windows showed allocator warning; deliberately interrupted before first complete step after 11m45s sampling. Service confirmed interruption normally; not a proven deadlock."
+}

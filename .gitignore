@@ -1,6 +1,7 @@
 # Godot 4+ specific ignores
 .godot/
 /android/
+/builds/
 
 # Blender editing sources and automatic backups stay local.
 # Runtime scenes use exported GLB assets; Blender import is disabled.

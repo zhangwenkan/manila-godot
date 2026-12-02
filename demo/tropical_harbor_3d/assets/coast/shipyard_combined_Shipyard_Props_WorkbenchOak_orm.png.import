@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cxj3nh5hbb36o"
 path.bptc="res://.godot/imported/shipyard_combined_Shipyard_Props_WorkbenchOak_orm.png-9155a7dde1662cb76e4dd5ad99d719a3.bptc.ctex"
+path.astc="res://.godot/imported/shipyard_combined_Shipyard_Props_WorkbenchOak_orm.png-9155a7dde1662cb76e4dd5ad99d719a3.astc.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/coast/shipyard_combined_Shipyard_Props_WorkbenchOak_orm.png"
-dest_files=["res://.godot/imported/shipyard_combined_Shipyard_Props_WorkbenchOak_orm.png-9155a7dde1662cb76e4dd5ad99d719a3.bptc.ctex"]
+dest_files=["res://.godot/imported/shipyard_combined_Shipyard_Props_WorkbenchOak_orm.png-9155a7dde1662cb76e4dd5ad99d719a3.bptc.ctex", "res://.godot/imported/shipyard_combined_Shipyard_Props_WorkbenchOak_orm.png-9155a7dde1662cb76e4dd5ad99d719a3.astc.ctex"]
 
 [params]
 

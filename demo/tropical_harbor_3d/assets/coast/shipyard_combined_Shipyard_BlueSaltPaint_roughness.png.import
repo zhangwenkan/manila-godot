@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://yq4ewxgfu4iu"
 path.bptc="res://.godot/imported/shipyard_combined_Shipyard_BlueSaltPaint_roughness.png-2936bb46e7fdbb7ed223d63a4278a0b7.bptc.ctex"
+path.astc="res://.godot/imported/shipyard_combined_Shipyard_BlueSaltPaint_roughness.png-2936bb46e7fdbb7ed223d63a4278a0b7.astc.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/coast/shipyard_combined_Shipyard_BlueSaltPaint_roughness.png"
-dest_files=["res://.godot/imported/shipyard_combined_Shipyard_BlueSaltPaint_roughness.png-2936bb46e7fdbb7ed223d63a4278a0b7.bptc.ctex"]
+dest_files=["res://.godot/imported/shipyard_combined_Shipyard_BlueSaltPaint_roughness.png-2936bb46e7fdbb7ed223d63a4278a0b7.bptc.ctex", "res://.godot/imported/shipyard_combined_Shipyard_BlueSaltPaint_roughness.png-2936bb46e7fdbb7ed223d63a4278a0b7.astc.ctex"]
 
 [params]
 

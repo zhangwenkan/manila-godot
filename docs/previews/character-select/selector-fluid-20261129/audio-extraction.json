@@ -1,0 +1,14 @@
+{
+  "source": "User-supplied Bilibili BV1Pe411f7sL",
+  "source_sha256": "e26799f4d93f452d364015b61ab35f69600f1247b38957985d83706e66585739",
+  "source_interval_seconds": [
+    5.357,
+    5.577
+  ],
+  "video_switch_pts": 5.39,
+  "output_seconds": 0.22,
+  "process": "local spectral background reduction, 150-12500 Hz bandpass, fades, peak .66",
+  "subjective_listening": false,
+  "isolated_sfx_guaranteed": false,
+  "output_sha256": "632194c3d091924ae1025b840791e11e7e4fe8e4b08fdf5f293767a6d90145cd"
+}

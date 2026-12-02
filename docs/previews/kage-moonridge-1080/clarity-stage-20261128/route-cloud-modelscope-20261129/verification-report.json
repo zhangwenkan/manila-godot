@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-29",
+  "scope": "local CPU/offline verification only",
+  "command": "E:/AI/minimax-h3-minimal/ComfyUI_windows_portable/python_embeded/python.exe -B -X utf8 -m unittest discover -s deploy-package -p test_*.py -v",
+  "command_note": "Actual invocation supplied the absolute deploy-package path to discovery.",
+  "tests": 70,
+  "seconds": 4.903,
+  "exit_code": 0,
+  "result": "OK",
+  "groups": {"cloud_setup": 16, "fetch_models": 34, "run_cloud": 20},
+  "coverage": [
+    "real encoded F cache validation and prepare without CUDA initialization",
+    "setup-created empty jobs directory accepted; existing jobs rejected",
+    "protected inherited CUDA package stack and hashed wheel plan",
+    "nested container and parent cgroup memory headroom",
+    "strict mocked HTTP partial download and whole-file SHA publication",
+    "unknown submission is recorded without duplicate POST",
+    "same-process history/output ownership checks",
+    "decode waits for observed GPU memory release using mocked API",
+    "five-second AAC payload and decoded PCM preservation on CPU fixture"
+  ],
+  "initial_harness_failure": "Module-name unittest invocation failed to discover tests in isolated embedded Python. Corrected to absolute-directory unittest discovery; no production change was needed.",
+  "cloud_installed": false,
+  "network_model_download_performed": false,
+  "gpu_inference_performed": false,
+  "a10_stability_verified": false,
+  "linux_wheel_and_abi_verified": false
+}

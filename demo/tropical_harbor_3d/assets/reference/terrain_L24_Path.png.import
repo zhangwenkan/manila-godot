@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dm8hoov2glh80"
 path.s3tc="res://.godot/imported/terrain_L24_Path.png-9b0e2376dac1239a9ceb2ad59be0816d.s3tc.ctex"
+path.etc2="res://.godot/imported/terrain_L24_Path.png-9b0e2376dac1239a9ceb2ad59be0816d.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/terrain_L24_Path.png"
-dest_files=["res://.godot/imported/terrain_L24_Path.png-9b0e2376dac1239a9ceb2ad59be0816d.s3tc.ctex"]
+dest_files=["res://.godot/imported/terrain_L24_Path.png-9b0e2376dac1239a9ceb2ad59be0816d.s3tc.ctex", "res://.godot/imported/terrain_L24_Path.png-9b0e2376dac1239a9ceb2ad59be0816d.etc2.ctex"]
 
 [params]
 

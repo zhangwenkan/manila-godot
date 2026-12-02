@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cv1y0w10gbvb6"
 path.bptc="res://.godot/imported/shipyard_combined_SP13_BoatTimberV2_normal.png-21c22217363aa110ec2203d6a7f3acc5.bptc.ctex"
+path.astc="res://.godot/imported/shipyard_combined_SP13_BoatTimberV2_normal.png-21c22217363aa110ec2203d6a7f3acc5.astc.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/coast/shipyard_combined_SP13_BoatTimberV2_normal.png"
-dest_files=["res://.godot/imported/shipyard_combined_SP13_BoatTimberV2_normal.png-21c22217363aa110ec2203d6a7f3acc5.bptc.ctex"]
+dest_files=["res://.godot/imported/shipyard_combined_SP13_BoatTimberV2_normal.png-21c22217363aa110ec2203d6a7f3acc5.bptc.ctex", "res://.godot/imported/shipyard_combined_SP13_BoatTimberV2_normal.png-21c22217363aa110ec2203d6a7f3acc5.astc.ctex"]
 
 [params]
 

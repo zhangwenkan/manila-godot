@@ -1,0 +1,65 @@
+{
+  "state": "prepared_not_submitted",
+  "time": "2026-11-28T22:10:17+08:00",
+  "native": [
+    1280,
+    736,
+    5,
+    24
+  ],
+  "seed": 11270431,
+  "steps": 8,
+  "guides": [],
+  "inputs": {
+    "opening": {
+      "source": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-shuriken-d\\Kage_StarD_20261128_1280x736_F22_opening.png",
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-shuriken-e\\Kage_StarE_20261128_1280x736_F5_opening.png",
+      "runtime_input": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\input\\Kage_StarE_20261128_1280x736_F5_opening.png",
+      "sha256": "d0cb434bb0129a0f337b9af8694a5bd8ebee49162cd02e37d36bd68ad3c6b573",
+      "transform": "byte-for-byte copy; no crop, masking or retouch"
+    },
+    "identity": {
+      "source": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-shuriken-d\\Kage_StarD_20261128_1280x736_F22_identity.png",
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-shuriken-e\\Kage_StarE_20261128_1280x736_F5_identity.png",
+      "runtime_input": "F:\\马尼拉godot\\manila-godot\\.godot\\clarity-lab\\runtime\\input\\Kage_StarE_20261128_1280x736_F5_identity.png",
+      "sha256": "43236a54aef60a3b1f23412b06ef544e9174b456ae9726f544ebacce7f5a75d5",
+      "transform": "byte-for-byte copy; no crop, masking or retouch"
+    }
+  },
+  "source_original_video_frame_index_zero_based": 24,
+  "source_original_time_seconds": 1.0,
+  "method": "Whole-frame reference-conditioned generation; no first-frame guide, no mask, no image edit node",
+  "expected_video_shape": [
+    1,
+    24,
+    2,
+    46,
+    80
+  ],
+  "expected_audio_shape": [
+    1,
+    32,
+    2,
+    8
+  ],
+  "goal": "A static already-held palm-sized shuriken reference; no draw or throw action",
+  "quality_caveat": "Five frames are below the documented training range; composition and identity are not pixel-locked",
+  "preparation_resources": {
+    "available_ram_gib": 23.208,
+    "commit_headroom_gib": 51.184,
+    "disk_free_gib": {
+      "C:/": 41.634,
+      "D:/": 13.187,
+      "E:/": 41.716,
+      "F:\\": 11.981
+    },
+    "workspace_free_gib": 11.981
+  },
+  "competing_gpu_processes": [],
+  "ports": {
+    "8188": false,
+    "8190": false,
+    "8191": false
+  },
+  "inference_started": false
+}

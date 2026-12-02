@@ -1,0 +1,13 @@
+{
+  "record_type": "observation_of_failed_metadata_request",
+  "date": "2026-11-29",
+  "url": "https://modelscope.cn/api/v1/models/ChrisColeTech/minimax-h3-turbo-GGUF/repo/files?Revision=master&Recursive=true",
+  "response_body_from_tool_output": {
+    "Code": 10010205001,
+    "Message": "获取模型目录树失败，信息：record not found",
+    "RequestId": "c6ee6edf-245b-46ae-97fd-9d9c2f6706dd",
+    "Success": false
+  },
+  "http_status": "not retained",
+  "note": "Invoke-RestMethod raised for this response. Original saved file contained null because assignment failed; this observation preserves the actual error body visible in the tool output. It does not prove the target file is absent from every ModelScope repository."
+}

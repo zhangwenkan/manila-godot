@@ -1,0 +1,86 @@
+{
+  "frames": 240,
+  "fps": 30,
+  "seconds": 8,
+  "size": [
+    1220,
+    200
+  ],
+  "source": "F:\\马尼拉godot\\manila-godot\\.godot\\selector-tight-audio-20261129\\runs\\20261129-220105-record",
+  "video": "actual root harbor viewport crop, fixed-step",
+  "audio": "original WAVs, same in-game gain, aligned to input frames; not live system capture",
+  "events": [
+    {
+      "frame": 30,
+      "action": "right"
+    },
+    {
+      "frame": 60,
+      "action": "right"
+    },
+    {
+      "frame": 90,
+      "action": "right"
+    },
+    {
+      "frame": 120,
+      "action": "right"
+    },
+    {
+      "frame": 150,
+      "action": "right"
+    },
+    {
+      "frame": 180,
+      "action": "right"
+    },
+    {
+      "frame": 210,
+      "action": "lock"
+    }
+  ],
+  "check_count": 73,
+  "files": {
+    "actual-lock.wav": {
+      "bytes": 147500,
+      "sha256": "0ce747274d114d7f92e70ca438e6af06fc9440225f1333bbaef821c55526159c"
+    },
+    "actual-move.wav": {
+      "bytes": 65580,
+      "sha256": "1154dea611971fce76de5bc2260ae6bca55f0b1c67c0c3f270212daa372bbeaf"
+    },
+    "Jack-收紧头像栏.png": {
+      "bytes": 670613,
+      "sha256": "0a588ec1bce39e514326646aef3664964f49445423b0eb9eee319a894e27feb6"
+    },
+    "process.json": {
+      "bytes": 204,
+      "sha256": "b015f681dbaf3575f6fe3223e41ae5c163c05ecb94297172ee3d5594f5252c4d"
+    },
+    "review.json": {
+      "bytes": 7071,
+      "sha256": "62930f524b13e5e286bf2d21441343ce79a0999793cbd074c3f732ff9a8b61e0"
+    },
+    "头像栏-前后对比.png": {
+      "bytes": 301430,
+      "sha256": "8060cac7316f3a31424edeaa0feae8fd0930a46ff4b305e05c6ee7d445458692"
+    },
+    "头像栏-收紧.png": {
+      "bytes": 142688,
+      "sha256": "6b5873679f71bc15a4534cf75f4b41c4113111ad19b2414edca3e63b33946189"
+    },
+    "收紧头像栏-切换与确认.mp4": {
+      "bytes": 806613,
+      "sha256": "a1195ff1dd68899fea0d92ee159345eb2c83bcbe7c2e9471692687f2107c3797"
+    },
+    "窄屏-收紧头像栏.png": {
+      "bytes": 370855,
+      "sha256": "d3a208710914d020a26f137080ebb67420956a70d7aaed601fc24930fff9ac26"
+    },
+    "试听-移动与确认.wav": {
+      "bytes": 768044,
+      "sha256": "1161006d9e251d6a5e71157029918d9d782addaf7ecd80e420d27c9c3bdb9d7e"
+    }
+  },
+  "editor_f5": "Root harbor -> Select Character -> Jack -> Right Carmen -> Return -> harbor shows Carmen -> F8; game window absent confirmed"
+}

@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://vhxkhrubqw1m"
 path.s3tc="res://.godot/imported/L24_Rock.png-f882b36c3906ad1255b9b24264941c30.s3tc.ctex"
+path.etc2="res://.godot/imported/L24_Rock.png-f882b36c3906ad1255b9b24264941c30.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/L24_Rock.png"
-dest_files=["res://.godot/imported/L24_Rock.png-f882b36c3906ad1255b9b24264941c30.s3tc.ctex"]
+dest_files=["res://.godot/imported/L24_Rock.png-f882b36c3906ad1255b9b24264941c30.s3tc.ctex", "res://.godot/imported/L24_Rock.png-f882b36c3906ad1255b9b24264941c30.etc2.ctex"]
 
 [params]
 

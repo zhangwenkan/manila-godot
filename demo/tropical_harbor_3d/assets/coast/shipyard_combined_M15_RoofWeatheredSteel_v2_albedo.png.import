@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://ce15gcjdj7vyj"
 path.s3tc="res://.godot/imported/shipyard_combined_M15_RoofWeatheredSteel_v2_albedo.png-5781bc348e08df775ef21b2b67dc3ce9.s3tc.ctex"
+path.etc2="res://.godot/imported/shipyard_combined_M15_RoofWeatheredSteel_v2_albedo.png-5781bc348e08df775ef21b2b67dc3ce9.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/coast/shipyard_combined_M15_RoofWeatheredSteel_v2_albedo.png"
-dest_files=["res://.godot/imported/shipyard_combined_M15_RoofWeatheredSteel_v2_albedo.png-5781bc348e08df775ef21b2b67dc3ce9.s3tc.ctex"]
+dest_files=["res://.godot/imported/shipyard_combined_M15_RoofWeatheredSteel_v2_albedo.png-5781bc348e08df775ef21b2b67dc3ce9.s3tc.ctex", "res://.godot/imported/shipyard_combined_M15_RoofWeatheredSteel_v2_albedo.png-5781bc348e08df775ef21b2b67dc3ce9.etc2.ctex"]
 
 [params]
 

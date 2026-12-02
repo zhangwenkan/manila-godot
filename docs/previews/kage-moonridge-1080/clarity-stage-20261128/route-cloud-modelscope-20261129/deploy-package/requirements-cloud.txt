@@ -1,0 +1,40 @@
+# H3-only requirements from the existing ComfyUI 0.44 deployment.
+# Linux wheels and CUDA ABI are checked on the cloud, not established by local CPU tests.
+# torch / torchvision / torchaudio / triton / nvidia-* MUST remain inherited.
+# setup_cloud.py enforces this before installing the resolved wheel plan.
+comfyui-frontend-package==1.57.6
+comfyui-workflow-templates==0.11.101
+comfyui-embedded-docs==0.5.16
+torchsde==0.2.6
+numpy==2.5.5
+einops==0.8.2
+transformers==5.24.0
+tokenizers==0.23.3
+sentencepiece==0.2.3
+safetensors==0.8.0
+aiohttp==3.14.5
+yarl==1.25.1
+PyYAML==6.0.4
+Pillow==13.0.0
+scipy==1.18.1
+tqdm==4.70.1
+psutil==7.2.2
+alembic==1.20.1
+SQLAlchemy==2.1.9
+filelock==4.3.1
+av==19.0.2
+comfy-aimdo==0.6.0
+comfy-kitchen==0.2.40
+requests==2.34.2
+simpleeval==1.0.8
+blake3==1.0.11
+kornia==0.9.2
+spandrel==0.4.2
+pydantic==2.14.4
+pydantic-settings==2.16.3
+PyOpenGL==3.1.10
+comfy-angle==0.1.1
+gguf==0.19.0
+protobuf==7.36.2
+packaging==26.3
+imageio-ffmpeg==0.8.1

@@ -1,0 +1,88 @@
+{
+  "state": "ready_for_user_review",
+  "prompt_id": "d796101f-44c3-4443-b8a2-754dd358dd1f",
+  "model": "MiniMax H3 Turbo Q4_K_M",
+  "source_sha256": "3436f6c745b4d72ae977f307ca2a74e41665b06fe67a4991beb4438c522fd629",
+  "request_sha256": "0c4ba832d2c0fdf5338aa88d45b9ba3e4a3de1a9d437a85e37e37c85ac3b76e3",
+  "seed": 11272719,
+  "submitted": "2026-11-27T16:44:21+08:00",
+  "finished": "2026-11-27T17:31:31+08:00",
+  "native_frames": 124,
+  "native_clip_sha256": "806b15dcd4e2ca508bb8fd1ca3a1b5abc58e5146ba6648989b57171c025d0446",
+  "native_audio_sha256": "e95e5d65bd1eb1035638fdfee7cd2d66677255173ee630c886af9e8ea2909207",
+  "file": "Izefia-薄荷小调.mp4",
+  "sha256": "9a6c4455a9bcd70cefe8c602a7ee37f3a5e51f8e00a07001d78f57b1ac816470",
+  "frames": 120,
+  "fps": 24,
+  "width": 640,
+  "height": 480,
+  "duration_seconds": 5,
+  "audio_codec": "AAC",
+  "audio_hz": 48000,
+  "audio_channels": 2,
+  "audio_processing": "Fixed gain on the first five seconds of the native audio",
+  "target_integrated_lufs": -21.0,
+  "peak_limit_dbtp": -1.5,
+  "requested_gain_db": -2.3,
+  "applied_gain_db": -2.3,
+  "peak_limited": false,
+  "native_audio_first_five_seconds": {
+    "integrated_lufs": -18.7,
+    "true_peak_dbtp": -2.8,
+    "loudness_range_lu": 9.9,
+    "gate_threshold_lufs": -30.72
+  },
+  "encoded_audio_first_five_seconds": {
+    "integrated_lufs": -21.05,
+    "true_peak_dbtp": -5.16,
+    "loudness_range_lu": 9.8,
+    "gate_threshold_lufs": -33.08
+  },
+  "full_video_and_audio_decode_passed": true,
+  "video_and_audio_timestamp_checks_passed": true,
+  "perceptual_audio_visual_sync_reviewed": false,
+  "visual_acceptance": "pending",
+  "audio_rms": 0.06284,
+  "audio_peak": 0.5513,
+  "decoded_audio_samples_per_channel": 240000,
+  "reference_theme": "#9DE7C6",
+  "source_image": "C:\\Users\\derwyn king\\Downloads\\793575e7-f7b3-4540-b546-2a3ff627231c (1).png",
+  "portrait_source": {
+    "prompt_id": "c98fa592-3479-4472-a8b7-9a6a0f020c2c",
+    "frame_index": 16,
+    "guide_indices": [
+      79,
+      119
+    ],
+    "sha256": "40053933c0c2ed241e483656420424d5784e1c698c8d5a9cc41c751bbe5aae45"
+  },
+  "visual_review": {
+    "status": "ready_for_user_review",
+    "reviewed_date": "2026-11-27",
+    "method": "Full-film frame samples at intervals of three frames, every ending face frame from 79 to 119, and enlarged instrument-action frames",
+    "natural_speed_playback_reviewed": false,
+    "observations": [
+      "The character moves into the right side, with complete hair, shoulders, necklace and instrument retained.",
+      "The face stays substantially smaller than rejected take B and leaves the left half as defocused scenery.",
+      "The chosen natural portrait retains a faint smile, comfortably open eyelids, brown iris rings and small reflections.",
+      "The final 41 frames show minor expression and head movement without a distinct post-settle nod.",
+      "A blink occurs near 4.71 to 4.79 seconds and the eyes reopen before the final frame.",
+      "Both hands and the instrument remain present through the visible playing action.",
+      "The original tree and village lighting gradually merge into mint-green defocus."
+    ],
+    "limitations": [
+      "The 640x480 rendering limits fine iris texture when the face occupies a modest portion of the frame.",
+      "Some fine finger contours soften during the opening plucks and the fretting-hand position change.",
+      "No listening review or note-by-note correspondence between fingers and native generated sound has been completed.",
+      "Visual acceptance remains for the user."
+    ],
+    "rejected_intermediates": [
+      "take-b, rejected for large central face, expression and late head nod",
+      "study-c unretouched gaze, looking sideways",
+      "study-eyes-c later frames, overly round open eyes",
+      "study-c local iris repaint, rejected as unnatural"
+    ],
+    "adopted_portrait": "study-natural-d zero-based frame 16, generated naturally without eye retouch",
+    "independent_review": "A second reviewer decoded all 120 frames and checked dense ending-face and playing-hand samples. It found no distinct late nod, persistent sideways gaze, detached hand, or major instrument discontinuity. Fine finger contours and small iris detail remain limited."
+  }
+}

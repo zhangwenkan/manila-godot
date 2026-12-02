@@ -1,0 +1,1310 @@
+{
+  "status": "technical_decode_success_visual_review_pending",
+  "decode_prompt_id": "mainf-fixture-decode",
+  "sample_prompt_id": "mainf-fixture-valid",
+  "native": [
+    1280,
+    736,
+    124,
+    24
+  ],
+  "video": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\fixture.mp4",
+  "full_video_decode": true,
+  "exact_video_pts": true,
+  "video_duration_seconds": 5.166666666666667,
+  "full_audio_decode": true,
+  "audio_sample_rate": 32000,
+  "audio_samples": 165600,
+  "audio_duration_seconds": 5.175,
+  "audio_pts_contiguous": true,
+  "images": [
+    {
+      "index": 0,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0000.png",
+      "sha256": "24d3c5d4500086fd8ebbacc35f33f072a09178836ad9cc273fbe5d38ca56e490"
+    },
+    {
+      "index": 1,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0001.png",
+      "sha256": "3b54f868cc4c6f8d2c1f736ef1524201e8446322c5a34256bede84e43703ebaa"
+    },
+    {
+      "index": 2,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0002.png",
+      "sha256": "1a1ae598e752995c73116eb2174dbab02834801b2ce7ba08be1091567478a682"
+    },
+    {
+      "index": 3,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0003.png",
+      "sha256": "50e9d3e015d047a18021829852e7a19d08441a0481f5811aa4e7cf05861fa739"
+    },
+    {
+      "index": 4,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0004.png",
+      "sha256": "d2448a1ca399ee1a0d9fbc2bcc5affcac92f68de9b2d1cb60cf7fee43c82e2e8"
+    },
+    {
+      "index": 5,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0005.png",
+      "sha256": "24805524fc9673b56825b40dd6fc193ad5793a7f4badd960f31dc0282f060ee0"
+    },
+    {
+      "index": 6,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0006.png",
+      "sha256": "35345b957d7783a1061bbff227df14e1111d7d3308d4f0fb520aa06daf58082d"
+    },
+    {
+      "index": 7,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0007.png",
+      "sha256": "481cfda2de138c33ae390991e305ad6374177981bde7ed9fb89add24556fdb9c"
+    },
+    {
+      "index": 8,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0008.png",
+      "sha256": "29820f0e663547bf367bbdfb1f6c81d273ff392b3c7b4c093d0701229ff30f90"
+    },
+    {
+      "index": 9,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0009.png",
+      "sha256": "664699c00879c3c690e5fed0960fe122f2169024de8a1ef9a019013cc9bfae12"
+    },
+    {
+      "index": 10,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0010.png",
+      "sha256": "bd50de97301bb9b8cd579ec41e4bc189852cd0b2a4d4b387cb9402d6d52adcc0"
+    },
+    {
+      "index": 11,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0011.png",
+      "sha256": "6b68e94c84b92ea5a4f973941eed3b52006ac19c7e2917eaaefecbce9020cc16"
+    },
+    {
+      "index": 12,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0012.png",
+      "sha256": "b53a066508eceb5620e3018771809b24ba7ac624d8345a8f9cf4955d28b2d1c8"
+    },
+    {
+      "index": 13,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0013.png",
+      "sha256": "8acfef5e519746a82155208f6a9026a518a4737aa39ee995bae6b731191eba86"
+    },
+    {
+      "index": 14,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0014.png",
+      "sha256": "03885fe6d3bf36fed856dade45baeb056f815487049b4cb2cc1d6dd783e03d96"
+    },
+    {
+      "index": 15,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0015.png",
+      "sha256": "d9d516c33bccbcb9f34cea553cf8e6837e940460c716ea2f227aae4772ee9705"
+    },
+    {
+      "index": 16,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0016.png",
+      "sha256": "7af1496062f9cbb39dbd13a9d1fe9103a126755513ab6c9d7f0e27753733b8ab"
+    },
+    {
+      "index": 17,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0017.png",
+      "sha256": "6cbaf55b4fdd8a74949fe3ed7b71ac1b0f8b2ce90ad8ca7e63c43ceeb192f5f4"
+    },
+    {
+      "index": 18,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0018.png",
+      "sha256": "76084238923e3471ba19304e0b10f55982d12d080ff772b7b804fc3290fa73cd"
+    },
+    {
+      "index": 19,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0019.png",
+      "sha256": "d1321eb5360b4c044e537909b5ea87d7b568b8d196f996decac93ab769614c90"
+    },
+    {
+      "index": 20,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0020.png",
+      "sha256": "cd8377422837671bbdc3a75c64cffd76d3e0152b4429265766538eb66f632aee"
+    },
+    {
+      "index": 21,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0021.png",
+      "sha256": "5d6056b8b126582546b41810bd4a5f1d2ac1d9913a9242d7b75cfa3de0ddd014"
+    },
+    {
+      "index": 22,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0022.png",
+      "sha256": "0d3ef5b5dda0f4aecd7897015a1709b82b3b5b88c06bc5d3640c30d04f6f5b3b"
+    },
+    {
+      "index": 23,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0023.png",
+      "sha256": "d733c0d54938be9a989f7d0139965ee61c0f3589b7e7c5c681588ec04400adda"
+    },
+    {
+      "index": 24,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0024.png",
+      "sha256": "56f875724bf06c81c6493da8a65a4cb782e62d8710d84ba3c24d33ef421dabf0"
+    },
+    {
+      "index": 25,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0025.png",
+      "sha256": "99e9b88110ba0d27f67e17001e17a038ff90ebb411cef9a37bd23710a74961bf"
+    },
+    {
+      "index": 26,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0026.png",
+      "sha256": "7e9e484389eea3920bcf04c7043ce0b7ab2c1af0ef4626e926ecb3669b9bd21f"
+    },
+    {
+      "index": 27,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0027.png",
+      "sha256": "008ee20f9e4c20a888aeb8804b28895cd0f6bcb32a8e78c409d19b171c9f2493"
+    },
+    {
+      "index": 28,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0028.png",
+      "sha256": "6df6a8585083b86cdb8866522eaf0d23f6deca0b6cf757092697c5fe5241b9cf"
+    },
+    {
+      "index": 29,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0029.png",
+      "sha256": "6ee0e6ece0fd1b7cf6edb55cb37f67a25cb858041fa934fdd673609e2ca0399a"
+    },
+    {
+      "index": 30,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0030.png",
+      "sha256": "8031e5f1301e67e4bb286c3f11f6aec1344c5738076cb38efb810576a7e70149"
+    },
+    {
+      "index": 31,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0031.png",
+      "sha256": "4a4fc1bcd3bd5324fb2d86b9541383f06ebd3f718601b76d5f70302c49bf9ba3"
+    },
+    {
+      "index": 32,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0032.png",
+      "sha256": "c020831295c89b201a2408bae9412e912d231ac769fc5e439ee7a4e392acd850"
+    },
+    {
+      "index": 33,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0033.png",
+      "sha256": "4a9447b95f3b03c398ec7e2b6e564e603b5203a0437cf9fa1c50c8a1e3a18982"
+    },
+    {
+      "index": 34,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0034.png",
+      "sha256": "663b3fdcc1443d4bc16d83adf32b91ab1ef2dcb8b434ce7586b0ccfbf3bed46d"
+    },
+    {
+      "index": 35,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0035.png",
+      "sha256": "96cd8219008d6fd9a2f5e4f0837e24b7582bf496a3bf5e58425be7eb096a0709"
+    },
+    {
+      "index": 36,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0036.png",
+      "sha256": "0054a5595a66f24d2b6ce2b654b06adcb9e68d140e88b3cae4fbf5ae96bd67b9"
+    },
+    {
+      "index": 37,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0037.png",
+      "sha256": "769cccc4903ded9ab8b770679022dbe5d8655597e268d906cbafb3be0dce234a"
+    },
+    {
+      "index": 38,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0038.png",
+      "sha256": "e856ae934b0588a8a6e3c3b1de70902ab17f029163716c59387b850754b1f566"
+    },
+    {
+      "index": 39,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0039.png",
+      "sha256": "e4460dccd2ba6b975256db2070e95ce5472fafae3c187a97ffa2930e6f1112cb"
+    },
+    {
+      "index": 40,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0040.png",
+      "sha256": "dbb5a3723caf1c6b4954561ad5965f547ec5d3586a8e7970cfbf6c484efc2da0"
+    },
+    {
+      "index": 41,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0041.png",
+      "sha256": "b8a6dc9bc37ce3f38979da4b8d5d3566362c34ccd43987f4a99dc84649497aa1"
+    },
+    {
+      "index": 42,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0042.png",
+      "sha256": "fa5a68689941456dedf228983f4d0e5a95ac371684f6259bf7adfeb2fb337105"
+    },
+    {
+      "index": 43,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0043.png",
+      "sha256": "7160b655f640843ac217281669bb4336045d5fa7ca5d43abe3a5e67ceff3e4b0"
+    },
+    {
+      "index": 44,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0044.png",
+      "sha256": "ff66ed3a65d3fd0b0c8bcd488b97bcf2cbebd648b070342e79f3d746e1b401bb"
+    },
+    {
+      "index": 45,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0045.png",
+      "sha256": "8ccedfdb08b71b7b9da1c050437a88e295410c5b967908f11d7ba9d5c970ee48"
+    },
+    {
+      "index": 46,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0046.png",
+      "sha256": "09713852bfa2a2da29f0fe802cea64c5b70ba0b0d4116433f962dec874067e11"
+    },
+    {
+      "index": 47,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0047.png",
+      "sha256": "2ec366e46f500fd4310007451c9f36810b22dce060b65bd92c21d026461acfdb"
+    },
+    {
+      "index": 48,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0048.png",
+      "sha256": "a80c76be3d77e6cf81d8e186666cf3c97710b35adba4db342a8521062cafac67"
+    },
+    {
+      "index": 49,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0049.png",
+      "sha256": "ffaf35546023dd8131281d93ed08a39bd1a64e5d9fcbe87d0eebc7dd4480bd3d"
+    },
+    {
+      "index": 50,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0050.png",
+      "sha256": "171a3aeb582812271a0b9b044ddcaac33c0b059389cfd929b8ef384c56ab537c"
+    },
+    {
+      "index": 51,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0051.png",
+      "sha256": "94c05632ce0436104e5bacb9e6c33a53c592ee202b683eb9b10227b110aa2a7c"
+    },
+    {
+      "index": 52,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0052.png",
+      "sha256": "a215b3c8ffdccc8e43b4a411374fa559ae17cb8312859a05882339e1dca85ec7"
+    },
+    {
+      "index": 53,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0053.png",
+      "sha256": "ed00c23642e2b57dc03a72b375cf9ed8a5f6fbfde1f12492eed76dd1186317b2"
+    },
+    {
+      "index": 54,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0054.png",
+      "sha256": "e1f106554c221074e22f6c1955c3d45e8fdbe6e4ba2ff7c90ba68c22df7a4099"
+    },
+    {
+      "index": 55,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0055.png",
+      "sha256": "329af32d6097a01ee85659ade4414dff9d3be5858bc5867a1d2636b6aa895da9"
+    },
+    {
+      "index": 56,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0056.png",
+      "sha256": "a4bf819ba1af1cbded53c314cd2e29ea0328c8d9b3c93356fc490d489f1d3839"
+    },
+    {
+      "index": 57,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0057.png",
+      "sha256": "657154ac04ca4e311faf9d554ee130a3fc65017b9f7bfe0116c0341484722f50"
+    },
+    {
+      "index": 58,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0058.png",
+      "sha256": "a9d52f6f5168676e05e5db31479caefc33b4a8f5677f89ffea408c0cacb83e9b"
+    },
+    {
+      "index": 59,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0059.png",
+      "sha256": "758894936e384d4583ded98e160ae900f64c8e0eb92674be61c638dbcc24507e"
+    },
+    {
+      "index": 60,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0060.png",
+      "sha256": "b3a6a26c09ce0c3c9d94aeb04de36ffe48348f15e493eeb751d1fd5900bc159f"
+    },
+    {
+      "index": 61,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0061.png",
+      "sha256": "eb1b9df313e9be25f1796816aeba7cbd5118d5d1d67b2935754e325292b5fe4d"
+    },
+    {
+      "index": 62,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0062.png",
+      "sha256": "74ab9dbd5d445e300561725ef28c4dfd6c1872c65d393cc2578c894738ae2ae5"
+    },
+    {
+      "index": 63,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0063.png",
+      "sha256": "4d2e6d7680409fe821a494f1412e351a7bb11651e178d60b68898a3993cdb1d9"
+    },
+    {
+      "index": 64,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0064.png",
+      "sha256": "d5af62eab8d7ce163759581b853012bacdbccbe5e45453c35394dfa6220bef66"
+    },
+    {
+      "index": 65,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0065.png",
+      "sha256": "cab5edbf750e7965b768aa90d0720fefc14237e4f379a224c1e6fd36ff5ed4b1"
+    },
+    {
+      "index": 66,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0066.png",
+      "sha256": "511e82fb8c35184fa3ba04fadbb7ca5d1698d8f02634c77925842b9672cfcb97"
+    },
+    {
+      "index": 67,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0067.png",
+      "sha256": "d42402a09f3a25e3c67193859b3d4f9b7dd6a65041150b34eeb3bba73abcb375"
+    },
+    {
+      "index": 68,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0068.png",
+      "sha256": "2b61512c66901a575ddf892aa1e7eed74050966cf235eab44afe13d10ced0916"
+    },
+    {
+      "index": 69,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0069.png",
+      "sha256": "941b9bc8ae864d1f4c1c69582c5d789af51619ab8229bc2a971549a1f72f1b94"
+    },
+    {
+      "index": 70,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0070.png",
+      "sha256": "b34866a87120118628dd3418ba8e884ada4df189ebbc51d596d37280ddf2fcfd"
+    },
+    {
+      "index": 71,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0071.png",
+      "sha256": "f46ec95a0fa580e2950f133455a24a0cb83addbbe80e7ea3ea59205ddfe0c178"
+    },
+    {
+      "index": 72,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0072.png",
+      "sha256": "5d017412c2986bf5059c8cc3c0e1de64ebcf760fd7927c7810aa844b718a50e9"
+    },
+    {
+      "index": 73,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0073.png",
+      "sha256": "1d78240522deaedea31a549eb650e19aa351dce8e51991dc0287fd379c954696"
+    },
+    {
+      "index": 74,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0074.png",
+      "sha256": "dbf2bcddd62c239a07a17af6a8e2059960bf019e12fe77f673b14be878436f10"
+    },
+    {
+      "index": 75,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0075.png",
+      "sha256": "7b10420ac595acf3b58252d02884008fb4074b9ed056fc30d2c50dbce905a5f9"
+    },
+    {
+      "index": 76,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0076.png",
+      "sha256": "9b3f27ae2629b0b00d06f3d395a7548a177ac63594c2b4285cc6172155034719"
+    },
+    {
+      "index": 77,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0077.png",
+      "sha256": "f63bd6c54e406b830884ca2c148ebb043bc927da9dfaa589b72d727794e4a8f8"
+    },
+    {
+      "index": 78,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0078.png",
+      "sha256": "e4944cd1a68d4fec3f0f095e047ba6c640d079aba8fd0fbb1f1df7c5e95f86b6"
+    },
+    {
+      "index": 79,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0079.png",
+      "sha256": "e39dcdc62ef4f76006d6f1caaaea3112647c5523091bb494b9461d4e50cf1cf5"
+    },
+    {
+      "index": 80,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0080.png",
+      "sha256": "404b4b218252c7b491c3d99a987c9e27fd9e4277a39ac4daaa6fffe63f6e1442"
+    },
+    {
+      "index": 81,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0081.png",
+      "sha256": "1bdf4612ac9cbfa8b70d3affec401bc2aeda059b3397cfba4ebce8aba41d1902"
+    },
+    {
+      "index": 82,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0082.png",
+      "sha256": "77711f374f75e138b49a9b3a8726bb9bd46daa75d8349c6b3c78aba2620eabd1"
+    },
+    {
+      "index": 83,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0083.png",
+      "sha256": "20bf70d5ad058b42d08c2167b2277cc45605aae0864f02c7c8c9ec1630937c63"
+    },
+    {
+      "index": 84,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0084.png",
+      "sha256": "33b7cb096e36f170dec42bf7a4388076e5552a94fbf358587a36dd425f837859"
+    },
+    {
+      "index": 85,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0085.png",
+      "sha256": "4c3699b23fe9ab2b28faef297dbe5e2432ff8a646337c8e5d9b392aea7ae67d0"
+    },
+    {
+      "index": 86,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0086.png",
+      "sha256": "4f10ad29cbde2c74103a22a6741a4062e623b829f5a0627e246e80190988c615"
+    },
+    {
+      "index": 87,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0087.png",
+      "sha256": "218a3c87517d15cf689ac51312d96a98fe1331a9d1cb072a17e8c29b1eb4dfde"
+    },
+    {
+      "index": 88,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0088.png",
+      "sha256": "e7135a47f2989bf68b9f904e5ded71f4545127fdcafbed3c20204fa36b7047cb"
+    },
+    {
+      "index": 89,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0089.png",
+      "sha256": "c61b9dc28d301dceb88418600c95416267c7b1f9ab867be080e14da314736abd"
+    },
+    {
+      "index": 90,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0090.png",
+      "sha256": "d8256141f0a8a4a62f34091a163294f4c4d78179b5b82d3b5b283f699be26926"
+    },
+    {
+      "index": 91,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0091.png",
+      "sha256": "4cd937e859374c1de620def348ec8d16c2d241c3cb3081654189f44adec02c39"
+    },
+    {
+      "index": 92,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0092.png",
+      "sha256": "0c7f2b0fafbaea2dda3758bedb8617d1d94f30013ae4a2015a0377c79bc31c45"
+    },
+    {
+      "index": 93,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0093.png",
+      "sha256": "96e8c237a3b6f406fa570dea90309ff448f996569d9156d229562c43aeb68639"
+    },
+    {
+      "index": 94,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0094.png",
+      "sha256": "24b2e10d914735751e3c0a52b250ab6bc649a988f8ebadd1d684bd90e89bf87b"
+    },
+    {
+      "index": 95,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0095.png",
+      "sha256": "c4ed162c67bd7576880d27b034b028f400fe65ac089f7955431cdca608733f17"
+    },
+    {
+      "index": 96,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0096.png",
+      "sha256": "7bce12058bcc3c49e972520f09f91f296e128e39d55058a095708f4e2eb6f8c8"
+    },
+    {
+      "index": 97,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0097.png",
+      "sha256": "5044124d15ff8c0601bb0ce1eb8d4deb0d5789b29756539d700c89c2235f88fc"
+    },
+    {
+      "index": 98,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0098.png",
+      "sha256": "4372a470f90449c35d46d404b259206bed6fd2c1e9bbb61035e4a8dcc6a392bd"
+    },
+    {
+      "index": 99,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0099.png",
+      "sha256": "21eac6970d15e3d23c5b9094e842bc83eb32fd454cfba1f21fec104e574175ce"
+    },
+    {
+      "index": 100,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0100.png",
+      "sha256": "d15ca31d4ea1828148959509ac61e2eb27791bcb2ed896aa6d9edb4543199982"
+    },
+    {
+      "index": 101,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0101.png",
+      "sha256": "83d293c9292e9319b8748d55486cbf23797dfe97a4c43bbef3c86c3526d3ec2c"
+    },
+    {
+      "index": 102,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0102.png",
+      "sha256": "7ab7450bf4e52482fef963c7cd7b3926db77dc693695c00f94e1553039161d64"
+    },
+    {
+      "index": 103,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0103.png",
+      "sha256": "2cdbf94183dbfd4fd28e0f279d8c01dd47ff045eb628c5932dae3b452f2c9b3d"
+    },
+    {
+      "index": 104,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0104.png",
+      "sha256": "937d6d018ca1e707bb298c88c6428da3f3a8ba7f202c6e1979aa17af8b565a04"
+    },
+    {
+      "index": 105,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0105.png",
+      "sha256": "18a799b1051fdcd97f5e5795514d39fc81dd4381d671dc2dacce0bb2c6e93857"
+    },
+    {
+      "index": 106,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0106.png",
+      "sha256": "88cd017d90d3c453cab291e5f90098c6c19c418b1c7a43e77ca0bda92e5ad654"
+    },
+    {
+      "index": 107,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0107.png",
+      "sha256": "ee2fb77a426a3e3d2e9d47eebee2e5f0cd1973eeb6725136357925f28f1deadf"
+    },
+    {
+      "index": 108,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0108.png",
+      "sha256": "0d59d18f5c31cbbf1c00f1704a6462ba8ec97b4ca67b300b0b76d071e87e6880"
+    },
+    {
+      "index": 109,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0109.png",
+      "sha256": "be539e3aa4f6c6d0673a7350dfa51b2c631e3288148ac7e7bc9201ea93c38a7e"
+    },
+    {
+      "index": 110,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0110.png",
+      "sha256": "11a847bda1e2af1ef67374a2faf9dfe6b19965b38962110324cc6460918830e3"
+    },
+    {
+      "index": 111,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0111.png",
+      "sha256": "b7ada5f31e52782ede1b85be4c965075932a990326471572f790bf7a14b50038"
+    },
+    {
+      "index": 112,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0112.png",
+      "sha256": "12bc71153c183045a7705867d6c3e969e4c63b582c118c680e22574683e1b6d6"
+    },
+    {
+      "index": 113,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0113.png",
+      "sha256": "eed11bce348eed1e1c7ad0115143898b151dc402c352e7b46d29b5a01993ec8c"
+    },
+    {
+      "index": 114,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0114.png",
+      "sha256": "a726c9dc6baa83ea67c667cf1c4854cf0d556514e0887733eb6289aceb2504c1"
+    },
+    {
+      "index": 115,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0115.png",
+      "sha256": "fbd2ec926f325e1cf0cdce47489e9346ad79abe57b3f0f3349cb1481462be6fd"
+    },
+    {
+      "index": 116,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0116.png",
+      "sha256": "31bd41211d0d434c6de23483746b18becf8d1a536f0a35c23dbde063f929c043"
+    },
+    {
+      "index": 117,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0117.png",
+      "sha256": "7dd263287c1fd6ce2b4e50e0eec975d0c030b7252d5b5909d268b41f8e9943fe"
+    },
+    {
+      "index": 118,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0118.png",
+      "sha256": "b1df8145cf36c1d4c3f9e109d1672d63037e1b0ae1ceaec511e80a59ed0062b4"
+    },
+    {
+      "index": 119,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0119.png",
+      "sha256": "8bb3c970b77babf781255b6444a8cb9168695941a46ed224a39b4df3a51e33f2"
+    },
+    {
+      "index": 120,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0120.png",
+      "sha256": "bf23afddf82dc2577e31c0bdf4564d5e3acaf57e76d2eb965cad36f5bf98b5ae"
+    },
+    {
+      "index": 121,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0121.png",
+      "sha256": "4a734e174b83e14327b38989650cb3d290aefdc9a2bb0d2c16db9a3abc96c171"
+    },
+    {
+      "index": 122,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0122.png",
+      "sha256": "52f1daaba2dcf2feac2947898796499c70d9d38c0062e54e060ce2ef8c21953a"
+    },
+    {
+      "index": 123,
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0123.png",
+      "sha256": "92c401bfb391f3d159161769e66db48885d817d1e9c89803d4d86e8d6d5e0aa9"
+    }
+  ],
+  "safe_crop_xywh": [
+    0,
+    8,
+    1280,
+    720
+  ],
+  "sheet": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\review\\main720-source-contact-sheet.jpg",
+  "contact_sheet_frames": [
+    0,
+    12,
+    24,
+    36,
+    48,
+    60,
+    72,
+    84,
+    96,
+    108,
+    119,
+    123
+  ],
+  "preparation": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\valid\\preparation.json",
+  "preparation_sha256": "9e9054645b8c726201b736ece4e9810280457605475533a62bfde1660eea26fc",
+  "protected_sources": [
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\decode-history.json",
+      "sha256": "e315d712307b5d20e079abeb119aa04fb6d2b477a96e4d6f81554077f3bf41c2",
+      "bytes": 17892
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\valid\\preparation.json",
+      "sha256": "9e9054645b8c726201b736ece4e9810280457605475533a62bfde1660eea26fc",
+      "bytes": 7802
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\valid\\decode.api.json",
+      "sha256": "0a5e9de280d2a57ee5c1c05af69abacbe8a68f6b1221b03aa627e12345883d7e",
+      "bytes": 1975
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0000.png",
+      "sha256": "24d3c5d4500086fd8ebbacc35f33f072a09178836ad9cc273fbe5d38ca56e490",
+      "bytes": 5098
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0001.png",
+      "sha256": "3b54f868cc4c6f8d2c1f736ef1524201e8446322c5a34256bede84e43703ebaa",
+      "bytes": 5019
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0002.png",
+      "sha256": "1a1ae598e752995c73116eb2174dbab02834801b2ce7ba08be1091567478a682",
+      "bytes": 5128
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0003.png",
+      "sha256": "50e9d3e015d047a18021829852e7a19d08441a0481f5811aa4e7cf05861fa739",
+      "bytes": 5126
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0004.png",
+      "sha256": "d2448a1ca399ee1a0d9fbc2bcc5affcac92f68de9b2d1cb60cf7fee43c82e2e8",
+      "bytes": 5082
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0005.png",
+      "sha256": "24805524fc9673b56825b40dd6fc193ad5793a7f4badd960f31dc0282f060ee0",
+      "bytes": 5147
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0006.png",
+      "sha256": "35345b957d7783a1061bbff227df14e1111d7d3308d4f0fb520aa06daf58082d",
+      "bytes": 5146
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0007.png",
+      "sha256": "481cfda2de138c33ae390991e305ad6374177981bde7ed9fb89add24556fdb9c",
+      "bytes": 5087
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0008.png",
+      "sha256": "29820f0e663547bf367bbdfb1f6c81d273ff392b3c7b4c093d0701229ff30f90",
+      "bytes": 5165
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0009.png",
+      "sha256": "664699c00879c3c690e5fed0960fe122f2169024de8a1ef9a019013cc9bfae12",
+      "bytes": 5145
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0010.png",
+      "sha256": "bd50de97301bb9b8cd579ec41e4bc189852cd0b2a4d4b387cb9402d6d52adcc0",
+      "bytes": 5137
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0011.png",
+      "sha256": "6b68e94c84b92ea5a4f973941eed3b52006ac19c7e2917eaaefecbce9020cc16",
+      "bytes": 5019
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0012.png",
+      "sha256": "b53a066508eceb5620e3018771809b24ba7ac624d8345a8f9cf4955d28b2d1c8",
+      "bytes": 5177
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0013.png",
+      "sha256": "8acfef5e519746a82155208f6a9026a518a4737aa39ee995bae6b731191eba86",
+      "bytes": 5175
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0014.png",
+      "sha256": "03885fe6d3bf36fed856dade45baeb056f815487049b4cb2cc1d6dd783e03d96",
+      "bytes": 5132
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0015.png",
+      "sha256": "d9d516c33bccbcb9f34cea553cf8e6837e940460c716ea2f227aae4772ee9705",
+      "bytes": 5179
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0016.png",
+      "sha256": "7af1496062f9cbb39dbd13a9d1fe9103a126755513ab6c9d7f0e27753733b8ab",
+      "bytes": 5197
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0017.png",
+      "sha256": "6cbaf55b4fdd8a74949fe3ed7b71ac1b0f8b2ce90ad8ca7e63c43ceeb192f5f4",
+      "bytes": 5147
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0018.png",
+      "sha256": "76084238923e3471ba19304e0b10f55982d12d080ff772b7b804fc3290fa73cd",
+      "bytes": 5209
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0019.png",
+      "sha256": "d1321eb5360b4c044e537909b5ea87d7b568b8d196f996decac93ab769614c90",
+      "bytes": 5182
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0020.png",
+      "sha256": "cd8377422837671bbdc3a75c64cffd76d3e0152b4429265766538eb66f632aee",
+      "bytes": 5264
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0021.png",
+      "sha256": "5d6056b8b126582546b41810bd4a5f1d2ac1d9913a9242d7b75cfa3de0ddd014",
+      "bytes": 5179
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0022.png",
+      "sha256": "0d3ef5b5dda0f4aecd7897015a1709b82b3b5b88c06bc5d3640c30d04f6f5b3b",
+      "bytes": 5127
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0023.png",
+      "sha256": "d733c0d54938be9a989f7d0139965ee61c0f3589b7e7c5c681588ec04400adda",
+      "bytes": 5296
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0024.png",
+      "sha256": "56f875724bf06c81c6493da8a65a4cb782e62d8710d84ba3c24d33ef421dabf0",
+      "bytes": 5228
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0025.png",
+      "sha256": "99e9b88110ba0d27f67e17001e17a038ff90ebb411cef9a37bd23710a74961bf",
+      "bytes": 5285
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0026.png",
+      "sha256": "7e9e484389eea3920bcf04c7043ce0b7ab2c1af0ef4626e926ecb3669b9bd21f",
+      "bytes": 5306
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0027.png",
+      "sha256": "008ee20f9e4c20a888aeb8804b28895cd0f6bcb32a8e78c409d19b171c9f2493",
+      "bytes": 5250
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0028.png",
+      "sha256": "6df6a8585083b86cdb8866522eaf0d23f6deca0b6cf757092697c5fe5241b9cf",
+      "bytes": 5309
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0029.png",
+      "sha256": "6ee0e6ece0fd1b7cf6edb55cb37f67a25cb858041fa934fdd673609e2ca0399a",
+      "bytes": 5299
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0030.png",
+      "sha256": "8031e5f1301e67e4bb286c3f11f6aec1344c5738076cb38efb810576a7e70149",
+      "bytes": 5290
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0031.png",
+      "sha256": "4a4fc1bcd3bd5324fb2d86b9541383f06ebd3f718601b76d5f70302c49bf9ba3",
+      "bytes": 5176
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0032.png",
+      "sha256": "c020831295c89b201a2408bae9412e912d231ac769fc5e439ee7a4e392acd850",
+      "bytes": 5301
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0033.png",
+      "sha256": "4a9447b95f3b03c398ec7e2b6e564e603b5203a0437cf9fa1c50c8a1e3a18982",
+      "bytes": 5143
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0034.png",
+      "sha256": "663b3fdcc1443d4bc16d83adf32b91ab1ef2dcb8b434ce7586b0ccfbf3bed46d",
+      "bytes": 5235
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0035.png",
+      "sha256": "96cd8219008d6fd9a2f5e4f0837e24b7582bf496a3bf5e58425be7eb096a0709",
+      "bytes": 5288
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0036.png",
+      "sha256": "0054a5595a66f24d2b6ce2b654b06adcb9e68d140e88b3cae4fbf5ae96bd67b9",
+      "bytes": 5321
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0037.png",
+      "sha256": "769cccc4903ded9ab8b770679022dbe5d8655597e268d906cbafb3be0dce234a",
+      "bytes": 5246
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0038.png",
+      "sha256": "e856ae934b0588a8a6e3c3b1de70902ab17f029163716c59387b850754b1f566",
+      "bytes": 5319
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0039.png",
+      "sha256": "e4460dccd2ba6b975256db2070e95ce5472fafae3c187a97ffa2930e6f1112cb",
+      "bytes": 5305
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0040.png",
+      "sha256": "dbb5a3723caf1c6b4954561ad5965f547ec5d3586a8e7970cfbf6c484efc2da0",
+      "bytes": 5202
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0041.png",
+      "sha256": "b8a6dc9bc37ce3f38979da4b8d5d3566362c34ccd43987f4a99dc84649497aa1",
+      "bytes": 5135
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0042.png",
+      "sha256": "fa5a68689941456dedf228983f4d0e5a95ac371684f6259bf7adfeb2fb337105",
+      "bytes": 5245
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0043.png",
+      "sha256": "7160b655f640843ac217281669bb4336045d5fa7ca5d43abe3a5e67ceff3e4b0",
+      "bytes": 5239
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0044.png",
+      "sha256": "ff66ed3a65d3fd0b0c8bcd488b97bcf2cbebd648b070342e79f3d746e1b401bb",
+      "bytes": 5090
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0045.png",
+      "sha256": "8ccedfdb08b71b7b9da1c050437a88e295410c5b967908f11d7ba9d5c970ee48",
+      "bytes": 5232
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0046.png",
+      "sha256": "09713852bfa2a2da29f0fe802cea64c5b70ba0b0d4116433f962dec874067e11",
+      "bytes": 5254
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0047.png",
+      "sha256": "2ec366e46f500fd4310007451c9f36810b22dce060b65bd92c21d026461acfdb",
+      "bytes": 5203
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0048.png",
+      "sha256": "a80c76be3d77e6cf81d8e186666cf3c97710b35adba4db342a8521062cafac67",
+      "bytes": 5257
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0049.png",
+      "sha256": "ffaf35546023dd8131281d93ed08a39bd1a64e5d9fcbe87d0eebc7dd4480bd3d",
+      "bytes": 5242
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0050.png",
+      "sha256": "171a3aeb582812271a0b9b044ddcaac33c0b059389cfd929b8ef384c56ab537c",
+      "bytes": 5274
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0051.png",
+      "sha256": "94c05632ce0436104e5bacb9e6c33a53c592ee202b683eb9b10227b110aa2a7c",
+      "bytes": 5181
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0052.png",
+      "sha256": "a215b3c8ffdccc8e43b4a411374fa559ae17cb8312859a05882339e1dca85ec7",
+      "bytes": 5292
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0053.png",
+      "sha256": "ed00c23642e2b57dc03a72b375cf9ed8a5f6fbfde1f12492eed76dd1186317b2",
+      "bytes": 5289
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0054.png",
+      "sha256": "e1f106554c221074e22f6c1955c3d45e8fdbe6e4ba2ff7c90ba68c22df7a4099",
+      "bytes": 5228
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0055.png",
+      "sha256": "329af32d6097a01ee85659ade4414dff9d3be5858bc5867a1d2636b6aa895da9",
+      "bytes": 5132
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0056.png",
+      "sha256": "a4bf819ba1af1cbded53c314cd2e29ea0328c8d9b3c93356fc490d489f1d3839",
+      "bytes": 5308
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0057.png",
+      "sha256": "657154ac04ca4e311faf9d554ee130a3fc65017b9f7bfe0116c0341484722f50",
+      "bytes": 5235
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0058.png",
+      "sha256": "a9d52f6f5168676e05e5db31479caefc33b4a8f5677f89ffea408c0cacb83e9b",
+      "bytes": 5313
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0059.png",
+      "sha256": "758894936e384d4583ded98e160ae900f64c8e0eb92674be61c638dbcc24507e",
+      "bytes": 5296
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0060.png",
+      "sha256": "b3a6a26c09ce0c3c9d94aeb04de36ffe48348f15e493eeb751d1fd5900bc159f",
+      "bytes": 5296
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0061.png",
+      "sha256": "eb1b9df313e9be25f1796816aeba7cbd5118d5d1d67b2935754e325292b5fe4d",
+      "bytes": 5190
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0062.png",
+      "sha256": "74ab9dbd5d445e300561725ef28c4dfd6c1872c65d393cc2578c894738ae2ae5",
+      "bytes": 5313
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0063.png",
+      "sha256": "4d2e6d7680409fe821a494f1412e351a7bb11651e178d60b68898a3993cdb1d9",
+      "bytes": 5317
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0064.png",
+      "sha256": "d5af62eab8d7ce163759581b853012bacdbccbe5e45453c35394dfa6220bef66",
+      "bytes": 5241
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0065.png",
+      "sha256": "cab5edbf750e7965b768aa90d0720fefc14237e4f379a224c1e6fd36ff5ed4b1",
+      "bytes": 5308
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0066.png",
+      "sha256": "511e82fb8c35184fa3ba04fadbb7ca5d1698d8f02634c77925842b9672cfcb97",
+      "bytes": 5160
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0067.png",
+      "sha256": "d42402a09f3a25e3c67193859b3d4f9b7dd6a65041150b34eeb3bba73abcb375",
+      "bytes": 5257
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0068.png",
+      "sha256": "2b61512c66901a575ddf892aa1e7eed74050966cf235eab44afe13d10ced0916",
+      "bytes": 5325
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0069.png",
+      "sha256": "941b9bc8ae864d1f4c1c69582c5d789af51619ab8229bc2a971549a1f72f1b94",
+      "bytes": 5303
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0070.png",
+      "sha256": "b34866a87120118628dd3418ba8e884ada4df189ebbc51d596d37280ddf2fcfd",
+      "bytes": 5216
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0071.png",
+      "sha256": "f46ec95a0fa580e2950f133455a24a0cb83addbbe80e7ea3ea59205ddfe0c178",
+      "bytes": 5139
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0072.png",
+      "sha256": "5d017412c2986bf5059c8cc3c0e1de64ebcf760fd7927c7810aa844b718a50e9",
+      "bytes": 5245
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0073.png",
+      "sha256": "1d78240522deaedea31a549eb650e19aa351dce8e51991dc0287fd379c954696",
+      "bytes": 5242
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0074.png",
+      "sha256": "dbf2bcddd62c239a07a17af6a8e2059960bf019e12fe77f673b14be878436f10",
+      "bytes": 5193
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0075.png",
+      "sha256": "7b10420ac595acf3b58252d02884008fb4074b9ed056fc30d2c50dbce905a5f9",
+      "bytes": 5235
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0076.png",
+      "sha256": "9b3f27ae2629b0b00d06f3d395a7548a177ac63594c2b4285cc6172155034719",
+      "bytes": 5267
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0077.png",
+      "sha256": "f63bd6c54e406b830884ca2c148ebb043bc927da9dfaa589b72d727794e4a8f8",
+      "bytes": 5084
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0078.png",
+      "sha256": "e4944cd1a68d4fec3f0f095e047ba6c640d079aba8fd0fbb1f1df7c5e95f86b6",
+      "bytes": 5273
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0079.png",
+      "sha256": "e39dcdc62ef4f76006d6f1caaaea3112647c5523091bb494b9461d4e50cf1cf5",
+      "bytes": 5259
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0080.png",
+      "sha256": "404b4b218252c7b491c3d99a987c9e27fd9e4277a39ac4daaa6fffe63f6e1442",
+      "bytes": 5310
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0081.png",
+      "sha256": "1bdf4612ac9cbfa8b70d3affec401bc2aeda059b3397cfba4ebce8aba41d1902",
+      "bytes": 5210
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0082.png",
+      "sha256": "77711f374f75e138b49a9b3a8726bb9bd46daa75d8349c6b3c78aba2620eabd1",
+      "bytes": 5318
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0083.png",
+      "sha256": "20bf70d5ad058b42d08c2167b2277cc45605aae0864f02c7c8c9ec1630937c63",
+      "bytes": 5320
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0084.png",
+      "sha256": "33b7cb096e36f170dec42bf7a4388076e5552a94fbf358587a36dd425f837859",
+      "bytes": 5252
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0085.png",
+      "sha256": "4c3699b23fe9ab2b28faef297dbe5e2432ff8a646337c8e5d9b392aea7ae67d0",
+      "bytes": 5316
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0086.png",
+      "sha256": "4f10ad29cbde2c74103a22a6741a4062e623b829f5a0627e246e80190988c615",
+      "bytes": 5325
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0087.png",
+      "sha256": "218a3c87517d15cf689ac51312d96a98fe1331a9d1cb072a17e8c29b1eb4dfde",
+      "bytes": 5272
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0088.png",
+      "sha256": "e7135a47f2989bf68b9f904e5ded71f4545127fdcafbed3c20204fa36b7047cb",
+      "bytes": 5170
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0089.png",
+      "sha256": "c61b9dc28d301dceb88418600c95416267c7b1f9ab867be080e14da314736abd",
+      "bytes": 5318
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0090.png",
+      "sha256": "d8256141f0a8a4a62f34091a163294f4c4d78179b5b82d3b5b283f699be26926",
+      "bytes": 5286
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0091.png",
+      "sha256": "4cd937e859374c1de620def348ec8d16c2d241c3cb3081654189f44adec02c39",
+      "bytes": 5186
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0092.png",
+      "sha256": "0c7f2b0fafbaea2dda3758bedb8617d1d94f30013ae4a2015a0377c79bc31c45",
+      "bytes": 5300
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0093.png",
+      "sha256": "96e8c237a3b6f406fa570dea90309ff448f996569d9156d229562c43aeb68639",
+      "bytes": 5304
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0094.png",
+      "sha256": "24b2e10d914735751e3c0a52b250ab6bc649a988f8ebadd1d684bd90e89bf87b",
+      "bytes": 5235
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0095.png",
+      "sha256": "c4ed162c67bd7576880d27b034b028f400fe65ac089f7955431cdca608733f17",
+      "bytes": 5293
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0096.png",
+      "sha256": "7bce12058bcc3c49e972520f09f91f296e128e39d55058a095708f4e2eb6f8c8",
+      "bytes": 5309
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0097.png",
+      "sha256": "5044124d15ff8c0601bb0ce1eb8d4deb0d5789b29756539d700c89c2235f88fc",
+      "bytes": 5250
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0098.png",
+      "sha256": "4372a470f90449c35d46d404b259206bed6fd2c1e9bbb61035e4a8dcc6a392bd",
+      "bytes": 5312
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0099.png",
+      "sha256": "21eac6970d15e3d23c5b9094e842bc83eb32fd454cfba1f21fec104e574175ce",
+      "bytes": 5136
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0100.png",
+      "sha256": "d15ca31d4ea1828148959509ac61e2eb27791bcb2ed896aa6d9edb4543199982",
+      "bytes": 5130
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0101.png",
+      "sha256": "83d293c9292e9319b8748d55486cbf23797dfe97a4c43bbef3c86c3526d3ec2c",
+      "bytes": 5157
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0102.png",
+      "sha256": "7ab7450bf4e52482fef963c7cd7b3926db77dc693695c00f94e1553039161d64",
+      "bytes": 5332
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0103.png",
+      "sha256": "2cdbf94183dbfd4fd28e0f279d8c01dd47ff045eb628c5932dae3b452f2c9b3d",
+      "bytes": 5337
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0104.png",
+      "sha256": "937d6d018ca1e707bb298c88c6428da3f3a8ba7f202c6e1979aa17af8b565a04",
+      "bytes": 5267
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0105.png",
+      "sha256": "18a799b1051fdcd97f5e5795514d39fc81dd4381d671dc2dacce0bb2c6e93857",
+      "bytes": 5322
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0106.png",
+      "sha256": "88cd017d90d3c453cab291e5f90098c6c19c418b1c7a43e77ca0bda92e5ad654",
+      "bytes": 5345
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0107.png",
+      "sha256": "ee2fb77a426a3e3d2e9d47eebee2e5f0cd1973eeb6725136357925f28f1deadf",
+      "bytes": 5285
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0108.png",
+      "sha256": "0d59d18f5c31cbbf1c00f1704a6462ba8ec97b4ca67b300b0b76d071e87e6880",
+      "bytes": 5348
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0109.png",
+      "sha256": "be539e3aa4f6c6d0673a7350dfa51b2c631e3288148ac7e7bc9201ea93c38a7e",
+      "bytes": 5333
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0110.png",
+      "sha256": "11a847bda1e2af1ef67374a2faf9dfe6b19965b38962110324cc6460918830e3",
+      "bytes": 5168
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0111.png",
+      "sha256": "b7ada5f31e52782ede1b85be4c965075932a990326471572f790bf7a14b50038",
+      "bytes": 5014
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0112.png",
+      "sha256": "12bc71153c183045a7705867d6c3e969e4c63b582c118c680e22574683e1b6d6",
+      "bytes": 5181
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0113.png",
+      "sha256": "eed11bce348eed1e1c7ad0115143898b151dc402c352e7b46d29b5a01993ec8c",
+      "bytes": 5189
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0114.png",
+      "sha256": "a726c9dc6baa83ea67c667cf1c4854cf0d556514e0887733eb6289aceb2504c1",
+      "bytes": 5141
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0115.png",
+      "sha256": "fbd2ec926f325e1cf0cdce47489e9346ad79abe57b3f0f3349cb1481462be6fd",
+      "bytes": 5187
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0116.png",
+      "sha256": "31bd41211d0d434c6de23483746b18becf8d1a536f0a35c23dbde063f929c043",
+      "bytes": 5200
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0117.png",
+      "sha256": "7dd263287c1fd6ce2b4e50e0eec975d0c030b7252d5b5909d268b41f8e9943fe",
+      "bytes": 5158
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0118.png",
+      "sha256": "b1df8145cf36c1d4c3f9e109d1672d63037e1b0ae1ceaec511e80a59ed0062b4",
+      "bytes": 5214
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0119.png",
+      "sha256": "8bb3c970b77babf781255b6444a8cb9168695941a46ed224a39b4df3a51e33f2",
+      "bytes": 5189
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0120.png",
+      "sha256": "bf23afddf82dc2577e31c0bdf4564d5e3acaf57e76d2eb965cad36f5bf98b5ae",
+      "bytes": 5330
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0121.png",
+      "sha256": "4a734e174b83e14327b38989650cb3d290aefdc9a2bb0d2c16db9a3abc96c171",
+      "bytes": 5171
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0122.png",
+      "sha256": "52f1daaba2dcf2feac2947898796499c70d9d38c0062e54e060ce2ef8c21953a",
+      "bytes": 5180
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\decoded_0123.png",
+      "sha256": "92c401bfb391f3d159161769e66db48885d817d1e9c89803d4d86e8d6d5e0aa9",
+      "bytes": 5349
+    },
+    {
+      "path": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\main-720p-f\\cpu-decode-fixtures-20261128-224414-916616\\output\\fixture.mp4",
+      "sha256": "5c54cd715bdc5846828c0c8837ac1ee93f8acbaa41b622340927d525b38f7a13",
+      "bytes": 420734
+    }
+  ],
+  "sources_unchanged": true,
+  "no_gpu_or_service_actions": true,
+  "candidate_selection": "pending; inspect full action, scene motion, continuity, hand/shuriken, face, crop and audio/BGM"
+}

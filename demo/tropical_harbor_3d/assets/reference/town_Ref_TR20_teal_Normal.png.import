@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://xt6vnjkvapro"
 path.s3tc="res://.godot/imported/town_Ref_TR20_teal_Normal.png-31e8afefe2a65d28fef29c9415c72c6a.s3tc.ctex"
+path.etc2="res://.godot/imported/town_Ref_TR20_teal_Normal.png-31e8afefe2a65d28fef29c9415c72c6a.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/town_Ref_TR20_teal_Normal.png"
-dest_files=["res://.godot/imported/town_Ref_TR20_teal_Normal.png-31e8afefe2a65d28fef29c9415c72c6a.s3tc.ctex"]
+dest_files=["res://.godot/imported/town_Ref_TR20_teal_Normal.png-31e8afefe2a65d28fef29c9415c72c6a.s3tc.ctex", "res://.godot/imported/town_Ref_TR20_teal_Normal.png-31e8afefe2a65d28fef29c9415c72c6a.etc2.ctex"]
 
 [params]
 

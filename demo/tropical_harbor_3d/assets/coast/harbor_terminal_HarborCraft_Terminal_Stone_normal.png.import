@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dvgr3b4sl4n8"
 path.bptc="res://.godot/imported/harbor_terminal_HarborCraft_Terminal_Stone_normal.png-66c656da72fdc40b5623afda7bda79f6.bptc.ctex"
+path.astc="res://.godot/imported/harbor_terminal_HarborCraft_Terminal_Stone_normal.png-66c656da72fdc40b5623afda7bda79f6.astc.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/coast/harbor_terminal_HarborCraft_Terminal_Stone_normal.png"
-dest_files=["res://.godot/imported/harbor_terminal_HarborCraft_Terminal_Stone_normal.png-66c656da72fdc40b5623afda7bda79f6.bptc.ctex"]
+dest_files=["res://.godot/imported/harbor_terminal_HarborCraft_Terminal_Stone_normal.png-66c656da72fdc40b5623afda7bda79f6.bptc.ctex", "res://.godot/imported/harbor_terminal_HarborCraft_Terminal_Stone_normal.png-66c656da72fdc40b5623afda7bda79f6.astc.ctex"]
 
 [params]
 

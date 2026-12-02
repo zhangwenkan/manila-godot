@@ -1,0 +1,197 @@
+{
+  "date": "2026-11-29",
+  "state": "local_deployment_package_prepared_not_installed_no_upload_no_inference",
+  "cloud_hardware": {
+    "source": "user screenshot; not a live tool inspection",
+    "gpu": "NVIDIA A10",
+    "vram_total_mib": 23028,
+    "vram_used_mib_at_screenshot": 0,
+    "driver": "580.178.04",
+    "driver_cuda_compatibility": "13.0",
+    "torch": "2.13.0+cu130",
+    "torch_cuda": "13.0",
+    "ram_total_gib_displayed": 28,
+    "ram_available_gib_displayed": 27,
+    "swap_gib": 0,
+    "workspace": "/mnt/workspace",
+    "personal_storage_quota": "unverified; shared NAS df capacity is not personal quota",
+    "python_version": "unverified",
+    "network_and_torchvision_abi": "unverified",
+    "cloud_install_or_gpu_run_performed": false
+  },
+  "software": [
+    {
+      "repo": "https://github.com/Comfy-Org/ComfyUI",
+      "tag": "v0.44.0",
+      "commit": "2c75dc1b379a59e0880619d029607af5169a62ef",
+      "evidence": "local source-pins + GitHub tag API current read"
+    },
+    {
+      "repo": "https://github.com/ChrisColeTech/ComfyUI-GGUF-Loader",
+      "commit": "109a281b1a49570cb708f8543efea6383baba40a",
+      "evidence": "local deployed source-pins"
+    },
+    {
+      "repo": "https://github.com/nicolab28/ComfyUI-ClipProj",
+      "commit": "c01ba8fb8f41b4f2094dbd0b185cdc238fb6134c",
+      "required_if": "re-encoding prompts/reference images"
+    },
+    {
+      "source": ".godot/clarity-lab/runtime/custom_nodes/clarity_h3_cache",
+      "files": {
+        "__init__.py": "f3e7f34a19a3c471cb5ff527c668cb6c8f150f7f4c3e17c3e82bf713a6ddb48f",
+        "cache_format.py": "9a303efa22c5f0ccb31570b177f54d065f14a0609106262422d8079a939b4b70"
+      },
+      "note": "Pure data cache nodes; Linux import/smoke still required. Single writer required due POSIX rename overwrite behavior."
+    }
+  ],
+  "models": [
+    {
+      "path": "models/unet/minimax_h3_fl2va_turbo_Q4_K_M.gguf",
+      "repo": "ChrisColeTech/minimax-h3-turbo-GGUF",
+      "revision": "490f6dca88bd4ee9aac76a0055e5ee5793a18237",
+      "repo_path": "split/diffusion_models/minimax_h3_fl2va_turbo_Q4_K_M.gguf",
+      "bytes": 11388228544,
+      "sha256": "bda3ab221a917b5b6e7ec82011438cf6ed2d1e7ea579cf4f69297c7e3eaa2ba2",
+      "cached_F_required": true,
+      "url": "https://huggingface.co/ChrisColeTech/minimax-h3-turbo-GGUF/resolve/490f6dca88bd4ee9aac76a0055e5ee5793a18237/split/diffusion_models/minimax_h3_fl2va_turbo_Q4_K_M.gguf"
+    },
+    {
+      "path": "models/vae/minimax_h3_video_vae_int8_convrot.safetensors",
+      "repo": "Comfy-Org/MiniMax-H3",
+      "revision": "4b53a35191437de05370da548e59aeabe2a5a09a",
+      "repo_path": "vae/minimax_h3_video_vae_int8_convrot.safetensors",
+      "bytes": 2811065184,
+      "sha256": "52a2c8c73583c86e4f41cdcce3a6ad0ea562987bc0bf3d60a0cef5f5c8e60c0e",
+      "cached_F_required": true,
+      "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4b53a35191437de05370da548e59aeabe2a5a09a/vae/minimax_h3_video_vae_int8_convrot.safetensors"
+    },
+    {
+      "path": "models/vae/minimax_h3_audio_vae_fp32.safetensors",
+      "repo": "Comfy-Org/MiniMax-H3",
+      "revision": "main",
+      "repo_path": "vae/minimax_h3_audio_vae_fp32.safetensors",
+      "bytes": 605254808,
+      "sha256": "8e505d95dd1561d47abd43d4238fd40d9bb1ae9e147ed0a4cba778d76ae4db48",
+      "cached_F_required": true,
+      "source_note": "Published main URL from author guide; local full SHA rechecked 2026-11-29. Query at known pinned repo revision timed out, so do not label audio URL verified at that commit.",
+      "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors"
+    },
+    {
+      "path": "models/text_encoders/qwen3vl_4b_int8_convrot.safetensors",
+      "repo": "Comfy-Org/Krea-2",
+      "revision": "588feaf955b08b9ac4723eeb751752ab045dba71",
+      "repo_path": "text_encoders/qwen3vl_4b_int8_convrot.safetensors",
+      "bytes": 4858559240,
+      "sha256": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+      "cached_F_required": false,
+      "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+    },
+    {
+      "path": "models/clip_projections/mmh3-4b-ClipProj-v3.1.safetensors",
+      "repo": "NicoLab28/ClipProj-MiniMax-H3",
+      "revision": "2ebdbcdc27a29a9607efdb221a9afcb9a0cdd808",
+      "repo_path": "mmh3-4b-ClipProj-v3.1.safetensors",
+      "bytes": 26256128,
+      "sha256": "0184e5c8d666a131962506d21949c2d8a8c6f33445b7b5e347e9a7e0a5baa819",
+      "cached_F_required": false,
+      "url": "https://huggingface.co/NicoLab28/ClipProj-MiniMax-H3/resolve/2ebdbcdc27a29a9607efdb221a9afcb9a0cdd808/mmh3-4b-ClipProj-v3.1.safetensors"
+    }
+  ],
+  "total_full_bytes": 19689363904,
+  "total_cached_F_bytes": 14804548536,
+  "cache": {
+    "manifest": ".godot/clarity-lab/runtime/output/h3cache/Kage_MainF_20261128_1280x736_F124_encoded_00001_.h3cache.json",
+    "manifest_sha256": "3f8e9e609921248d64931cc4d8fa53864a1c22833a545311746f48e11e067e25",
+    "manifest_bytes": 14203,
+    "tensor_file": "Kage_MainF_20261128_1280x736_F124_encoded_00001_.safetensors",
+    "tensor_sha256": "28044de60f759b5d695244cffb349df8392d3bdc3d786a27c76baf1aa2cf8255",
+    "tensor_bytes": 59027984,
+    "source_encode_uuid": "22f65935-a087-4147-b478-d2d42c635b49",
+    "encoding_status": "success; actual F sampling later interrupted without outputs",
+    "conditioning_shape": [
+      1,
+      2206,
+      5120
+    ],
+    "guides": [
+      0,
+      119
+    ],
+    "video_shape": [
+      1,
+      24,
+      37,
+      46,
+      80
+    ],
+    "audio_shape": [
+      1,
+      32,
+      2,
+      207
+    ],
+    "transfer_status": "not uploaded"
+  },
+  "references": [
+    {
+      "role": "opening C zero-based frame24",
+      "file": "Kage_MainF_20261128_1280x736_F124_opening.png",
+      "sha256": "d0cb434bb0129a0f337b9af8694a5bd8ebee49162cd02e37d36bd68ad3c6b573"
+    },
+    {
+      "role": "identity",
+      "file": "Kage_MainF_20261128_1280x736_F124_identity.png",
+      "sha256": "43236a54aef60a3b1f23412b06ef544e9174b456ae9726f544ebacce7f5a75d5"
+    },
+    {
+      "role": "closing guide119",
+      "file": "Kage_MainF_20261128_1280x736_F124_closing.png",
+      "sha256": "f81d8a183386f51461cf7d7de5d4ac923b5cd813bf8340f86d67a8560347b079"
+    }
+  ],
+  "required_output": {
+    "native": [
+      1280,
+      736,
+      124,
+      24
+    ],
+    "delivery": [
+      1280,
+      720,
+      120,
+      24
+    ],
+    "crop_xywh": [
+      0,
+      8,
+      1280,
+      720
+    ],
+    "seed": 11270431,
+    "steps": 8,
+    "sampler": "res_multistep",
+    "scheduler": "simple",
+    "audio": "Joint generated audio: Japanese-style shakuhachi/koto/taiko instrumental BGM + action sound, no vocals",
+    "no_independent_segment_splices": true
+  },
+  "local_dependency_versions": {
+    "gguf": "0.19.0",
+    "transformers": "5.24.0",
+    "tokenizers": "0.23.3",
+    "sentencepiece": "0.2.3",
+    "safetensors": "0.8.0",
+    "psutil": "7.2.2",
+    "av": "19.0.2",
+    "comfy-aimdo": "0.6.0",
+    "comfy-kitchen": "0.2.40"
+  },
+  "limitations": [
+    "Local versions are source/deployment evidence, not verified Linux wheel matrix.",
+    "Screenshot establishes NVIDIA A10 and CUDA Torch; cloud preflight must still verify Python/torchvision ABI and effective container limits.",
+    "Prompt or reference change invalidates cached F conditioning and requires re-encode.",
+    "No speed/VRAM promise for 124-frame unwindowed or 56/22 on the screenshot-reported A10 until a real cloud run.",
+    "All model bytes are weights only; runtime/download temp/output storage extra."
+  ]
+}

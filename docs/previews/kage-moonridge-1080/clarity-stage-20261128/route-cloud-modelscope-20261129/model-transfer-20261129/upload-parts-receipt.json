@@ -1,0 +1,14 @@
+{
+  "folder": "C:\\Users\\DERWYN~1\\AppData\\Local\\Temp\\kage-h3-upload-20261129",
+  "source": "E:\\AI\\minimax-h3-minimal\\ComfyUI_windows_portable\\ComfyUI\\models\\unet\\minimax_h3_fl2va_turbo_Q4_K_M.gguf",
+  "model_bytes": 11388228544,
+  "sha256": "bda3ab221a917b5b6e7ec82011438cf6ed2d1e7ea579cf4f69297c7e3eaa2ba2",
+  "parts": 43,
+  "files": 46,
+  "total_upload_bytes": 11388254452,
+  "helper_files": ["q4-parts.json", "assemble_q4.py", "fetch_vae_modelscope.py"],
+  "vae_helper_sha256": "5fdcfc22352ccae87fe9c5b06d9d85b3d8af9cf705a09ae117542cc92052e071",
+  "all_written_parts_rehashed": true,
+  "original_model_changed": false,
+  "cloud_uploaded": false
+}

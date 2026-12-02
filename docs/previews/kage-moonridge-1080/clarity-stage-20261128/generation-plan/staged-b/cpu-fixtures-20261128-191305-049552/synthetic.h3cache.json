@@ -1,0 +1,354 @@
+{
+  "format": "clarity-h3-encoded-v1",
+  "tensor_file": "synthetic.safetensors",
+  "tensor_bytes": 3739802,
+  "tensor_sha256": "fea79cc2ccdb4600adaec258e69e98d0a506bb8176618622983a0a5ebbe5e5e0",
+  "tensors": {
+    "t000000": {
+      "shape": [
+        1,
+        8,
+        5120
+      ],
+      "dtype": "torch.float32",
+      "bytes": 163840
+    },
+    "t000001": {
+      "shape": [
+        8
+      ],
+      "dtype": "torch.int64",
+      "bytes": 64
+    },
+    "t000002": {
+      "shape": [
+        1,
+        24,
+        1,
+        24,
+        40
+      ],
+      "dtype": "torch.float32",
+      "bytes": 92160
+    },
+    "t000003": {
+      "shape": [
+        1,
+        24,
+        1,
+        24,
+        40
+      ],
+      "dtype": "torch.float16",
+      "bytes": 46080
+    },
+    "t000004": {
+      "shape": [
+        1,
+        24,
+        37,
+        24,
+        40
+      ],
+      "dtype": "torch.float32",
+      "bytes": 3409920
+    },
+    "t000005": {
+      "shape": [
+        1,
+        32,
+        2,
+        207
+      ],
+      "dtype": "torch.bfloat16",
+      "bytes": 26496
+    },
+    "t000006": {
+      "shape": [
+        1,
+        1,
+        37,
+        1,
+        1
+      ],
+      "dtype": "torch.float32",
+      "bytes": 148
+    },
+    "t000007": {
+      "shape": [
+        1,
+        1,
+        2,
+        207
+      ],
+      "dtype": "torch.bool",
+      "bytes": 414
+    }
+  },
+  "tree": {
+    "kind": "dict",
+    "items": [
+      [
+        {
+          "kind": "str",
+          "value": "conditioning"
+        },
+        {
+          "kind": "list",
+          "items": [
+            {
+              "kind": "list",
+              "items": [
+                {
+                  "kind": "tensor",
+                  "key": "t000000"
+                },
+                {
+                  "kind": "dict",
+                  "items": [
+                    [
+                      {
+                        "kind": "str",
+                        "value": "pooled_output"
+                      },
+                      {
+                        "kind": "none"
+                      }
+                    ],
+                    [
+                      {
+                        "kind": "str",
+                        "value": "minimax_token_tags"
+                      },
+                      {
+                        "kind": "tensor",
+                        "key": "t000001"
+                      }
+                    ],
+                    [
+                      {
+                        "kind": "str",
+                        "value": "minimax_keyframes"
+                      },
+                      {
+                        "kind": "list",
+                        "items": [
+                          {
+                            "kind": "dict",
+                            "items": [
+                              [
+                                {
+                                  "kind": "str",
+                                  "value": "resolved_frame_index"
+                                },
+                                {
+                                  "kind": "int",
+                                  "value": 0
+                                }
+                              ],
+                              [
+                                {
+                                  "kind": "str",
+                                  "value": "latent"
+                                },
+                                {
+                                  "kind": "tensor",
+                                  "key": "t000002"
+                                }
+                              ]
+                            ]
+                          },
+                          {
+                            "kind": "dict",
+                            "items": [
+                              [
+                                {
+                                  "kind": "str",
+                                  "value": "resolved_frame_index"
+                                },
+                                {
+                                  "kind": "int",
+                                  "value": 119
+                                }
+                              ],
+                              [
+                                {
+                                  "kind": "str",
+                                  "value": "latent"
+                                },
+                                {
+                                  "kind": "tensor",
+                                  "key": "t000003"
+                                }
+                              ]
+                            ]
+                          }
+                        ]
+                      }
+                    ],
+                    [
+                      {
+                        "kind": "str",
+                        "value": "test_tuple"
+                      },
+                      {
+                        "kind": "tuple",
+                        "items": [
+                          {
+                            "kind": "str",
+                            "value": "preserved"
+                          },
+                          {
+                            "kind": "int",
+                            "value": 3
+                          },
+                          {
+                            "kind": "bool",
+                            "value": true
+                          },
+                          {
+                            "kind": "none"
+                          },
+                          {
+                            "kind": "float",
+                            "value": 0.25
+                          }
+                        ]
+                      }
+                    ],
+                    [
+                      {
+                        "kind": "str",
+                        "value": "test_shared_tensor"
+                      },
+                      {
+                        "kind": "tensor",
+                        "key": "t000002"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "str",
+          "value": "latent"
+        },
+        {
+          "kind": "dict",
+          "items": [
+            [
+              {
+                "kind": "str",
+                "value": "samples"
+              },
+              {
+                "kind": "nested_tensor",
+                "items": [
+                  {
+                    "kind": "tensor",
+                    "key": "t000004"
+                  },
+                  {
+                    "kind": "tensor",
+                    "key": "t000005"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "kind": "str",
+                "value": "noise_mask"
+              },
+              {
+                "kind": "nested_tensor",
+                "items": [
+                  {
+                    "kind": "tensor",
+                    "key": "t000006"
+                  },
+                  {
+                    "kind": "tensor",
+                    "key": "t000007"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "kind": "str",
+                "value": "batch_index"
+              },
+              {
+                "kind": "list",
+                "items": [
+                  {
+                    "kind": "int",
+                    "value": 0
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "kind": "str",
+                "value": "test_tuple"
+              },
+              {
+                "kind": "tuple",
+                "items": [
+                  {
+                    "kind": "int",
+                    "value": 1
+                  },
+                  {
+                    "kind": "int",
+                    "value": 2
+                  }
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    ]
+  },
+  "metadata": {
+    "h3": {
+      "width": 640,
+      "height": 384,
+      "frames": 124,
+      "video_shape": [
+        1,
+        24,
+        37,
+        24,
+        40
+      ],
+      "audio_shape": [
+        1,
+        32,
+        2,
+        207
+      ],
+      "conditioning_entries": 1,
+      "conditioning_shapes": [
+        [
+          1,
+          8,
+          5120
+        ]
+      ],
+      "keyframes": [
+        0,
+        119
+      ]
+    },
+    "synthetic_only": true
+  }
+}

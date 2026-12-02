@@ -1,0 +1,15 @@
+{
+  "original_sha256": "43fb3f1d542f9a9a8c3a419dc81ee630e143e80487695a1cc1a0eff21c048675",
+  "crop_xyxy": [
+    188,
+    33,
+    1340,
+    686
+  ],
+  "dimensions": [
+    1920,
+    1088
+  ],
+  "subject": "Original source pixels with one Lanczos resize; no synthetic sharpening.",
+  "background": "Source background normalized defocus and graphite grading; native scene light locations retained."
+}

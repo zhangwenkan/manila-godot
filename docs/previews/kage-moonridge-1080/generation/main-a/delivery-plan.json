@@ -1,0 +1,24 @@
+{
+  "native": [
+    1920,
+    1088,
+    124,
+    24
+  ],
+  "delivery": [
+    1920,
+    1080,
+    120,
+    24
+  ],
+  "crop_xywh": [
+    0,
+    4,
+    1920,
+    1080
+  ],
+  "temporal_splices": 0,
+  "opening_source_prompt_id": "630e45ce-1d42-43a3-b730-13579025732b",
+  "opening_source_frame": 0,
+  "opening_source_sha256": "d9b668c8d1ae0815eb3beec4d4c374c84d8a255bde6d4c4ec5e25dcc1c62c936"
+}

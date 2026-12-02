@@ -1,0 +1,1629 @@
+{
+  "prompt": [
+    3,
+    "d796101f-44c3-4443-b8a2-754dd358dd1f",
+    {
+      "92": {
+        "class_type": "SaveVideo",
+        "inputs": {
+          "filename_prefix": "video/Izefia_MintRefrain_3436f6_C",
+          "format": "mp4",
+          "format.codec": "h264",
+          "video": [
+            "130",
+            0
+          ]
+        }
+      },
+      "119": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+        }
+      },
+      "120": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+        }
+      },
+      "121": {
+        "class_type": "VAEDecodeAudio",
+        "inputs": {
+          "samples": [
+            "125",
+            0
+          ],
+          "vae": [
+            "120",
+            0
+          ]
+        }
+      },
+      "122": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "125",
+            0
+          ],
+          "vae": [
+            "119",
+            0
+          ]
+        }
+      },
+      "123": {
+        "class_type": "KSamplerSelect",
+        "inputs": {
+          "sampler_name": "res_multistep"
+        }
+      },
+      "124": {
+        "class_type": "BasicScheduler",
+        "inputs": {
+          "scheduler": "simple",
+          "steps": 8,
+          "denoise": 1.0,
+          "model": [
+            "127",
+            0
+          ]
+        }
+      },
+      "125": {
+        "class_type": "SamplerCustomAdvanced",
+        "inputs": {
+          "noise": [
+            "129",
+            0
+          ],
+          "guider": [
+            "126",
+            0
+          ],
+          "sampler": [
+            "123",
+            0
+          ],
+          "sigmas": [
+            "124",
+            0
+          ],
+          "latent_image": [
+            "131",
+            1
+          ]
+        }
+      },
+      "126": {
+        "class_type": "BasicGuider",
+        "inputs": {
+          "model": [
+            "127",
+            0
+          ],
+          "conditioning": [
+            "147",
+            0
+          ]
+        }
+      },
+      "127": {
+        "class_type": "UnetLoaderGGUFAdvanced",
+        "inputs": {
+          "unet_name": "minimax_h3_fl2va_turbo_Q4_K_M.gguf",
+          "dequant_dtype": "default",
+          "patch_dtype": "default",
+          "patch_on_device": false
+        }
+      },
+      "128": {
+        "class_type": "CLIPLoader",
+        "inputs": {
+          "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+          "type": "krea2",
+          "device": "default"
+        }
+      },
+      "129": {
+        "class_type": "RandomNoise",
+        "inputs": {
+          "noise_seed": 11272719
+        }
+      },
+      "130": {
+        "class_type": "CreateVideo",
+        "inputs": {
+          "fps": 24.0,
+          "bit_depth": 8,
+          "images": [
+            "122",
+            0
+          ],
+          "audio": [
+            "121",
+            0
+          ]
+        }
+      },
+      "131": {
+        "class_type": "MiniMaxH3ReferenceToVideo",
+        "inputs": {
+          "clip": [
+            "141",
+            0
+          ],
+          "prompt": "<Picture 1> is the exact opening composition of Izefia seated with her wooden plucked instrument beneath a broad sunlit village tree. <Picture 2> shows her original identity in detail. Preserve the young adult face, almond-shaped brown eyes, brown skin, white dots, braided hair, gold hoops, green-gold headband and clothing. <Picture 3> shows her SAME instrument, with its pale round soundboard, wooden neck, strings, tuning pegs and tassels.\nintegrated_multimodal_description: A continuous five-second stylized 3D character-select performance, playful and musically nimble. Begin in the reference composition. She looks down at the strings and plucks a short bouncy ascending phrase, right fingers making small crisp plucks over the round soundboard, left fingertips shifting once on the neck. Keep both hands and the instrument visible throughout the phrase. She holds the picking hand briefly poised for a teasing half beat, then adds a bright little answering note. During that final note, she raises her eyes to the viewer and turns her head gently toward the lens while retaining a tiny natural angle in her face and a diagonal shoulder line. Her expression is candid and easy, as if she has noticed a friend enjoying the music. Eyebrows rest naturally, eyelids rest in a comfortable neutral position, and softly closed lips carry only the faintest friendly smile. Her cheeks remain relaxed.\nThe camera gently approaches and slides laterally so she settles on the RIGHT side of the frame. Finish the camera movement and head turn by about 3.3 seconds. The ending is a relaxed CHEST-UP MEDIUM SHOT: the center of her face is around two-thirds of the picture width, her complete hairstyle has air above it, both shoulders, necklace and a portion of the instrument are visible, and the left side holds soft landscape light. Her face remains the same modest size as in the supplied ending image. Hold that composition through the ending. Her chin stays at a consistent height and head orientation remains steady. She maintains natural direct eye contact and the same easy expression. Soft reflected sky light reveals warm brown iris detail, distinct dark pupils and small subtle catchlights in both eyes. Preserve the original eye size and comfortable eyelid opening. The last beat contains only quiet breathing and the earrings, beads and instrument tassel settling.\nThe original canopy shadows, sky, grass and village soften progressively during the camera move into muted sage-mint and warm cream, retaining the same positions and original lighting. Her warm skin, gold details and crisp eyes keep their natural colors. A few leaves move in the background. Single continuous shot with a living final pose.\noverall_soundscape: Clear close acoustic plucked-string melody from the visible instrument. A playful pentatonic phrase rises over the opening three seconds, pauses briefly, then ends with a cheeky bright answering note as she meets our eyes. Delicate finger attacks and warm wooden resonance, with the last note ringing into the remaining seconds and very soft outdoor leaves beneath it. The character performs silently with closed relaxed lips.\nnon_diegetic_music: None. The scene's music comes from the visible instrument.",
+          "width": 640,
+          "height": 480,
+          "length": 124,
+          "ref_image_size": "match",
+          "ref_images.ref_image_0": [
+            "142",
+            0
+          ],
+          "ref_images.ref_image_1": [
+            "145",
+            0
+          ],
+          "ref_images.ref_image_2": [
+            "148",
+            0
+          ]
+        }
+      },
+      "141": {
+        "class_type": "ClipProjApply",
+        "inputs": {
+          "projection": "mmh3-4b-ClipProj-v3.1.safetensors",
+          "clip": [
+            "128",
+            0
+          ]
+        }
+      },
+      "142": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "Izefia_MintRefrain_3436f6_C_opening.png"
+        }
+      },
+      "143": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "filename_prefix": "Izefia_MintRefrain_3436f6_C/frame",
+          "images": [
+            "122",
+            0
+          ]
+        }
+      },
+      "144": {
+        "class_type": "SaveAudio",
+        "inputs": {
+          "filename_prefix": "audio/Izefia_MintRefrain_3436f6_C",
+          "audio": [
+            "121",
+            0
+          ]
+        }
+      },
+      "145": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "Izefia_MintRefrain_3436f6_C_identity.png"
+        }
+      },
+      "146": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "Izefia_MintRefrain_3436f6_C_closing.png"
+        }
+      },
+      "147": {
+        "class_type": "MiniMaxH3AddGuide",
+        "inputs": {
+          "positive": [
+            "150",
+            0
+          ],
+          "latent": [
+            "131",
+            1
+          ],
+          "vae": [
+            "119",
+            0
+          ],
+          "image": [
+            "146",
+            0
+          ],
+          "frame_idx": 119
+        }
+      },
+      "149": {
+        "class_type": "MiniMaxH3AddGuide",
+        "inputs": {
+          "positive": [
+            "131",
+            0
+          ],
+          "latent": [
+            "131",
+            1
+          ],
+          "vae": [
+            "119",
+            0
+          ],
+          "image": [
+            "142",
+            0
+          ],
+          "frame_idx": 0
+        }
+      },
+      "148": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "Izefia_MintRefrain_3436f6_C_instrument.png"
+        }
+      },
+      "150": {
+        "class_type": "MiniMaxH3AddGuide",
+        "inputs": {
+          "positive": [
+            "149",
+            0
+          ],
+          "latent": [
+            "131",
+            1
+          ],
+          "vae": [
+            "119",
+            0
+          ],
+          "image": [
+            "146",
+            0
+          ],
+          "frame_idx": 79
+        }
+      }
+    },
+    {
+      "create_time": 1795769061708
+    },
+    [
+      "92",
+      "143",
+      "144"
+    ]
+  ],
+  "outputs": {
+    "144": {
+      "audio": [
+        {
+          "filename": "Izefia_MintRefrain_3436f6_C_00001.flac",
+          "subfolder": "audio",
+          "type": "output"
+        }
+      ]
+    },
+    "143": {
+      "images": [
+        {
+          "filename": "frame_00001_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00002_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00003_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00004_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00005_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00006_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00007_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00008_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00009_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00010_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00011_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00012_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00013_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00014_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00015_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00016_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00017_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00018_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00019_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00020_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00021_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00022_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00023_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00024_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00025_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00026_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00027_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00028_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00029_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00030_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00031_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00032_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00033_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00034_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00035_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00036_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00037_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00038_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00039_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00040_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00041_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00042_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00043_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00044_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00045_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00046_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00047_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00048_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00049_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00050_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00051_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00052_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00053_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00054_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00055_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00056_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00057_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00058_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00059_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00060_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00061_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00062_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00063_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00064_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00065_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00066_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00067_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00068_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00069_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00070_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00071_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00072_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00073_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00074_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00075_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00076_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00077_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00078_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00079_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00080_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00081_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00082_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00083_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00084_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00085_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00086_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00087_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00088_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00089_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00090_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00091_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00092_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00093_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00094_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00095_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00096_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00097_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00098_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00099_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00100_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00101_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00102_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00103_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00104_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00105_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00106_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00107_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00108_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00109_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00110_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00111_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00112_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00113_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00114_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00115_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00116_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00117_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00118_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00119_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00120_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00121_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00122_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00123_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        },
+        {
+          "filename": "frame_00124_.png",
+          "subfolder": "Izefia_MintRefrain_3436f6_C",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 640,
+            "height": 480
+          }
+        }
+      ]
+    },
+    "92": {
+      "images": [
+        {
+          "filename": "Izefia_MintRefrain_3436f6_C_00001_.mp4",
+          "subfolder": "video",
+          "type": "output",
+          "metadata": {
+            "kind": "video",
+            "width": 640,
+            "height": 480,
+            "duration": 5.166666666666667,
+            "fps": 24.0,
+            "frame_count": 124
+          }
+        }
+      ],
+      "animated": [
+        true
+      ]
+    }
+  },
+  "status": {
+    "status_str": "success",
+    "completed": true,
+    "messages": [
+      [
+        "execution_start",
+        {
+          "prompt_id": "d796101f-44c3-4443-b8a2-754dd358dd1f",
+          "timestamp": 1795769061712
+        }
+      ],
+      [
+        "execution_cached",
+        {
+          "nodes": [],
+          "prompt_id": "d796101f-44c3-4443-b8a2-754dd358dd1f",
+          "timestamp": 1795769061718
+        }
+      ],
+      [
+        "execution_success",
+        {
+          "prompt_id": "d796101f-44c3-4443-b8a2-754dd358dd1f",
+          "timestamp": 1795771875030
+        }
+      ]
+    ]
+  },
+  "meta": {
+    "144": {
+      "node_id": "144",
+      "display_node": "144",
+      "parent_node": null,
+      "real_node_id": "144"
+    },
+    "143": {
+      "node_id": "143",
+      "display_node": "143",
+      "parent_node": null,
+      "real_node_id": "143"
+    },
+    "92": {
+      "node_id": "92",
+      "display_node": "92",
+      "parent_node": null,
+      "real_node_id": "92"
+    }
+  }
+}

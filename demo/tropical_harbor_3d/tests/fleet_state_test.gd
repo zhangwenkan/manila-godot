@@ -13,7 +13,27 @@ func check(condition: bool, message: String) -> void:
 
 
 func _initialize() -> void:
-    var state := STATE.new()
+    check(STATE.new().players.size() == 4, "harbor starts with four players")
+    for count in [3, 4, 5]:
+        var game := STATE.new(count)
+        game.start_voyage(["jade", "silk", "ginseng"], [3, 3, 3])
+        var slots := [[0, 0], [1, 0], [2, 0], [0, 1], [1, 1]]
+        var crew := 4 if count == 3 else 3
+        for seat in count:
+            var player := game.players[seat]
+            check(game.current_player == seat and player.character_id == STATE.CHARACTER_IDS[seat],
+                "turn order follows assigned seats")
+            check(player.cash == 30 and player.available == crew, "opening purse and crew")
+            check(game.place(slots[seat][0], slots[seat][1], seat).is_empty(), "seat can dispatch")
+        check(game.current_player == 0, "turn returns to first seat")
+        game.assign_character(0, "Kage")
+        game.assign_character(1, "Kage")
+        check(game.players[0].character_id == "Carmen" and game.players[1].character_id == "Kage",
+            "choosing an occupied character keeps both seats distinct")
+        game.start_voyage(["silk", "ginseng", "nutmeg"], [3, 3, 3])
+        check(game.players[0].character_id == "Carmen" and game.players[0].available == crew
+            and game.players[0].cash == 27, "new voyage keeps seat identity and money")
+    var state := STATE.new(3)
     var ids: Array = STATE.CARGO.keys()
     for a in ids:
         for b in ids:

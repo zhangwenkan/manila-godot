@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dpu8gtkm350ok"
 path.bptc="res://.godot/imported/harbor_terminal_HarborCraft_SeaWornSlate_roughness.png-6958307bc8ec25cc2e0904eff1c4f903.bptc.ctex"
+path.astc="res://.godot/imported/harbor_terminal_HarborCraft_SeaWornSlate_roughness.png-6958307bc8ec25cc2e0904eff1c4f903.astc.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/coast/harbor_terminal_HarborCraft_SeaWornSlate_roughness.png"
-dest_files=["res://.godot/imported/harbor_terminal_HarborCraft_SeaWornSlate_roughness.png-6958307bc8ec25cc2e0904eff1c4f903.bptc.ctex"]
+dest_files=["res://.godot/imported/harbor_terminal_HarborCraft_SeaWornSlate_roughness.png-6958307bc8ec25cc2e0904eff1c4f903.bptc.ctex", "res://.godot/imported/harbor_terminal_HarborCraft_SeaWornSlate_roughness.png-6958307bc8ec25cc2e0904eff1c4f903.astc.ctex"]
 
 [params]
 

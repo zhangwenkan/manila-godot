@@ -1,0 +1,36 @@
+{
+  "state": "live_nodes_and_inputs_verified_not_submitted",
+  "time": "2026-11-28T18:59:32+08:00",
+  "session": "20261128-185805-79a2798b",
+  "inputs": [
+    {
+      "name": "Kage_Clarity_20261128_640x384_A_opening.png",
+      "sha256": "fbe7ffca4380184ca4172ef121c55bf42c1e9a4b64741ddc4f8a842019ea014c"
+    },
+    {
+      "name": "Kage_Clarity_20261128_640x384_A_closing.png",
+      "sha256": "6c412c873ecae5c6e920e1551e70a675e3357c926e1097851adf1336693b334b"
+    },
+    {
+      "name": "Kage_Clarity_20261128_640x384_A_identity.png",
+      "sha256": "43236a54aef60a3b1f23412b06ef544e9174b456ae9726f544ebacce7f5a75d5"
+    }
+  ],
+  "node_classes": [
+    "BasicGuider",
+    "BasicScheduler",
+    "CLIPLoader",
+    "ClipProjApply",
+    "KSamplerSelect",
+    "LTXVSeparateAVLatent",
+    "LoadImage",
+    "MiniMaxH3AddGuide",
+    "MiniMaxH3ReferenceToVideo",
+    "RandomNoise",
+    "SamplerCustomAdvanced",
+    "SaveLatent",
+    "UnetLoaderGGUFAdvanced",
+    "VAELoader"
+  ],
+  "queue_empty": true
+}

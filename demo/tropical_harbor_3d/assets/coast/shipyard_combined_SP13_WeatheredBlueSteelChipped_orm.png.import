@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://clibraf85jqm2"
 path.bptc="res://.godot/imported/shipyard_combined_SP13_WeatheredBlueSteelChipped_orm.png-04b25f255c16e40bbd1d1ea8c2a55718.bptc.ctex"
+path.astc="res://.godot/imported/shipyard_combined_SP13_WeatheredBlueSteelChipped_orm.png-04b25f255c16e40bbd1d1ea8c2a55718.astc.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/coast/shipyard_combined_SP13_WeatheredBlueSteelChipped_orm.png"
-dest_files=["res://.godot/imported/shipyard_combined_SP13_WeatheredBlueSteelChipped_orm.png-04b25f255c16e40bbd1d1ea8c2a55718.bptc.ctex"]
+dest_files=["res://.godot/imported/shipyard_combined_SP13_WeatheredBlueSteelChipped_orm.png-04b25f255c16e40bbd1d1ea8c2a55718.bptc.ctex", "res://.godot/imported/shipyard_combined_SP13_WeatheredBlueSteelChipped_orm.png-04b25f255c16e40bbd1d1ea8c2a55718.astc.ctex"]
 
 [params]
 

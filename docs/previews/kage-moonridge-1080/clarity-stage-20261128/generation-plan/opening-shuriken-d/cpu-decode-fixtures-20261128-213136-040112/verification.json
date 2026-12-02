@@ -1,0 +1,76 @@
+{
+  "state": "success",
+  "fixture_only": true,
+  "no_gpu_or_service_actions": true,
+  "checks": [
+    {
+      "name": "valid_22_shuriken_preparation",
+      "result": {
+        "status": "prepared_not_submitted",
+        "decode_graph": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-shuriken-d\\cpu-decode-fixtures-20261128-213136-040112\\valid\\decode.api.json",
+        "report": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-shuriken-d\\cpu-decode-fixtures-20261128-213136-040112\\valid\\preparation.json"
+      }
+    },
+    {
+      "name": "repeat_evidence_refused",
+      "rejected": true,
+      "reason": "Evidence directory already exists; never overwrite: F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-shuriken-d\\cpu-decode-fixtures-20261128-213136-040112\\valid"
+    },
+    {
+      "name": "wrong_cache_hash",
+      "rejected": true,
+      "reason": "Cache manifest SHA256 mismatch"
+    },
+    {
+      "name": "cache_path_escape",
+      "rejected": true,
+      "reason": "Unsafe cache path or extension"
+    },
+    {
+      "name": "changed_sampler_steps",
+      "rejected": true,
+      "reason": "Unexpected sampling schedule"
+    },
+    {
+      "name": "21_mislabeled_as_22",
+      "rejected": true,
+      "reason": "Source graph width/height/explicit aligned length disagrees with H3 payload"
+    },
+    {
+      "name": "old_56_sampled_shape_rejected",
+      "rejected": true,
+      "reason": "Sampled video latent shape mismatch"
+    },
+    {
+      "name": "sampled_nonfinite",
+      "rejected": true,
+      "reason": "Sampled audio contains NaN/Infinity"
+    },
+    {
+      "name": "failed_sample_history",
+      "rejected": true,
+      "reason": "Sampling must have completed with status_str=success"
+    },
+    {
+      "name": "valid_56_cache_rejected",
+      "rejected": true,
+      "reason": "Cache is not 1280x736/22"
+    },
+    {
+      "name": "source_provenance_hash_rejected",
+      "rejected": true,
+      "reason": "Encoded source prompt SHA256 mismatch"
+    },
+    {
+      "name": "full_cpu_decode_and_contact_sheet",
+      "result": {
+        "status": "technical_decode_success_visual_review_pending",
+        "report": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-shuriken-d\\cpu-decode-fixtures-20261128-213136-040112\\review\\inspection.json",
+        "sheet": "F:\\马尼拉godot\\manila-godot\\docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\generation-plan\\opening-shuriken-d\\cpu-decode-fixtures-20261128-213136-040112\\review\\star-contact-sheet.jpg"
+      }
+    }
+  ],
+  "real_sample_prepared": false,
+  "tool_sha256": "2ebe117c8547694340eadcc6e33e3c65095b9c0a9491c45d992d4b0db5982fab",
+  "cache_validator_sha256": "ad1a0ace226700f8b9868a89826f1bec538afa3f72c684c0c25ab6da1610ec0f"
+}

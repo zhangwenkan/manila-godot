@@ -1,0 +1,69 @@
+{
+  "observed_at": "2026-11-29T15:45:56.5695610+08:00",
+  "action_references": [
+    {
+      "path": "C:\\Users\\derwyn king\\AppData\\Local\\Temp\\codex-clipboard-3b50fa62-e8f3-453c-a231-f89bafcdcb4d.png",
+      "exists": true,
+      "bytes": 129118,
+      "sha256": "4d6f79e4a7d3e16e80a952875845b43c1a58f044bf70829c376cc8b6d479eae9"
+    },
+    {
+      "path": "C:\\Users\\derwyn king\\AppData\\Local\\Temp\\codex-clipboard-b29a93dc-39fd-4267-af39-f410577bddc7.png",
+      "exists": true,
+      "bytes": 271584,
+      "sha256": "052296ee613c796201a40c024866aa9019b293be2ef87dd8270863ae56959188"
+    },
+    {
+      "path": "C:\\Users\\derwyn king\\AppData\\Local\\Temp\\codex-clipboard-f1edb570-888a-4a05-ae76-d3f8355303c9.png",
+      "exists": true,
+      "bytes": 428592,
+      "sha256": "96e37315fec63c97639f79171ebfcc3389d0e3e957dd8e78da768d080f882a64"
+    },
+    {
+      "path": "C:\\Users\\derwyn king\\AppData\\Local\\Temp\\codex-clipboard-62f41fa1-2617-41b9-b8dc-5e8bbca026fc.png",
+      "exists": true,
+      "bytes": 835507,
+      "sha256": "428a3cec08c8cd5d153ff8ab2103a331c5fa5589c511dfae07adc8831c3bf2cc"
+    },
+    {
+      "path": "C:\\Users\\derwyn king\\AppData\\Local\\Temp\\codex-clipboard-e522850d-c7ae-4e8a-89c8-59916b70af37.png",
+      "exists": true,
+      "bytes": 20462,
+      "sha256": "15c5591c066d95a3c100572b182c9e9a136a636b1de9d03a288c4759e0ba3545"
+    },
+    {
+      "path": "C:\\Users\\derwyn king\\AppData\\Local\\Temp\\codex-clipboard-91a23e2d-90f4-4dd2-acb9-bf508b3cc92e.png",
+      "exists": true,
+      "bytes": 160614,
+      "sha256": "528446ccc5a2a387d299962f2b74187ac874ec14b9d6bb90044d303c0e803d1d"
+    }
+  ],
+  "plan_files": [
+    {
+      "path": "docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\route-cloud-modelscope-20261129\\quality-redesign-20261129\\改进方案.md",
+      "exists": true,
+      "sha256": "70b59718dc2daff948fe070313e2ab90d8988f4aaa2446ff4f703f2159b64e03"
+    },
+    {
+      "path": "docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\route-cloud-modelscope-20261129\\quality-redesign-20261129\\动作参考映射.md",
+      "exists": true,
+      "sha256": "036be862ed57ed1bade6bce8e698a4966b6a0c453975f95b5c62001ba45f02c0"
+    },
+    {
+      "path": "docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\route-cloud-modelscope-20261129\\quality-redesign-20261129\\opening-brief.txt",
+      "exists": true,
+      "sha256": "f24e7c4468cf310e2764043640c7a1f6ba62a217a21675b906882275dd3447bb"
+    },
+    {
+      "path": "docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\route-cloud-modelscope-20261129\\quality-redesign-20261129\\window-audit.md",
+      "exists": true,
+      "sha256": "ee3253636dd05f39dc65d323138fb672575ff3f375f518b20b47177978045e54"
+    },
+    {
+      "path": "docs\\previews\\kage-moonridge-1080\\clarity-stage-20261128\\route-cloud-modelscope-20261129\\quality-redesign-20261129\\window-indices.json",
+      "exists": true,
+      "sha256": "325c975867561c190d1298417005dc4095be62dde2f596795f02239f85ed1200"
+    }
+  ],
+  "new_generated_reference_files": []
+}

@@ -1,0 +1,263 @@
+{
+  "prompt_id": "8da33b94-c924-4203-9944-63044b802c03",
+  "prompt": {
+    "92": {
+      "class_type": "SaveVideo",
+      "inputs": {
+        "filename_prefix": "video/Carmen_Departure_20261127_Take_B",
+        "format": "mp4",
+        "format.codec": "h264",
+        "video": [
+          "130",
+          0
+        ]
+      }
+    },
+    "119": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+      }
+    },
+    "120": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+      }
+    },
+    "121": {
+      "class_type": "VAEDecodeAudio",
+      "inputs": {
+        "samples": [
+          "125",
+          0
+        ],
+        "vae": [
+          "120",
+          0
+        ]
+      }
+    },
+    "122": {
+      "class_type": "VAEDecode",
+      "inputs": {
+        "samples": [
+          "125",
+          0
+        ],
+        "vae": [
+          "119",
+          0
+        ]
+      }
+    },
+    "123": {
+      "class_type": "KSamplerSelect",
+      "inputs": {
+        "sampler_name": "res_multistep"
+      }
+    },
+    "124": {
+      "class_type": "BasicScheduler",
+      "inputs": {
+        "scheduler": "simple",
+        "steps": 8,
+        "denoise": 1,
+        "model": [
+          "127",
+          0
+        ]
+      }
+    },
+    "125": {
+      "class_type": "SamplerCustomAdvanced",
+      "inputs": {
+        "noise": [
+          "129",
+          0
+        ],
+        "guider": [
+          "126",
+          0
+        ],
+        "sampler": [
+          "123",
+          0
+        ],
+        "sigmas": [
+          "124",
+          0
+        ],
+        "latent_image": [
+          "131",
+          1
+        ]
+      }
+    },
+    "126": {
+      "class_type": "BasicGuider",
+      "inputs": {
+        "model": [
+          "127",
+          0
+        ],
+        "conditioning": [
+          "147",
+          0
+        ]
+      }
+    },
+    "127": {
+      "class_type": "UnetLoaderGGUFAdvanced",
+      "inputs": {
+        "unet_name": "minimax_h3_fl2va_turbo_Q4_K_M.gguf",
+        "dequant_dtype": "default",
+        "patch_dtype": "default",
+        "patch_on_device": false
+      }
+    },
+    "128": {
+      "class_type": "CLIPLoader",
+      "inputs": {
+        "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+        "type": "krea2",
+        "device": "default"
+      }
+    },
+    "129": {
+      "class_type": "RandomNoise",
+      "inputs": {
+        "noise_seed": 11272948
+      }
+    },
+    "130": {
+      "class_type": "CreateVideo",
+      "inputs": {
+        "fps": 24,
+        "bit_depth": 8,
+        "images": [
+          "122",
+          0
+        ],
+        "audio": [
+          "121",
+          0
+        ]
+      }
+    },
+    "131": {
+      "class_type": "MiniMaxH3ReferenceToVideo",
+      "inputs": {
+        "clip": [
+          "141",
+          0
+        ],
+        "prompt": "<Picture 1> establishes captain Carmen, her exact opening pose, the wooden cargo chest and the sunlit stone quay. <Picture 2> preserves the same adult woman's identity. Keep her warm olive skin, brown eyes, long dark-brown waves, gold hoop earrings, red oval pendant, plain crimson coat, solid gold epaulettes, broad gold edging, large round gold buttons and white open collar with a few broad smooth ruffles. Match the original neckline, dark trousers and broad belt with a square gold buckle. The supplied ending portrait preserves her natural slight glance toward picture left and subtle closed-lip smile.\n\nintegrated_multimodal_description: One continuous five-second cinematic stylized 3D character-select shot, 4:3. Carmen releases her casual lean on the chest and walks naturally forward along the quay toward picture right. Maintain the original waist-up framing while following her upper body. Her lower body continues below the frame throughout the walk.\n\n0.0-0.7 seconds: Begin with her right forearm resting on the chest and her left hand at her hip, exactly as Picture 1. She straightens her torso, lifts her right forearm cleanly free and lowers that arm beside her body. Her left hand releases her hip. Both hands relax beside her as she shifts into forward movement.\n\n0.7-2.8 seconds: She continues walking away from the chest with an easy, grounded rhythm. Her waist, belt and torso travel together along the route, with a small natural rise and fall of the shoulders and alternating arm swings. Her hands stay relaxed near her sides, and the coat edges and loose hair follow her movement. The camera tracks beside her at a matching pace, keeping her upper body comfortably framed. The stationary chest visibly recedes toward picture left and behind her, its near edge passing out of the foreground as the gap from her body steadily grows. Nearby palm shapes and distant architecture shift at different rates, making her forward travel clear.\n\n2.8-3.6 seconds: She slows and comes to rest at her new position, standing freely with the chest behind her. Her arms settle by her sides and her shoulders remain angled along her walking route. She turns her face back toward the viewer with an easy, knowing expression as the camera smoothly advances into a chest-and-shoulder portrait on the right side of the frame.\n\n3.6-5.0 seconds: Hold the supplied ending portrait's slight head angle, gentle glance toward picture left and restrained closed-lip smile. Keep her natural eyelid shape, brown irises, distinct pupils and small daylight highlights. Her chin stays level. The full crown of her hair, gold earrings, epaulettes and upper white collar remain visible, with soft scenery filling the left side. Quiet breathing, settling earrings and loose hair give the final pose a little life.\n\nA steady harbor breeze visibly ripples the existing red banners and moves the palm tips, loose hair and coat edges in a consistent direction. Preserve the original buildings, chest, palms and distant ship throughout the tracking move. As the camera closes after the walk, these same background shapes gradually defocus into dusty rose, retaining their broad sunlight and shadow. Carmen's skin, clothing and gold details retain their original colors. Her lips remain softly closed.\n\noverall_soundscape: Harbor breeze, distant water and rigging. A light sleeve rustle accompanies her arm leaving the chest. Soft footsteps below the frame follow the gentle walking rhythm of her shoulders and coat. A faint earring sound accompanies her look back, then the tail settles into soft harbor ambience.\nnon_diegetic_music: None.",
+        "width": 640,
+        "height": 480,
+        "length": 124,
+        "ref_image_size": "match",
+        "ref_images.ref_image_0": [
+          "142",
+          0
+        ],
+        "ref_images.ref_image_1": [
+          "145",
+          0
+        ]
+      }
+    },
+    "141": {
+      "class_type": "ClipProjApply",
+      "inputs": {
+        "projection": "mmh3-4b-ClipProj-v3.1.safetensors",
+        "clip": [
+          "128",
+          0
+        ]
+      }
+    },
+    "142": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "Carmen_Departure_20261127_Take_B_opening.png"
+      }
+    },
+    "143": {
+      "class_type": "SaveImage",
+      "inputs": {
+        "filename_prefix": "Carmen_Departure_20261127_Take_B/frame",
+        "images": [
+          "122",
+          0
+        ]
+      }
+    },
+    "144": {
+      "class_type": "SaveAudio",
+      "inputs": {
+        "filename_prefix": "audio/Carmen_Departure_20261127_Take_B",
+        "audio": [
+          "121",
+          0
+        ]
+      }
+    },
+    "145": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "Carmen_Departure_20261127_Take_B_identity.png"
+      }
+    },
+    "146": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "Carmen_Departure_20261127_Take_B_closing.png"
+      }
+    },
+    "147": {
+      "class_type": "MiniMaxH3AddGuide",
+      "inputs": {
+        "positive": [
+          "149",
+          0
+        ],
+        "latent": [
+          "131",
+          1
+        ],
+        "vae": [
+          "119",
+          0
+        ],
+        "image": [
+          "146",
+          0
+        ],
+        "frame_idx": 119
+      }
+    },
+    "149": {
+      "class_type": "MiniMaxH3AddGuide",
+      "inputs": {
+        "positive": [
+          "131",
+          0
+        ],
+        "latent": [
+          "131",
+          1
+        ],
+        "vae": [
+          "119",
+          0
+        ],
+        "image": [
+          "142",
+          0
+        ],
+        "frame_idx": 0
+      }
+    }
+  }
+}

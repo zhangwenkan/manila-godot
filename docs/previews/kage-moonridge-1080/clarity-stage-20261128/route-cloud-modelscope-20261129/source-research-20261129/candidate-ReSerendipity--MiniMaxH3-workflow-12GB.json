@@ -1,0 +1,97 @@
+{
+  "Code": 200,
+  "Data": {
+    "Files": [
+      {
+        "CommitMessage": "System init .gitattributes",
+        "CommittedDate": 1790564724,
+        "CommitterName": "ReSerendipity",
+        "InCheck": false,
+        "IsLFS": false,
+        "Mode": "33188",
+        "Name": ".gitattributes",
+        "Path": ".gitattributes",
+        "Revision": "ef69b170f39dd446d9e2d5b6f969c999b02ad8fb",
+        "Sha256": "247a3cfc672484dd40bdf07af0f83ee7a4457e9a995dadb47eedc36c630103b6",
+        "Size": 2075,
+        "Type": "blob"
+      },
+      {
+        "CommitMessage": "Update README: link TUNING.md and mark current-config benchmarks as pending",
+        "CommittedDate": 1795410414,
+        "CommitterName": "ReSerendipity",
+        "InCheck": false,
+        "IsLFS": false,
+        "Mode": "33188",
+        "Name": "README.md",
+        "Path": "README.md",
+        "Revision": "16501a6c8afa8737eabe4f37c4b7e183b3d30513",
+        "Sha256": "2d3c33ba454792a75e7af03a3063f9165b75525bd2570ce7b82bfcebd4d9fc08",
+        "Size": 7857,
+        "Type": "blob"
+      },
+      {
+        "CommitMessage": "Add TUNING.md: node parameters, tuning conclusions and measured data",
+        "CommittedDate": 1795410401,
+        "CommitterName": "ReSerendipity",
+        "InCheck": false,
+        "IsLFS": false,
+        "Mode": "33188",
+        "Name": "TUNING.md",
+        "Path": "TUNING.md",
+        "Revision": "02e91d0a9bd6352082fd6b222f1944055d3c66c1",
+        "Sha256": "9c1b3761740b5832258cc16ebc20e59c9c93c4c538e81bac1b1a163f08cc861c",
+        "Size": 10463,
+        "Type": "blob"
+      },
+      {
+        "CommitMessage": "System init configuration.json",
+        "CommittedDate": 1790564727,
+        "CommitterName": "ReSerendipity",
+        "InCheck": false,
+        "IsLFS": false,
+        "Mode": "33188",
+        "Name": "configuration.json",
+        "Path": "configuration.json",
+        "Revision": "28500e7900977ce29872fe40b318ee73b7147f4c",
+        "Sha256": "5a10ab279cf9fe25d65a1813f0785c08e33d9db550053ae5f8456cdfa44b87c6",
+        "Size": 34,
+        "Type": "blob"
+      },
+      {
+        "CommitMessage": "Upload video_minimax_h3_t2v.json",
+        "CommittedDate": 1790568340,
+        "CommitterName": "ReSerendipity",
+        "InCheck": false,
+        "IsLFS": false,
+        "Mode": "33188",
+        "Name": "video_minimax_h3_t2v.json",
+        "Path": "video_minimax_h3_t2v.json",
+        "Revision": "92dba4127a2ee72be8f600ba3fd707d32c813f4c",
+        "Sha256": "db149975bb16cc84bbb42467d6d9fb123a5366a38735f870122c6eb39d7af8b4",
+        "Size": 38797,
+        "Type": "blob"
+      }
+    ],
+    "IsVisual": 0,
+    "LatestCommitter": {
+      "AuthorEmail": "",
+      "AuthorName": "ReSerendipity",
+      "AuthoredDate": 0,
+      "CommittedDate": 1795410414,
+      "CommitterEmail": "",
+      "CommitterName": "ReSerendipity",
+      "CreatedAt": 1795410414,
+      "Id": "",
+      "Message": "Update README: link TUNING.md and mark current-config benchmarks as pending",
+      "ParentIds": [
+        "02e91d0a9bd6352082fd6b222f1944055d3c66c1"
+      ],
+      "ShortId": "16501a6c",
+      "Title": "Update README: link TUNING.md and mark current-config benchmarks as pending"
+    }
+  },
+  "Message": "success",
+  "RequestId": "153e65af-a605-421d-aeef-4042019ef2fc",
+  "Success": true
+}

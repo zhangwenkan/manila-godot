@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://gkqtmeo8ri54"
 path.s3tc="res://.godot/imported/coastal_environment_Shipyard_Painterly_Worked_HarborCraft_TerminalTimber_cargo_frame_V2_albedo.png-924eb97a958752453cab664da4444a8e.s3tc.ctex"
+path.etc2="res://.godot/imported/coastal_environment_Shipyard_Painterly_Worked_HarborCraft_TerminalTimber_cargo_frame_V2_albedo.png-924eb97a958752453cab664da4444a8e.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/coast/coastal_environment_Shipyard_Painterly_Worked_HarborCraft_TerminalTimber_cargo_frame_V2_albedo.png"
-dest_files=["res://.godot/imported/coastal_environment_Shipyard_Painterly_Worked_HarborCraft_TerminalTimber_cargo_frame_V2_albedo.png-924eb97a958752453cab664da4444a8e.s3tc.ctex"]
+dest_files=["res://.godot/imported/coastal_environment_Shipyard_Painterly_Worked_HarborCraft_TerminalTimber_cargo_frame_V2_albedo.png-924eb97a958752453cab664da4444a8e.s3tc.ctex", "res://.godot/imported/coastal_environment_Shipyard_Painterly_Worked_HarborCraft_TerminalTimber_cargo_frame_V2_albedo.png-924eb97a958752453cab664da4444a8e.etc2.ctex"]
 
 [params]
 

@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dpw5hn0d31ssn"
 path.s3tc="res://.godot/imported/S23_Rock_Albedo.png-99cbe58dccb6a9a8593f1ad9fdff52bc.s3tc.ctex"
+path.etc2="res://.godot/imported/S23_Rock_Albedo.png-99cbe58dccb6a9a8593f1ad9fdff52bc.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://demo/tropical_harbor_3d/assets/reference/S23_Rock_Albedo.png"
-dest_files=["res://.godot/imported/S23_Rock_Albedo.png-99cbe58dccb6a9a8593f1ad9fdff52bc.s3tc.ctex"]
+dest_files=["res://.godot/imported/S23_Rock_Albedo.png-99cbe58dccb6a9a8593f1ad9fdff52bc.s3tc.ctex", "res://.godot/imported/S23_Rock_Albedo.png-99cbe58dccb6a9a8593f1ad9fdff52bc.etc2.ctex"]
 
 [params]
 

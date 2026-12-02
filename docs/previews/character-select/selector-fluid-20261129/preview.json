@@ -1,0 +1,91 @@
+{
+  "frames": 240,
+  "fps": 30,
+  "seconds": 8,
+  "size": [
+    1220,
+    200
+  ],
+  "source": "F:\\马尼拉godot\\manila-godot\\.godot\\selector-fluid-20261129\\runs\\20261129-224522-record",
+  "video": "actual root harbor viewport crop, fixed-step",
+  "audio": "current WAVs (move from short reference segment; approved original lock), same in-game gain, aligned to input frames; not live system capture",
+  "events": [
+    {
+      "frame": 30,
+      "action": "right"
+    },
+    {
+      "frame": 60,
+      "action": "right"
+    },
+    {
+      "frame": 90,
+      "action": "right"
+    },
+    {
+      "frame": 120,
+      "action": "right"
+    },
+    {
+      "frame": 150,
+      "action": "right"
+    },
+    {
+      "frame": 180,
+      "action": "right"
+    },
+    {
+      "frame": 210,
+      "action": "lock"
+    }
+  ],
+  "check_count": 80,
+  "files": {
+    "actual-lock.wav": {
+      "bytes": 163884,
+      "sha256": "66acce0fd4a782760d091f9d08cfcc7a7435af743870f0a5e851e1897da7613a"
+    },
+    "actual-move.wav": {
+      "bytes": 49196,
+      "sha256": "a0a863c5bbcbcdf9ee99f55cd8558aa94db61dad62045d33447d91ee570c49d1"
+    },
+    "Jack-收紧头像栏.png": {
+      "bytes": 672220,
+      "sha256": "a95e4d61ac00d0139b87ac595b26a0def0acbf4e720f3247acc7e5016fb211e4"
+    },
+    "process.json": {
+      "bytes": 198,
+      "sha256": "ed7626f7c465f16a28168ae55ab153b939b4407f48271b3ebf2638faf7eb25a1"
+    },
+    "review.json": {
+      "bytes": 7708,
+      "sha256": "e64a436da42ab933791f4a9c4e11810ad974802f89dd161308ad2d08a5400744"
+    },
+    "头像栏-前后对比.png": {
+      "bytes": 302110,
+      "sha256": "be48591f45142d02a1f07b7e9c466801a163880193a2654a0f684d1826f0c3ef"
+    },
+    "头像栏-收紧.png": {
+      "bytes": 144288,
+      "sha256": "c9295ce804204ddd7ac03906ee8ec93a58b3b2bf129aa1ebef220c84ebd3b284"
+    },
+    "窄屏-收紧头像栏.png": {
+      "bytes": 371048,
+      "sha256": "b9f3d77f1ec815acafbaa72e9b5eb3997567d98c94a44fde564c187ba115fe32"
+    },
+    "肩部构图与流体光效.mp4": {
+      "bytes": 802710,
+      "sha256": "9451d40b9af5e094e6feeb53b2329e4c47fab8fab91d30a8403a0e3cb64d26ac"
+    },
+    "试听-移动与确认.wav": {
+      "bytes": 768044,
+      "sha256": "77b1e34ffc879314a57b4e12fba49e3f14f12179370a58ba24449277b2dc19da"
+    },
+    "说明.md": {
+      "bytes": 3272,
+      "sha256": "c4e8e89e5981c50b97ad4f4bd6f5428e3ef57476efe6dfeb13806b34bee8bf57"
+    }
+  },
+  "editor_f5": "Root harbor -> Select Character -> Jack and Lakan observed -> Return -> harbor shows Lakan Bautista -> F8 stopped",
+  "audio_listened_by_assistant": false
+}

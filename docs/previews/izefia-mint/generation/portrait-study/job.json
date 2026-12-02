@@ -1,0 +1,14 @@
+{
+  "state": "success",
+  "prefix": "Izefia_Mint_Natural_D",
+  "prompt_id": "c98fa592-3479-4472-a8b7-9a6a0f020c2c",
+  "source_sha256": "3436f6c745b4d72ae977f307ca2a74e41665b06fe67a4991beb4438c522fd629",
+  "seed": 11272731,
+  "request_sha256": "4c25fb29564eb0eece8736d38fe932f3bd9bf482f2f2844fde12d8dd2e259d30",
+  "inputs": {
+    "opening": "6976359b57a2a99b87a24a5a690a68de5d1930f8246ffd509417e491f32e01a1",
+    "identity": "84cb0b88ee1872dd01510def0a1210ea648a24bc7babd6df41b98fa6974880c4"
+  },
+  "submitted": "2026-11-27T16:29:55+08:00",
+  "finished": "2026-11-27T16:41:51+08:00"
+}

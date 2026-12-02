@@ -1,0 +1,82 @@
+{
+  "Time": "2026-11-28T17:01:23.7985182+08:00",
+  "Computer": {
+    "AutomaticManagedPagefile": true
+  },
+  "Usage": [
+    {
+      "Name": "C:\\pagefile.sys",
+      "AllocatedBaseSize": 35206,
+      "CurrentUsage": 6065,
+      "PeakUsage": 17311
+    }
+  ],
+  "Settings": [],
+  "Volumes": [
+    {
+      "DriveLetter": "C",
+      "FileSystem": "NTFS",
+      "Size": 193295544320,
+      "SizeRemaining": 10625564672
+    },
+    {
+      "DriveLetter": "D",
+      "FileSystem": "NTFS",
+      "Size": 340147564544,
+      "SizeRemaining": 44649259008
+    },
+    {
+      "DriveLetter": "E",
+      "FileSystem": "NTFS",
+      "Size": 336844550144,
+      "SizeRemaining": 43958276096
+    },
+    {
+      "DriveLetter": "F",
+      "FileSystem": "NTFS",
+      "Size": 128847966208,
+      "SizeRemaining": 14113853440
+    }
+  ],
+  "Partitions": [
+    {
+      "DriveLetter": "C",
+      "DiskNumber": 0,
+      "PartitionNumber": 3,
+      "Size": 193295548416
+    },
+    {
+      "DriveLetter": "F",
+      "DiskNumber": 0,
+      "PartitionNumber": 4,
+      "Size": 128847970304
+    },
+    {
+      "DriveLetter": "D",
+      "DiskNumber": 0,
+      "PartitionNumber": 5,
+      "Size": 340147568640
+    },
+    {
+      "DriveLetter": "E",
+      "DiskNumber": 0,
+      "PartitionNumber": 6,
+      "Size": 336844554240
+    }
+  ],
+  "MemoryManagement": {
+    "PagingFiles": [
+      "?:\\pagefile.sys"
+    ],
+    "ExistingPageFiles": [
+      "\\??\\C:\\pagefile.sys"
+    ]
+  },
+  "CrashControl": {
+    "CrashDumpEnabled": 2,
+    "DumpFile": "C:\\Windows\\MEMORY.DMP",
+    "DedicatedDumpFile": null,
+    "DumpFileSize": null
+  },
+  "Admin": false
+}

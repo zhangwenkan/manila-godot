@@ -1,0 +1,391 @@
+{
+  "format": "clarity-h3-encoded-v1",
+  "tensor_file": "pose1280_00001_.safetensors",
+  "tensor_bytes": 6453742,
+  "tensor_sha256": "f365d81337fbaa933d080eef649b7e18e0bb90bd6952570e7e1f88bcf27c2026",
+  "tensors": {
+    "t000000": {
+      "shape": [
+        1,
+        4,
+        5120
+      ],
+      "dtype": "torch.float32",
+      "bytes": 81920
+    },
+    "t000001": {
+      "shape": [
+        4
+      ],
+      "dtype": "torch.int64",
+      "bytes": 32
+    },
+    "t000002": {
+      "shape": [
+        1,
+        24,
+        1,
+        46,
+        80
+      ],
+      "dtype": "torch.float32",
+      "bytes": 353280
+    },
+    "t000003": {
+      "shape": [
+        1,
+        24,
+        17,
+        46,
+        80
+      ],
+      "dtype": "torch.float32",
+      "bytes": 6005760
+    },
+    "t000004": {
+      "shape": [
+        1,
+        32,
+        2,
+        93
+      ],
+      "dtype": "torch.bfloat16",
+      "bytes": 11904
+    },
+    "t000005": {
+      "shape": [
+        1,
+        1,
+        17,
+        1,
+        1
+      ],
+      "dtype": "torch.float32",
+      "bytes": 68
+    },
+    "t000006": {
+      "shape": [
+        1,
+        1,
+        2,
+        93
+      ],
+      "dtype": "torch.bool",
+      "bytes": 186
+    }
+  },
+  "tree": {
+    "kind": "dict",
+    "items": [
+      [
+        {
+          "kind": "str",
+          "value": "conditioning"
+        },
+        {
+          "kind": "list",
+          "items": [
+            {
+              "kind": "list",
+              "items": [
+                {
+                  "kind": "tensor",
+                  "key": "t000000"
+                },
+                {
+                  "kind": "dict",
+                  "items": [
+                    [
+                      {
+                        "kind": "str",
+                        "value": "pooled_output"
+                      },
+                      {
+                        "kind": "none"
+                      }
+                    ],
+                    [
+                      {
+                        "kind": "str",
+                        "value": "minimax_token_tags"
+                      },
+                      {
+                        "kind": "tensor",
+                        "key": "t000001"
+                      }
+                    ],
+                    [
+                      {
+                        "kind": "str",
+                        "value": "minimax_keyframes"
+                      },
+                      {
+                        "kind": "list",
+                        "items": [
+                          {
+                            "kind": "dict",
+                            "items": [
+                              [
+                                {
+                                  "kind": "str",
+                                  "value": "resolved_frame_index"
+                                },
+                                {
+                                  "kind": "int",
+                                  "value": 0
+                                }
+                              ],
+                              [
+                                {
+                                  "kind": "str",
+                                  "value": "latent"
+                                },
+                                {
+                                  "kind": "tensor",
+                                  "key": "t000002"
+                                }
+                              ]
+                            ]
+                          }
+                        ]
+                      }
+                    ],
+                    [
+                      {
+                        "kind": "str",
+                        "value": "shared_tensor"
+                      },
+                      {
+                        "kind": "tensor",
+                        "key": "t000002"
+                      }
+                    ],
+                    [
+                      {
+                        "kind": "str",
+                        "value": "test_tuple"
+                      },
+                      {
+                        "kind": "tuple",
+                        "items": [
+                          {
+                            "kind": "str",
+                            "value": "exact"
+                          },
+                          {
+                            "kind": "int",
+                            "value": 3
+                          },
+                          {
+                            "kind": "none"
+                          },
+                          {
+                            "kind": "bool",
+                            "value": true
+                          }
+                        ]
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "str",
+          "value": "latent"
+        },
+        {
+          "kind": "dict",
+          "items": [
+            [
+              {
+                "kind": "str",
+                "value": "samples"
+              },
+              {
+                "kind": "nested_tensor",
+                "items": [
+                  {
+                    "kind": "tensor",
+                    "key": "t000003"
+                  },
+                  {
+                    "kind": "tensor",
+                    "key": "t000004"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "kind": "str",
+                "value": "noise_mask"
+              },
+              {
+                "kind": "nested_tensor",
+                "items": [
+                  {
+                    "kind": "tensor",
+                    "key": "t000005"
+                  },
+                  {
+                    "kind": "tensor",
+                    "key": "t000006"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "kind": "str",
+                "value": "batch_index"
+              },
+              {
+                "kind": "list",
+                "items": [
+                  {
+                    "kind": "int",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    ]
+  },
+  "metadata": {
+    "h3": {
+      "width": 1280,
+      "height": 736,
+      "frames": 56,
+      "video_shape": [
+        1,
+        24,
+        17,
+        46,
+        80
+      ],
+      "audio_shape": [
+        1,
+        32,
+        2,
+        93
+      ],
+      "conditioning_entries": 1,
+      "conditioning_shapes": [
+        [
+          1,
+          4,
+          5120
+        ]
+      ],
+      "keyframes": [
+        0
+      ]
+    },
+    "source_prompt_sha256": "85a6f696932bf00f57c1fbb627d3a73bac18740effd32e9e6cbf309fcc1433e4",
+    "source_prompt": {
+      "128": {
+        "class_type": "CLIPLoader",
+        "inputs": {
+          "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+          "type": "krea2",
+          "device": "default"
+        }
+      },
+      "119": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+        }
+      },
+      "131": {
+        "class_type": "MiniMaxH3ReferenceToVideo",
+        "inputs": {
+          "clip": [
+            "141",
+            0
+          ],
+          "prompt": "<Picture 1> is the opening image of this short continuous stylized 3D pose-transition study. <Picture 2> is the same Kage's identity reference: the same brown eyes, angular brows, short dark fringe, charcoal hood, face mask, gloves, graphite cloth and chibi proportions. Preserve his costume and firmly sheathed back sword.\n\nintegrated_multimodal_description: Begin in the crouched roof pose shown in Picture 1. In the first second, he releases the supporting hand from the tiles, shifts his weight into both planted boots, raises his hips and turns his shoulders toward screen right into a three-quarter side-on half-standing stealth stance. Keep his knees flexed, with the rear leg bearing his weight and the front foot ready to move. His hands are now off the roof. His eyes look along the roof to screen right instead of staring frontally at the lens.\n\nAs he turns, his free hand reaches visibly to the side of his belt, briefly occluded by his waist, and retrieves exactly one small steel kunai with a short dark handle. The hand reappears holding it low beside the hip, blade pointing downward and away from his body. Show a normal closed grip with one coherent blade and handle. The back sword never moves. By about 1.5 seconds he has settled into this side-on half-standing ready pose. For the rest of the shot hold the new pose steadily, with a small breath, a slight scarf movement, clear face and sharply readable cloth edges. He does not return to the original crouch, jump, throw the kunai, draw the sword or approach the camera.\n\nThe camera gently widens just enough during his rise to retain the hood tip, sword hilt, both hands and both boots inside the frame. Keep him around two thirds of the image height and maintain the same roof plane and overall scene. The moon and distant warm-lit tower stay behind him, with the warm lantern to the right and blossom branches to the left. Preserve solid roof geometry and natural depth. Sparse pink petals continue drifting, twig tips move lightly, a thin cloud gently crosses an edge of the moon, and lantern flame light changes subtly. Keep the background detailed and spatially coherent so a later frame can serve as a new opening image; no portrait crop or background wash. No cuts, clones, costume changes, extra limbs, extra weapons, flashing effects or text.\n\noverall_soundscape: Quiet wind, faint leaves, a soft glove and clothing sound during the rise and a small metal-and-cloth sound as the kunai is retrieved. No dialogue or music.\nnon_diegetic_music: None.\n\nGenerate 56 source frames at 24 fps, approximately 2.33 seconds, at 1280 by 736. The top and bottom 8 pixels are crop guards. Keep the complete silhouette within the central 1280 by 720 image. The first frame is guided by Picture 1. There is deliberately no final-frame guide; finish in the new half-standing side pose.\n",
+          "width": 1280,
+          "height": 736,
+          "length": 52,
+          "ref_image_size": "match",
+          "ref_images.ref_image_0": [
+            "142",
+            0
+          ],
+          "ref_images.ref_image_1": [
+            "145",
+            0
+          ]
+        }
+      },
+      "141": {
+        "class_type": "ClipProjApply",
+        "inputs": {
+          "projection": "mmh3-4b-ClipProj-v3.1.safetensors",
+          "clip": [
+            "128",
+            0
+          ]
+        }
+      },
+      "142": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "Kage_PoseC_20261128_1280x736_F56_opening.png"
+        }
+      },
+      "145": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "Kage_PoseC_20261128_1280x736_F56_identity.png"
+        }
+      },
+      "149": {
+        "class_type": "MiniMaxH3AddGuide",
+        "inputs": {
+          "positive": [
+            "131",
+            0
+          ],
+          "latent": [
+            "131",
+            1
+          ],
+          "vae": [
+            "119",
+            0
+          ],
+          "image": [
+            "142",
+            0
+          ],
+          "frame_idx": 0
+        }
+      },
+      "301": {
+        "class_type": "ClaritySaveH3Encoded",
+        "inputs": {
+          "conditioning": [
+            "149",
+            0
+          ],
+          "latent": [
+            "131",
+            1
+          ],
+          "filename_prefix": "h3cache/Kage_PoseC_20261128_1280x736_F56_encoded"
+        }
+      }
+    },
+    "model_objects_serialized": false
+  }
+}
