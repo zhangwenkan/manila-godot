@@ -97,6 +97,7 @@ func _visibility_changed() -> void:
             stage.peek(false)
             stage.end_inspection()
         stage.render_target_update_mode=SubViewport.UPDATE_ALWAYS if is_visible_in_tree() else SubViewport.UPDATE_DISABLED
+        stage.environment_life.set_active(is_visible_in_tree())
         stage.process_mode=Node.PROCESS_MODE_INHERIT if is_visible_in_tree() else Node.PROCESS_MODE_DISABLED
 
 

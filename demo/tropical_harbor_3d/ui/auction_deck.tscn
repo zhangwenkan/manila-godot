@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" path="res://demo/tropical_harbor_3d/assets/auction/deck_world.glb" id="2_world"]
 [ext_resource type="PackedScene" path="res://demo/tropical_harbor_3d/assets/auction/deck_reference_environment.glb" id="9_background"]
 [ext_resource type="PackedScene" path="res://demo/tropical_harbor_3d/assets/auction/leather_table.glb" id="10_table"]
+[ext_resource type="PackedScene" path="res://demo/tropical_harbor_3d/assets/auction/deck_canvas.glb" id="11_canvas"]
 
 [sub_resource type="Environment" id="Environment_table"]
 background_mode = 1
@@ -48,6 +49,8 @@ visible = false
 [node name="ReferenceEnvironment" parent="World" instance=ExtResource("9_background")]
 
 [node name="LeatherTable" parent="." instance=ExtResource("10_table")]
+
+[node name="DryingCanvas" parent="." instance=ExtResource("11_canvas")]
 
 [node name="Camera" type="Camera3D" parent="."]
 environment = SubResource("Environment_table")

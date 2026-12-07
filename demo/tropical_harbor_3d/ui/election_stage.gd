@@ -35,6 +35,7 @@ const CARD_NORMAL = preload("res://demo/tropical_harbor_3d/assets/auction/cargo_
 const CARGO_FRONTS := ["CardJadeFront", "CardSilkFront", "CardGinsengFront", "CardNutmegFront"]
 const WOOD = preload("res://demo/tropical_harbor_3d/materials/election_wood.gdshader")
 const SEA = preload("res://demo/tropical_harbor_3d/materials/election_sea.gdshader")
+const DECK_LIFE = preload("res://demo/tropical_harbor_3d/environment/deck_life.gd")
 const PROP_OUTLINE = preload("res://demo/tropical_harbor_3d/materials/election_prop_outline.gdshader")
 const SEATING = preload("res://demo/tropical_harbor_3d/fleet/deck_seating.gd")
 const WOOD_COLORS := {
@@ -176,6 +177,7 @@ var count_end_side := 0
 var prop_players := {}
 var latch_pull := 0.0
 var latch_drag_origin := Vector2.ZERO
+var environment_life: DECK_LIFE
 
 
 func _ready() -> void:
@@ -194,6 +196,10 @@ func _ready() -> void:
 		prop_players[kind]=player
 	prop_sound.connect(_play_prop_sound)
 	_restore_materials()
+	environment_life = DECK_LIFE.new()
+	environment_life.name = "DeckLife"
+	add_child(environment_life)
+	environment_life.setup(self)
 	camera.position = Vector3(1.7,3.3,7.4)
 	camera.look_at(look_target)
 	_move_camera(TABLE_CAMERA,TABLE_LOOK,TABLE_FOV,1.65)
