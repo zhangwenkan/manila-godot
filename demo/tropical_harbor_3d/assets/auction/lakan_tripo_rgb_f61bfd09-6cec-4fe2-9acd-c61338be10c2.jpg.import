@@ -1,0 +1,45 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://dg065htguvg8x"
+path.s3tc="res://.godot/imported/lakan_tripo_rgb_f61bfd09-6cec-4fe2-9acd-c61338be10c2.jpg-4a94bfe2a70ade5c9feb4d25f7dd1c65.s3tc.ctex"
+path.etc2="res://.godot/imported/lakan_tripo_rgb_f61bfd09-6cec-4fe2-9acd-c61338be10c2.jpg-4a94bfe2a70ade5c9feb4d25f7dd1c65.etc2.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "59122f8247d3a54a4b9c01283c1d7940"
+}
+
+[deps]
+
+source_file="res://demo/tropical_harbor_3d/assets/auction/lakan_tripo_rgb_f61bfd09-6cec-4fe2-9acd-c61338be10c2.jpg"
+dest_files=["res://.godot/imported/lakan_tripo_rgb_f61bfd09-6cec-4fe2-9acd-c61338be10c2.jpg-4a94bfe2a70ade5c9feb4d25f7dd1c65.s3tc.ctex", "res://.godot/imported/lakan_tripo_rgb_f61bfd09-6cec-4fe2-9acd-c61338be10c2.jpg-4a94bfe2a70ade5c9feb4d25f7dd1c65.etc2.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/uastc_level=0
+compress/rdo_quality_loss=0.0
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/channel_remap/red=0
+process/channel_remap/green=1
+process/channel_remap/blue=2
+process/channel_remap/alpha=3
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=0

@@ -15,6 +15,10 @@ var column := 0
 var fly_to_ship := false
 
 
+static func token_region(atlas_column: int) -> Rect2:
+    return Rect2(atlas_column * 256, 0, 256, 256)
+
+
 func _init() -> void:
     mouse_filter = Control.MOUSE_FILTER_IGNORE
     texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
@@ -78,8 +82,7 @@ func _draw() -> void:
         var burst := clampf(age / .26, 0.0, 1.0)
         draw_arc(origin, 13 + burst * 22, 0, TAU, 32,
             Color(cream, (1.0 - burst) * .58), 1.6, true)
-        var region := Rect2(column * 256, 0, 256, 256)
-        draw_texture_rect_region(ATLAS, Rect2(center - Vector2.ONE * width * .5, Vector2.ONE * width), region,
+        draw_texture_rect_region(ATLAS, Rect2(center - Vector2.ONE * width * .5, Vector2.ONE * width), token_region(column),
             Color(1, 1, 1, smoothstep(0.0, .045, age)))
     else:
         var fade := 1.0 - hit_time / REACTION

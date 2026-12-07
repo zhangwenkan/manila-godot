@@ -13,6 +13,9 @@ const BLOCKOUT = preload("res://demo/tropical_harbor_3d/environment/harbor_block
 const ROUTE = preload("res://demo/tropical_harbor_3d/fleet/harbor_route.gd")
 const VOYAGE_DICE = preload("res://demo/tropical_harbor_3d/fleet/voyage_dice.gd")
 
+const AUCTION = preload("res://demo/tropical_harbor_3d/fleet/harbor_bluff.gd")
+const AUCTION_TABLE = preload("res://demo/tropical_harbor_3d/ui/auction_table.gd")
+var auction_table: AUCTION_TABLE
 var state := STATE.new()
 var environment: RefCounted
 var ships: Array[Node3D] = []
@@ -90,7 +93,10 @@ func _ready() -> void:
     reflection.setup(self, camera)
     reflection.set_enabled(true)
     rng.randomize()
-    state.start_voyage(["jade", "silk", "ginseng"], [3, 3, 3])
+    if "--art-preview" in args or "--fleet-capture" in args or "--fleet-demo" in args:
+        state.start_voyage(["jade", "silk", "ginseng"], [3, 3, 3])
+    else:
+        state.build_ships(["jade", "silk", "ginseng"], [3, 3, 3])
     rebuild_ships()
     var piers := get_node_or_null("TimberPiers")
     if piers != null:
@@ -179,16 +185,40 @@ func rebuild_ships() -> void:
 
 
 func new_voyage() -> void:
-    if is_moving():
+    if auction_table != null or is_moving() or (state.voyage > 0 and state.rolls < 3 and state.next_berth < 3):
         return
-    var ids: Array = STATE.CARGO.keys()
-    var offset: int = state.voyage % 4
-    state.start_voyage([ids[offset], ids[(offset + 1) % 4], ids[(offset + 2) % 4]], [3, 3, 3])
+    state.settle_market()
+    if state.market_closed:
+        var previous := state
+        state = STATE.new(previous.players.size())
+        state.scenic_routes = previous.scenic_routes
+        for seat in previous.players:
+            state.assign_character(seat.player_id, seat.character_id)
+        state.build_ships(["jade", "silk", "ginseng"], [3, 3, 3])
+        rebuild_ships()
+    inspection_dragging = false
+    paused = false
+    overview()
+    auction_table = AUCTION_TABLE.new()
+    ui.root.hide()
+    ui.add_child(auction_table)
+    auction_table.departed.connect(_close_auction, CONNECT_ONE_SHOT)
+    auction_table.open(AUCTION.new(state))
+
+
+func _close_auction() -> void:
     rebuild_ships()
+    ui.root.show()
+    var reveal := create_tween()
+    reveal.tween_property(auction_table, "modulate:a", 0.0, 0.35)
+    reveal.tween_callback(func():
+        auction_table.queue_free()
+        auction_table = null
+        ui.refresh())
 
 
 func roll_dice() -> void:
-    if is_moving() or paused or state.rolls >= 3 or state.next_berth == 3:
+    if state.voyage == 0 or auction_table != null or is_moving() or paused or state.rolls >= 3 or state.next_berth == 3:
         return
     var dice: Array[int] = []
     var cargos: Array[String] = []
@@ -470,6 +500,9 @@ func pick(point: Vector2) -> Dictionary:
 
 
 func _unhandled_input(event: InputEvent) -> void:
+    if auction_table != null:
+        get_viewport().set_input_as_handled()
+        return
     if capture_lock:
         return
     if is_casting():
@@ -561,6 +594,8 @@ func _process(delta: float) -> void:
             if local_settling and camera.settled:
                 local_settling = false
         _deliver_visible_dice_results()
+        if not paused and (state.rolls >= 3 or state.next_berth == 3) and not is_moving():
+            state.settle_market()
     sync_water()
     if ui != null:
         ui.ship_steps.advance(0.0 if paused or capture_lock else delta)
@@ -598,3 +633,4 @@ func _advance_arrival_transition(delta: float) -> void:
         arrival_transition = false
         arrival_cover.color.a = 0.0
         local_settling = true
+

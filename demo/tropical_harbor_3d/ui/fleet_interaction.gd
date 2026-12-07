@@ -1,11 +1,14 @@
 extends CanvasLayer
 
 const STATE = preload("res://demo/tropical_harbor_3d/fleet/fleet_state.gd")
+const ELECTION_TABLE = preload("res://demo/tropical_harbor_3d/ui/auction_table.gd")
 const ROLL_PANEL = preload("res://demo/tropical_harbor_3d/ui/voyage_roll_button.gd")
 const SHIP_STEPS = preload("res://demo/tropical_harbor_3d/ui/voyage_steps.gd")
 const PLAYER_RAIL = preload("res://demo/tropical_harbor_3d/ui/player_status_rail.gd")
+const VOYAGE_HEADER = preload("res://demo/tropical_harbor_3d/ui/voyage_header.gd")
 var harbor: Node3D
 var root: Control
+var header: VOYAGE_HEADER
 var ship_buttons: Array[Button] = []
 var ship_progress: Array[ProgressBar] = []
 var ship_captions: Array[Label] = []
@@ -40,8 +43,13 @@ func build(owner_: Node3D) -> void:
     ship_steps = SHIP_STEPS.new()
     ship_steps.harbor = harbor
     root.add_child(ship_steps)
+    header = VOYAGE_HEADER.new()
+    header.name = "VoyageHeader"
+    root.add_child(header)
     var top := HBoxContainer.new()
-    top.position = Vector2(24, 20)
+    top.name = "TestToolbar"
+    top.position = Vector2(24, header.toolbar_top())
+    header.toolbar_position_changed.connect(func(y: float): top.position.y = y)
     top.add_theme_constant_override("separation", 8)
     root.add_child(top)
     overview = _button("航行画面" if harbor.camera.local_harbor else "总览", harbor.overview)
@@ -297,6 +305,7 @@ func refresh() -> void:
     var moving: bool = harbor.is_moving()
     var finished: bool = state.rolls >= 3 or state.next_berth == 3
     var player: Dictionary = state.players[state.current_player]
+    header.set_status(maxi(1, state.voyage), state.market_prices)
     player_rail.set_players(state.players, -1 if moving or finished else int(player.player_id))
     var observing: bool = harbor.camera.inspecting
     inspect_button.text = ("当前航段" if harbor.camera.focus_ship >= 0 else "关注当前船") if harbor.camera.local_harbor else ("返回全港" if observing else "近船观察")
@@ -330,7 +339,19 @@ func refresh() -> void:
         ship_buttons[i].tooltip_text = "%s · %s" % [cargo.label, "到港" if data.arrived else "进度 %d" % data.progress]
     roll_button.sync(state.ships, state.rolls, false)
     roll_button.disabled = moving or finished or harbor.paused
-    restart.visible = finished
+    var opening: bool = state.voyage == 0
+    roll_button.visible = not opening
+    restart.visible = finished or opening
+    if ELECTION_TABLE.chinese:
+        restart.text = "重新开始" if state.market_closed else "局长竞选"
+    else:
+        restart.text = "New game" if state.market_closed else "Harbor election"
+    if opening:
+        actions.offset_right = roll_button.offset_right
+        actions.offset_left = actions.offset_right - 190
+    else:
+        actions.offset_right = roll_button.offset_left - 10
+        actions.offset_left = actions.offset_right - 140
     restart.disabled = moving
     detail.visible = not observing and (harbor.selected >= 0 or info)
     if observing:
@@ -341,6 +362,9 @@ func refresh() -> void:
         for button in slot_buttons:
             button.visible = false
         confirm.visible = false
+        return
+    if opening:
+        detail.visible = false
         return
     if harbor.selected < 0:
         return

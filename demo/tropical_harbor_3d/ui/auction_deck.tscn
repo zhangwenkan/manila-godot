@@ -1,0 +1,74 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://demo/tropical_harbor_3d/ui/election_stage.gd" id="1_stage"]
+[ext_resource type="PackedScene" path="res://demo/tropical_harbor_3d/assets/auction/deck_world.glb" id="2_world"]
+[ext_resource type="PackedScene" path="res://demo/tropical_harbor_3d/assets/auction/deck_reference_environment.glb" id="9_background"]
+[ext_resource type="PackedScene" path="res://demo/tropical_harbor_3d/assets/auction/leather_table.glb" id="10_table"]
+
+[sub_resource type="Environment" id="Environment_table"]
+background_mode = 1
+background_color = Color(0.32,0.39,0.38,1)
+ambient_light_source = 2
+ambient_light_color = Color(0.94,0.91,0.85,1)
+ambient_light_energy = 0.47
+reflected_light_source = 2
+tonemap_mode = 0
+ssao_enabled = true
+ssao_radius = 0.6
+ssao_intensity = 1.4
+ssao_light_affect = 0.15
+
+[node name="AuctionDeck" type="SubViewport"]
+own_world_3d = true
+handle_input_locally = false
+audio_listener_enable_3d = true
+msaa_3d = 2
+use_taa = false
+size = Vector2i(1600,900)
+render_target_update_mode = 4
+script = ExtResource("1_stage")
+
+[node name="World" parent="." instance=ExtResource("2_world")]
+
+[node name="Deck" parent="World" index="0"]
+visible = false
+
+[node name="Jack" parent="World" index="1"]
+visible = false
+
+[node name="Kage" parent="World" index="2"]
+visible = false
+
+[node name="Li" parent="World" index="3"]
+visible = false
+
+[node name="Table" parent="World" index="4"]
+visible = false
+
+[node name="ReferenceEnvironment" parent="World" instance=ExtResource("9_background")]
+
+[node name="LeatherTable" parent="." instance=ExtResource("10_table")]
+
+[node name="Camera" type="Camera3D" parent="."]
+environment = SubResource("Environment_table")
+current = true
+fov = 40.0
+near = 0.08
+far = 120.0
+
+[node name="Daylight" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-48,-32,0)
+light_color = Color(1,0.90,0.81,1)
+light_energy = 1.04
+light_angular_distance = 2.0
+shadow_enabled = true
+directional_shadow_max_distance = 22.0
+shadow_bias = 0.015
+shadow_normal_bias = 0.35
+
+[node name="Fill" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-23,135,0)
+light_color = Color(0.76,0.87,1,1)
+light_energy = 0.18
+
+[editable path="World"]
