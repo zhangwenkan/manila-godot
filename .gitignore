@@ -15,5 +15,11 @@
 /generated/agent_sprite_forge/.cache/
 /generated/agent_sprite_forge/tmp/
 
+# Test and verification leftovers. Runtime assets under demo/ stay tracked.
+/docs/previews/
+**/.workbuddy/
+**/__pycache__/
+*.pyc
+
 # Private chat inventory used by the local handoff exporter.
 /tools/codex_handoff_ui_threads.json

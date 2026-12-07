@@ -6,9 +6,29 @@ const ROLL_PANEL = preload("res://demo/tropical_harbor_3d/ui/voyage_roll_button.
 const SHIP_STEPS = preload("res://demo/tropical_harbor_3d/ui/voyage_steps.gd")
 const PLAYER_RAIL = preload("res://demo/tropical_harbor_3d/ui/player_status_rail.gd")
 const VOYAGE_HEADER = preload("res://demo/tropical_harbor_3d/ui/voyage_header.gd")
+const CARGO_MARKET = preload("res://demo/tropical_harbor_3d/ui/cargo_market.gd")
+const GAME_SHORTCUTS := [
+    {
+        "name": "Settings",
+        "label": "设置",
+        "icon": preload("res://ui/icons/game_shortcuts/settings.png"),
+    },
+    {
+        "name": "Map",
+        "label": "地图",
+        "icon": preload("res://ui/icons/game_shortcuts/map.png"),
+    },
+    {
+        "name": "CargoValue",
+        "label": "货物价值",
+        "icon": preload("res://ui/icons/game_shortcuts/cargo_value.png"),
+    },
+]
 var harbor: Node3D
 var root: Control
 var header: VOYAGE_HEADER
+var game_shortcuts: HBoxContainer
+var cargo_market: CARGO_MARKET
 var ship_buttons: Array[Button] = []
 var ship_progress: Array[ProgressBar] = []
 var ship_captions: Array[Label] = []
@@ -46,6 +66,7 @@ func build(owner_: Node3D) -> void:
     header = VOYAGE_HEADER.new()
     header.name = "VoyageHeader"
     root.add_child(header)
+    _build_game_shortcuts()
     var top := HBoxContainer.new()
     top.name = "TestToolbar"
     top.position = Vector2(24, header.toolbar_top())
@@ -188,6 +209,53 @@ func build(owner_: Node3D) -> void:
     refresh()
 
 
+func _build_game_shortcuts() -> void:
+    const BUTTON_SIZE := 80.0
+    const SPACING := 10
+    game_shortcuts = HBoxContainer.new()
+    game_shortcuts.name = "GameShortcuts"
+    game_shortcuts.mouse_filter = Control.MOUSE_FILTER_IGNORE
+    game_shortcuts.add_theme_constant_override("separation", SPACING)
+    root.add_child(game_shortcuts)
+    game_shortcuts.set_anchors_and_offsets_preset(Control.PRESET_TOP_RIGHT)
+    var width := BUTTON_SIZE * GAME_SHORTCUTS.size() + SPACING * (GAME_SHORTCUTS.size() - 1)
+    game_shortcuts.offset_left = -24.0 - width
+    game_shortcuts.offset_right = -24.0
+    game_shortcuts.offset_top = 16.0
+    game_shortcuts.offset_bottom = game_shortcuts.offset_top + BUTTON_SIZE
+
+    var normal := StyleBoxEmpty.new()
+    normal.set_content_margin_all(7.0)
+    var pressed := StyleBoxEmpty.new()
+    pressed.set_content_margin_all(9.0)
+    pressed.content_margin_top = 11.0
+    pressed.content_margin_bottom = 7.0
+    var shortcut_theme := Theme.new()
+    for state in [&"normal", &"hover", &"disabled"]:
+        shortcut_theme.set_stylebox(state, &"Button", normal)
+    for state in [&"pressed", &"hover_pressed"]:
+        shortcut_theme.set_stylebox(state, &"Button", pressed)
+    shortcut_theme.set_color(&"icon_hover_color", &"Button", Color(1.08, 1.08, 1.08))
+    shortcut_theme.set_color(&"icon_disabled_color", &"Button", Color(1.0, 1.0, 1.0, 0.55))
+    game_shortcuts.theme = shortcut_theme
+
+    for shortcut in GAME_SHORTCUTS:
+        var button := Button.new()
+        button.name = shortcut.name
+        button.icon = shortcut.icon
+        button.expand_icon = true
+        button.icon_alignment = HORIZONTAL_ALIGNMENT_CENTER
+        button.custom_minimum_size = Vector2(BUTTON_SIZE, BUTTON_SIZE)
+        button.focus_mode = Control.FOCUS_NONE
+        button.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
+        button.tooltip_text = shortcut.label
+        button.accessibility_name = shortcut.label
+        if shortcut.name == "CargoValue":
+            button.focus_mode = Control.FOCUS_ALL
+            button.pressed.connect(_open_cargo_market)
+        game_shortcuts.add_child(button)
+
+
 func _layout_actions() -> void:
     var width := clampf(root.size.x * .12, 120, ROLL_PANEL.ICON_SIZE.x)
     var margin := clampf(root.size.x * .013, 8, 22)
@@ -247,6 +315,29 @@ func _help() -> void:
     refresh()
 
 
+func _open_cargo_market() -> void:
+    if not root.visible or harbor.auction_table != null or harbor.is_casting():
+        return
+    if cargo_market == null:
+        var market_layer := CanvasLayer.new()
+        market_layer.name = "CargoMarketLayer"
+        market_layer.layer = 21  # Keep the board above the harbor's arrival fade.
+        add_child(market_layer)
+        cargo_market = CARGO_MARKET.new()
+        cargo_market.name = "CargoMarket"
+        market_layer.add_child(cargo_market)
+        cargo_market.close_requested.connect(_close_cargo_market)
+    harbor.inspection_dragging = false
+    root.hide()
+    cargo_market.set_prices(harbor.state.market_prices)
+    cargo_market.show()
+
+
+func _close_cargo_market() -> void:
+    cargo_market.hide()
+    root.show()
+
+
 func _open_character_select() -> void:
     if harbor.is_casting() or (is_instance_valid(character_screen) and character_screen.visible):
         return
@@ -285,6 +376,8 @@ func set_dice_view(show_dice: bool) -> void:
     for control in overview.get_parent().get_children():
         if control is Button:
             control.disabled = show_dice
+    for button: Button in game_shortcuts.get_children():
+        button.disabled = show_dice
     for button in ship_buttons:
         button.disabled = show_dice
         button.add_theme_stylebox_override("disabled", button.get_theme_stylebox("normal"))
@@ -305,6 +398,8 @@ func refresh() -> void:
     var moving: bool = harbor.is_moving()
     var finished: bool = state.rolls >= 3 or state.next_berth == 3
     var player: Dictionary = state.players[state.current_player]
+    if cargo_market != null and cargo_market.visible:
+        cargo_market.set_prices(state.market_prices)
     header.set_status(maxi(1, state.voyage), state.market_prices)
     player_rail.set_players(state.players, -1 if moving or finished else int(player.player_id))
     var observing: bool = harbor.camera.inspecting
